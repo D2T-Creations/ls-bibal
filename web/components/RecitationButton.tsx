@@ -1,7 +1,23 @@
 "use client";
 
 import { useState, useEffect, useRef, useCallback } from "react";
-import { Play, Square, Volume2 } from "lucide-react";
+import { Play, Pause, Volume2 } from "lucide-react";
+
+const AUDIO_BASE_URL =
+  "https://raw.githubusercontent.com/D2T-Creations/ls-bibal/main/audio";
+
+export function getAudioUrlForReference(reference: string): string | null {
+  const match = reference.match(/(\d+)\.(\d+)/);
+  if (!match) return null;
+  return `${AUDIO_BASE_URL}/${match[1]}.${match[2]}.mp3`;
+}
+
+function formatClock(seconds: number): string {
+  if (!Number.isFinite(seconds) || seconds <= 0) return "0:00";
+  const mins = Math.floor(seconds / 60);
+  const secs = Math.floor(seconds % 60);
+  return `${mins}:${String(secs).padStart(2, "0")}`;
+}
 
 interface RecitationButtonProps {
   verseRef?: string;
@@ -17,7 +33,10 @@ export function RecitationButton({
   compact = false,
 }: RecitationButtonProps) {
   const [playing, setPlaying] = useState(false);
-  const [durationSec, setDurationSec] = useState<number | null>(null);
+  const [loading, setLoading] = useState(false);
+  const [currentTime, setCurrentTime] = useState(0);
+  const [duration, setDuration] = useState(0);
+  const [usingSpeechFallback, setUsingSpeechFallback] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
   const stopAll = useCallback(() => {
@@ -29,6 +48,8 @@ export function RecitationButton({
       window.speechSynthesis.cancel();
     }
     setPlaying(false);
+    setLoading(false);
+    setCurrentTime(0);
   }, []);
 
   useEffect(() => {
@@ -37,9 +58,17 @@ export function RecitationButton({
     };
   }, [stopAll]);
 
+  useEffect(() => {
+    stopAll();
+    setDuration(0);
+    setUsingSpeechFallback(false);
+    audioRef.current = null;
+  }, [verseRef, stopAll]);
+
   const fallbackSpeech = useCallback(() => {
     if (typeof window === "undefined" || !("speechSynthesis" in window)) {
       setPlaying(false);
+      setLoading(false);
       return;
     }
     window.speechSynthesis.cancel();
@@ -60,45 +89,103 @@ export function RecitationButton({
       utterance.lang = "en-IN";
       utterance.rate = 0.92;
     }
-    utterance.onend = () => setPlaying(false);
-    utterance.onerror = () => setPlaying(false);
+    utterance.onstart = () => {
+      setLoading(false);
+      setPlaying(true);
+    };
+    utterance.onend = () => {
+      setPlaying(false);
+      setCurrentTime(0);
+    };
+    utterance.onerror = () => {
+      setPlaying(false);
+      setLoading(false);
+    };
+    setUsingSpeechFallback(true);
+    setLoading(false);
     setPlaying(true);
     window.speechSynthesis.speak(utterance);
   }, [sanskrit, english]);
 
+  const ensureAudioElement = useCallback(() => {
+    const src = verseRef ? getAudioUrlForReference(verseRef) : null;
+    if (!src || !verseRef) return null;
+    const normalizedRef = verseRef.replace("-", ".").trim();
+
+    if (audioRef.current && audioRef.current.dataset.ref === normalizedRef) {
+      return audioRef.current;
+    }
+
+    if (audioRef.current) {
+      audioRef.current.pause();
+    }
+
+    const el = new Audio(src);
+    el.preload = "metadata";
+    el.dataset.ref = normalizedRef;
+
+    el.onloadedmetadata = () => {
+      if (Number.isFinite(el.duration) && el.duration > 0) {
+        setDuration(el.duration);
+      }
+    };
+    el.ontimeupdate = () => {
+      setCurrentTime(el.currentTime || 0);
+      if (Number.isFinite(el.duration) && el.duration > 0) {
+        setDuration(el.duration);
+      }
+    };
+    el.onwaiting = () => {
+      setLoading(true);
+    };
+    el.oncanplay = () => {
+      setLoading(false);
+    };
+    el.onplay = () => {
+      setLoading(false);
+      setPlaying(true);
+    };
+    el.onpause = () => {
+      setPlaying(false);
+    };
+    el.onended = () => {
+      setPlaying(false);
+      setCurrentTime(0);
+    };
+    el.onerror = () => {
+      setLoading(false);
+      setPlaying(false);
+      fallbackSpeech();
+    };
+
+    audioRef.current = el;
+    return el;
+  }, [verseRef, fallbackSpeech]);
+
   const handleToggle = async () => {
     if (playing) {
-      stopAll();
+      if (audioRef.current && !usingSpeechFallback) {
+        audioRef.current.pause();
+      } else if (typeof window !== "undefined" && "speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+      }
+      setPlaying(false);
       return;
     }
 
-    if (verseRef) {
-      const normalizedRef = verseRef.replace("-", ".").trim();
-      const src = `/audio/recitation/${normalizedRef}.mp3`;
+    const src = verseRef ? getAudioUrlForReference(verseRef) : null;
+    if (src) {
       try {
-        if (!audioRef.current || audioRef.current.dataset.ref !== normalizedRef) {
-          if (audioRef.current) {
-            audioRef.current.pause();
-          }
-          const el = new Audio(src);
-          el.dataset.ref = normalizedRef;
-          el.onloadedmetadata = () => {
-            if (Number.isFinite(el.duration) && el.duration > 0) {
-              setDurationSec(Math.round(el.duration));
-            }
-          };
-          el.onended = () => setPlaying(false);
-          el.onerror = () => {
-            setPlaying(false);
-            fallbackSpeech();
-          };
-          audioRef.current = el;
+        setLoading(true);
+        const el = ensureAudioElement();
+        if (!el) {
+          fallbackSpeech();
+          return;
         }
-        setPlaying(true);
-        await audioRef.current.play();
+        await el.play();
         return;
       } catch {
-        setPlaying(false);
+        setLoading(false);
         fallbackSpeech();
         return;
       }
@@ -107,34 +194,77 @@ export function RecitationButton({
     fallbackSpeech();
   };
 
-  const formattedTime =
-    durationSec !== null
-      ? `${Math.floor(durationSec / 60)}:${String(durationSec % 60).padStart(2, "0")}`
-      : "MP3";
+  const handleSeek = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const nextSec = Number(e.target.value);
+    setCurrentTime(nextSec);
+    if (audioRef.current && !usingSpeechFallback) {
+      audioRef.current.currentTime = nextSec;
+    }
+  };
+
+  const progressPct =
+    duration > 0 ? Math.min(100, Math.max(0, (currentTime / duration) * 100)) : 0;
 
   return (
-    <button
-      type="button"
-      onClick={handleToggle}
-      className={`inline-flex items-center gap-2 rounded-full font-semibold transition-all cursor-pointer ${
-        compact
-          ? "bg-white/12 px-3 py-1.5 text-xs text-[#FDF6E8] hover:bg-white/20"
-          : "bg-[#F0C878] px-4 py-2 text-xs text-[#3A1A0F] shadow-sm hover:bg-[#f5d38c]"
+    <div
+      className={`rounded-2xl border border-[#FDF6E8]/15 bg-[#FDF6E8]/10 ${
+        compact ? "p-2.5" : "p-3.5"
       }`}
     >
-      {playing ? (
-        <>
-          <Square className="h-3.5 w-3.5 fill-current" />
-          <span>Stop</span>
-        </>
-      ) : (
-        <>
-          <Play className="h-3.5 w-3.5 fill-current" />
-          <span>Listen</span>
-          <span className="opacity-80 font-mono text-[11px]">{formattedTime}</span>
-          {!compact && <Volume2 className="h-3.5 w-3.5 opacity-80" />}
-        </>
-      )}
-    </button>
+      <div className="flex items-center justify-between gap-3">
+        <div className="flex items-center gap-2.5 min-w-0">
+          <button
+            type="button"
+            onClick={handleToggle}
+            aria-label={playing ? "Pause recitation" : "Play recitation"}
+            className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#F0C878] text-[#3A1A0F] shadow-2xs transition-transform hover:scale-105 cursor-pointer"
+          >
+            {playing ? (
+              <Pause className="h-3.5 w-3.5 fill-current" />
+            ) : (
+              <Play className="h-3.5 w-3.5 fill-current ml-0.5" />
+            )}
+          </button>
+
+          <div className="min-w-0">
+            <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.12em] text-[#F6E3C0]">
+              <Volume2 className="h-3 w-3 text-[#F0C878] shrink-0" />
+              <span className="truncate">
+                {loading
+                  ? "Loading recitation…"
+                  : usingSpeechFallback
+                    ? "Voice recitation"
+                    : `Sanskrit Recitation${verseRef ? ` · ${verseRef}` : ""}`}
+              </span>
+            </div>
+            <div className="text-[11px] font-mono text-[#F6E3C0]/80">
+              {formatClock(currentTime)}
+              {duration > 0 ? ` / ${formatClock(duration)}` : ""}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div className="mt-2.5 flex items-center gap-2">
+        <div className="relative h-2 flex-1 overflow-hidden rounded-full bg-[#FDF6E8]/18">
+          <div
+            className="h-full rounded-full bg-[#F0C878] transition-[width] duration-150"
+            style={{ width: `${progressPct}%` }}
+          />
+          {duration > 0 && (
+            <input
+              type="range"
+              min={0}
+              max={duration}
+              step={0.1}
+              value={currentTime}
+              onChange={handleSeek}
+              aria-label="Seek audio position"
+              className="absolute inset-0 h-full w-full cursor-pointer opacity-0"
+            />
+          )}
+        </div>
+      </div>
+    </div>
   );
 }
