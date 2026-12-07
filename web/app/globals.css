@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+:root {
+  --cream: #FBF3E6;
+  --cream-soft: #F5E6CC;
+  --cream-pill: #F1E3CC;
+  --cream-indicator: #F3DDBA;
+  --card: #FFFBF4;
+  --maroon: #5A2A18;
+  --maroon-mid: #7A3418;
+  --deep-maroon: #3A1A0F;
+  --saffron: #D9822B;
+  --gold: #F0C878;
+  --gold-soft: #F6E3C0;
+  --parchment: #FDF6E8;
+  --muted: #8A7566;
+  --border-warm: #E8D7BE;
+}
+
+@theme inline {
+  --color-cream: var(--cream);
+  --color-cream-soft: var(--cream-soft);
+  --color-cream-pill: var(--cream-pill);
+  --color-cream-indicator: var(--cream-indicator);
+  --color-card: var(--card);
+  --color-maroon: var(--maroon);
+  --color-maroon-mid: var(--maroon-mid);
+  --color-deep-maroon: var(--deep-maroon);
+  --color-saffron: var(--saffron);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-parchment: var(--parchment);
+  --color-muted: var(--muted);
+  --color-border-warm: var(--border-warm);
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+  --font-devanagari: var(--font-devanagari);
+}
+
+html,
+body {
+  background-color: var(--cream);
+  color: var(--deep-maroon);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif), Georgia, serif;
+}
+
+.font-devanagari {
+  font-family: var(--font-devanagari), "Noto Sans Devanagari", sans-serif;
+}
+
+.verse-gradient-card {
+  background: linear-gradient(135deg, #7A3418 0%, #3A1A0F 100%);
+}
+
+.verse-gradient-subtle {
+  background: linear-gradient(145deg, #692C14 0%, #3A1A0F 100%);
+}
+
+/* Custom subtle warm scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FBF3E6;
+}
+::-webkit-scrollbar-thumb {
+  background: #DFC9A8;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C7AB82;
+}

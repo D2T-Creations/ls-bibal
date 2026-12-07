@@ -1,37 +1,27 @@
 # GitaLock
 
-An offline-first Bhagavad Gita companion built with Flutter.
+GitaLock is organized as a small monorepo:
 
-## Current content
+- `app/` — Flutter mobile/desktop application, native platform projects, bundled content, assets, tests and scripts.
+- `web/` — Next.js website for the web version of GitaLock (scaffold to be added).
+- `content/` — shared content provenance and licensing notes.
+- `docs/` — product requirements and project documentation.
 
-- Complete Bhagavad Gita: **18 chapters and 700 verses**.
-- Hindi translation and original Sanskrit (Devanagari) bundled in `lib/verses.dart`.
-- Daily verse, theme-filtered library and locally saved favourites.
-- No verse API call is needed at runtime; the app works offline.
-- Hindi translation source: Hansi Gita Bhawan Trust. See [content/GITA_SOURCE_AND_LICENSE.md](content/GITA_SOURCE_AND_LICENSE.md) for attribution and reuse terms.
-- The source JSON snapshot is preserved at `assets/data/gita_corpus.json`.
+## Flutter app
 
-The Sanskrit text is stated by the source as public domain. The Hindi translation is copyrighted by Hansi Gita Bhawan Trust, which explicitly permits it to be quoted, taught from and built on with attribution and a link to its research page. Do not remove that attribution.
-
-## Run and validate
+Run Flutter commands from `app/`:
 
 ```bash
+cd app
 flutter pub get
 flutter analyze
 flutter test
 flutter run
-```
-
-Build Android debug APK:
-
-```bash
 flutter build apk --debug
 ```
 
-## Content updates
+The Flutter app includes the Bhagavad Gita corpus and its Android live-wallpaper integration. See `content/GITA_SOURCE_AND_LICENSE.md` for content attribution and reuse terms.
 
-The checked-in corpus is a snapshot, not a runtime API dependency. Review source corrections and licence terms before updating it. Verify that all 18 chapters and 700 unique references remain present after any update.
+## Web app
 
-## Android wallpaper
-
-The Android live wallpaper integration is a best-effort native wallpaper surface. Android/OEM behaviour determines whether it can be selected for the lock screen and when it refreshes; it is not a guaranteed per-unlock callback.
+The separate Next.js application will be initialized in `web/`. It is intentionally independent of the Flutter web target, which remains at `app/web/`.

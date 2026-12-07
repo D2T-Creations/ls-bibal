@@ -40,9 +40,19 @@ app.*.symbols
 app.*.map.json
 
 # Android Studio will place build artifacts here
-/android/app/debug
-/android/app/profile
-/android/app/release
+/app/android/app/debug
+/app/android/app/profile
+/app/android/app/release
 
 # Widget Preview related
 .widget_preview/
+
+# Flutter build output after the app/ monorepo split
+/app/.dart_tool/
+/app/.flutter-plugins-dependencies
+/app/build/
+
+# Next.js
+/web/node_modules/
+/web/.next/
+/web/out/

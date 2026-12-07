@@ -1,0 +1,4910 @@
+{
+  "source": "GitaDeep",
+  "audio_source_page": "https://gitadeep.com/en/sources",
+  "audio_pattern": "https://gitadeep.com/audio/recitation/{chapter}.{verse}.mp3",
+  "license_claim": "Apache-2.0 (as stated by GitaDeep on its Sources & licensing page; verify current terms/attribution before redistribution)",
+  "count": 700,
+  "total_bytes": 61599632,
+  "files": [
+    {
+      "reference": "1.1",
+      "file": "1.1.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.1.mp3",
+      "bytes": 107564,
+      "sha256": "45722612f8883aefd6593f2de451abac8687dc80ea1da282fc3c5f21edb333ea"
+    },
+    {
+      "reference": "1.2",
+      "file": "1.2.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.2.mp3",
+      "bytes": 101996,
+      "sha256": "7e1086ef68539e4abe029a3f2cd67adc8beb54e4c4c477b5389b3b09c25bc9c7"
+    },
+    {
+      "reference": "1.3",
+      "file": "1.3.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.3.mp3",
+      "bytes": 86252,
+      "sha256": "5b9edb6d8a41be951828c643afd6df1efaec26c89c683a029c4f98203205dcad"
+    },
+    {
+      "reference": "1.4",
+      "file": "1.4.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.4.mp3",
+      "bytes": 80876,
+      "sha256": "6baa4fc0b677ecec127e516938b765ed911b8a278a101fde7a7eab1423663c88"
+    },
+    {
+      "reference": "1.5",
+      "file": "1.5.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.5.mp3",
+      "bytes": 86444,
+      "sha256": "78d1a8cc966176bc697c827351664773e7c48468295249de6fc9ce7ef903ff96"
+    },
+    {
+      "reference": "1.6",
+      "file": "1.6.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.6.mp3",
+      "bytes": 89132,
+      "sha256": "85df53ed3757ad755b246295b06975062fe62871cd7c4bad7f69527374b437c0"
+    },
+    {
+      "reference": "1.7",
+      "file": "1.7.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.7.mp3",
+      "bytes": 86636,
+      "sha256": "6e2684c75e837c12c724c6a1f7388ff49c1e4862df823a304b3d92a9911fafcb"
+    },
+    {
+      "reference": "1.8",
+      "file": "1.8.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.8.mp3",
+      "bytes": 85676,
+      "sha256": "7178fae2851f06b7d5a03185e1460acec9b3a618ce7051234529970d99971bae"
+    },
+    {
+      "reference": "1.9",
+      "file": "1.9.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.9.mp3",
+      "bytes": 84332,
+      "sha256": "cdae0695413b8ec50082ed9e1bca3c32b801b32f176b7d40307deb6482b02d39"
+    },
+    {
+      "reference": "1.10",
+      "file": "1.10.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.10.mp3",
+      "bytes": 90284,
+      "sha256": "a98ef54650fd88066b7019666ea031680b9439c0d5afcaac0debdf0afc7c6140"
+    },
+    {
+      "reference": "1.11",
+      "file": "1.11.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.11.mp3",
+      "bytes": 80108,
+      "sha256": "79117509cb8df1a90b73fd717467ae2e48f4546ab3d030f9984aa23f261b4c5b"
+    },
+    {
+      "reference": "1.12",
+      "file": "1.12.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.12.mp3",
+      "bytes": 86444,
+      "sha256": "6dab50710d96fb844fdcc7d6c9e0f915cd7dc19ee8b019b2b680a0fbe837f934"
+    },
+    {
+      "reference": "1.13",
+      "file": "1.13.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.13.mp3",
+      "bytes": 78572,
+      "sha256": "3e51629966039e497e75905d197c78ff69ade3ef6a297a1bd8b5b00d02d267e5"
+    },
+    {
+      "reference": "1.14",
+      "file": "1.14.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.14.mp3",
+      "bytes": 85100,
+      "sha256": "c50c34f1652c8ad145ebb2391b87f010483a6945077915578bbce5bb981a5ddb"
+    },
+    {
+      "reference": "1.15",
+      "file": "1.15.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.15.mp3",
+      "bytes": 91052,
+      "sha256": "190ac4bad2bd0b5edb00fc1ce35e199187904a673682062cb8823cffbbc59fd6"
+    },
+    {
+      "reference": "1.16",
+      "file": "1.16.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.16.mp3",
+      "bytes": 80684,
+      "sha256": "be881ac3a7a0cc22c1dd35852eaccce6af3a383d719d4d937d6da429c3811170"
+    },
+    {
+      "reference": "1.17",
+      "file": "1.17.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.17.mp3",
+      "bytes": 87212,
+      "sha256": "580eb5fcadf55f24da98d55c12d64ea0e0d3168144ab36f735ed9e0f969e31fb"
+    },
+    {
+      "reference": "1.18",
+      "file": "1.18.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.18.mp3",
+      "bytes": 80876,
+      "sha256": "a5c7c5e151c273d98a24379d250c147c9ba43004116cbfe83408c6a4faad36a4"
+    },
+    {
+      "reference": "1.19",
+      "file": "1.19.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.19.mp3",
+      "bytes": 80300,
+      "sha256": "3ab3406ed79a8a2cf3f2d6e9a038591e2c9fbba1467a6ada0b06b27e6439397d"
+    },
+    {
+      "reference": "1.20",
+      "file": "1.20.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.20.mp3",
+      "bytes": 88748,
+      "sha256": "e7cf890606caf76097da04f56dce74200094d618513edcedff3a1da70cf7faf6"
+    },
+    {
+      "reference": "1.21",
+      "file": "1.21.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.21.mp3",
+      "bytes": 103340,
+      "sha256": "21337dbd0bc3eaaa815f129d4ea221ca546974a58491a61cab90d651a5fb39f3"
+    },
+    {
+      "reference": "1.22",
+      "file": "1.22.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.22.mp3",
+      "bytes": 85676,
+      "sha256": "7f775dfb7b39d6c809f6d69b20bd0143be52f868486749e6102aff10661cc32a"
+    },
+    {
+      "reference": "1.23",
+      "file": "1.23.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.23.mp3",
+      "bytes": 88172,
+      "sha256": "f79be8fda3441bd29e4e362cb3b4280d8e845dbed8cabf73ba0e9a13648d1b3b"
+    },
+    {
+      "reference": "1.24",
+      "file": "1.24.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.24.mp3",
+      "bytes": 107948,
+      "sha256": "b851c0706d5dac17a3055ffba4b616f65b8542813e06a020a77c9a6b12966c4c"
+    },
+    {
+      "reference": "1.25",
+      "file": "1.25.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.25.mp3",
+      "bytes": 86636,
+      "sha256": "8331e21917ed6b05c774915af0277dc776452baa1c5d8911a4443faa87063b69"
+    },
+    {
+      "reference": "1.26",
+      "file": "1.26.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.26.mp3",
+      "bytes": 93164,
+      "sha256": "847b6f8dd1301b1fd964ffa889da8ff1808c17b771504cc42aec156566383c85"
+    },
+    {
+      "reference": "1.27",
+      "file": "1.27.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.27.mp3",
+      "bytes": 83948,
+      "sha256": "c2ccce676c97679ab04df51e1735c4046d832924ba7107a8e8e9bb58dedd0c50"
+    },
+    {
+      "reference": "1.28",
+      "file": "1.28.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.28.mp3",
+      "bytes": 104108,
+      "sha256": "1efe64336501f409f569df5abff85c8f412356a886f6ce2dcb0529630c3b07ab"
+    },
+    {
+      "reference": "1.29",
+      "file": "1.29.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.29.mp3",
+      "bytes": 76844,
+      "sha256": "299d4a19312ab2045404bfb231aac26b3d770af47148375467c9387f76ce4fa5"
+    },
+    {
+      "reference": "1.30",
+      "file": "1.30.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.30.mp3",
+      "bytes": 81452,
+      "sha256": "40eccd4633f37813234943155a859965d73c29a9d68a94d1425e4ffe7209315b"
+    },
+    {
+      "reference": "1.31",
+      "file": "1.31.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.31.mp3",
+      "bytes": 78764,
+      "sha256": "c90a762c829d46e4c0dee320a64a9df2294a44f25d13a7e2380c936258a912ec"
+    },
+    {
+      "reference": "1.32",
+      "file": "1.32.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.32.mp3",
+      "bytes": 84908,
+      "sha256": "df2f2612e5f25bf55f03b7d892750a9c8b40e10c1ad9d007d3178d7f39874826"
+    },
+    {
+      "reference": "1.33",
+      "file": "1.33.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.33.mp3",
+      "bytes": 90668,
+      "sha256": "e17c14b10d6ab998acb69a5d6f660ffe4f4d454a0e970e4bb587160f13cc7840"
+    },
+    {
+      "reference": "1.34",
+      "file": "1.34.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.34.mp3",
+      "bytes": 88364,
+      "sha256": "c56b7443852a0b77e13e98fb20e565cdcc9ed85d9754cd0dcc0ee2dfc517fd18"
+    },
+    {
+      "reference": "1.35",
+      "file": "1.35.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.35.mp3",
+      "bytes": 80684,
+      "sha256": "7165ad13819b1a97f2a1efef7bf88eb5184edf0c993ca70be69085577602c161"
+    },
+    {
+      "reference": "1.36",
+      "file": "1.36.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.36.mp3",
+      "bytes": 91052,
+      "sha256": "328a05293c769b00beb90c78df4ee68f0d0c81f2066fed3cc42c7d44ddaccc6f"
+    },
+    {
+      "reference": "1.37",
+      "file": "1.37.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.37.mp3",
+      "bytes": 87020,
+      "sha256": "987cd8367f64f1b9cc789554d006e1ee7d28137b19f25e48dab98a8ec80aa4a2"
+    },
+    {
+      "reference": "1.38",
+      "file": "1.38.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.38.mp3",
+      "bytes": 82796,
+      "sha256": "6819c9eaea5cd92762826d02ac4d3e7b7a8fdecb75e882d56e6418b1b2f6f8e9"
+    },
+    {
+      "reference": "1.39",
+      "file": "1.39.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.39.mp3",
+      "bytes": 86444,
+      "sha256": "83712090996bc9323e32cb10d40d54981a75f38752f6c254daa906454a968254"
+    },
+    {
+      "reference": "1.40",
+      "file": "1.40.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.40.mp3",
+      "bytes": 84332,
+      "sha256": "85ae279c24cedcbc8ffdda8d9ac67eecf1b356ee12a559df7bd5131574c9317d"
+    },
+    {
+      "reference": "1.41",
+      "file": "1.41.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.41.mp3",
+      "bytes": 85100,
+      "sha256": "d98d9add52d26d4116e467a852bf8846b9f367145ce0d7b735f213eb05a7bf8f"
+    },
+    {
+      "reference": "1.42",
+      "file": "1.42.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.42.mp3",
+      "bytes": 82028,
+      "sha256": "3fd1089bc0c33593595b6dbf52e58d9e718fb79488948891ba239b2d2a245456"
+    },
+    {
+      "reference": "1.43",
+      "file": "1.43.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.43.mp3",
+      "bytes": 89516,
+      "sha256": "16a96f116745c2b2ba968f8bf938f752dd9e8c3783bf36f03c487332d9810f3a"
+    },
+    {
+      "reference": "1.44",
+      "file": "1.44.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.44.mp3",
+      "bytes": 81260,
+      "sha256": "b088675d139db33e2708b21e2a8bfd5f2ad25fdc70d0cbbf409a9c3a2ffd3947"
+    },
+    {
+      "reference": "1.45",
+      "file": "1.45.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.45.mp3",
+      "bytes": 81452,
+      "sha256": "eff487ed70fe0fe3c7180167e0d73641a094914a285b38322d2b14ceb1a7eaac"
+    },
+    {
+      "reference": "1.46",
+      "file": "1.46.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.46.mp3",
+      "bytes": 87596,
+      "sha256": "3622ceb00b359c84578e3834843f52763017a9fb677d062d5eeb54d03a147499"
+    },
+    {
+      "reference": "1.47",
+      "file": "1.47.mp3",
+      "url": "https://gitadeep.com/audio/recitation/1.47.mp3",
+      "bytes": 100652,
+      "sha256": "678bcf953e849dbcc7a7671bd177617d7f67f03f8b6c2dc654ea88eb2037dc9d"
+    },
+    {
+      "reference": "2.1",
+      "file": "2.1.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.1.mp3",
+      "bytes": 105260,
+      "sha256": "3afec8fa476558669b5d119b5880ccf6dc82d680e0e05618861628f87e769f87"
+    },
+    {
+      "reference": "2.2",
+      "file": "2.2.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.2.mp3",
+      "bytes": 99308,
+      "sha256": "08c0f50c4f7389629d510ab0f02f3ba58c9223814f0d99a7c3331753852df0ff"
+    },
+    {
+      "reference": "2.3",
+      "file": "2.3.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.3.mp3",
+      "bytes": 84716,
+      "sha256": "1810090a6291969f31274269f302de5c0c7ee3281412be2f2b4e400ac6bdfd11"
+    },
+    {
+      "reference": "2.4",
+      "file": "2.4.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.4.mp3",
+      "bytes": 103724,
+      "sha256": "f25f16b8f0b8b2c2c1659914e5fbbd1a16e23cc3c5e7fc3f9289620189ce7c02"
+    },
+    {
+      "reference": "2.5",
+      "file": "2.5.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.5.mp3",
+      "bytes": 105260,
+      "sha256": "cff9d62fe83732e509159f184d45fa97bba628fefc37d5a5f9ce4cf546589788"
+    },
+    {
+      "reference": "2.6",
+      "file": "2.6.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.6.mp3",
+      "bytes": 107948,
+      "sha256": "3a54725ee1ec20fa9a2b2aed10582bcd12f7a18756a3cd99b6bac279842b489f"
+    },
+    {
+      "reference": "2.7",
+      "file": "2.7.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.7.mp3",
+      "bytes": 106412,
+      "sha256": "987540f21ac2e99f693d8e3872ed15ea356c8ae936f26232ab70a90c4098a62b"
+    },
+    {
+      "reference": "2.8",
+      "file": "2.8.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.8.mp3",
+      "bytes": 106796,
+      "sha256": "c4ff3311cdbacb9ddecf4ebc31f961cf789c76fda7773734b6bbf453d12579d1"
+    },
+    {
+      "reference": "2.9",
+      "file": "2.9.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.9.mp3",
+      "bytes": 103916,
+      "sha256": "f000f190aff372a6c3a7a8d8d7cf5fa283ad289184ffae00a2e5e593214ed541"
+    },
+    {
+      "reference": "2.10",
+      "file": "2.10.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.10.mp3",
+      "bytes": 78764,
+      "sha256": "8a2c4c4361c2dd5018e6b8b7c68c3cf19588445dbda4933484c14b4a2bfd37e9"
+    },
+    {
+      "reference": "2.11",
+      "file": "2.11.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.11.mp3",
+      "bytes": 110636,
+      "sha256": "ed0ec0aa8e33b188b2af4c26f966231e07d1803b442e02b167861da75f9a1bbc"
+    },
+    {
+      "reference": "2.12",
+      "file": "2.12.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.12.mp3",
+      "bytes": 84140,
+      "sha256": "9d68d5682643f5facdf0904fd76bd02432abcf6c5403cedbffd80ad5c820ba11"
+    },
+    {
+      "reference": "2.13",
+      "file": "2.13.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.13.mp3",
+      "bytes": 87212,
+      "sha256": "b64227e386627cfcea64e8fbfc440638fbcf1af0223a6134a70916c1dde62291"
+    },
+    {
+      "reference": "2.14",
+      "file": "2.14.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.14.mp3",
+      "bytes": 89324,
+      "sha256": "589aad66f4cca00649838548035ecd7c932823893aa569cb0c71e0e7055c519b"
+    },
+    {
+      "reference": "2.15",
+      "file": "2.15.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.15.mp3",
+      "bytes": 77804,
+      "sha256": "55407c761e3c65b557023db282a6f00e2ed501ae73ced53141ff7b778afe8f7a"
+    },
+    {
+      "reference": "2.16",
+      "file": "2.16.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.16.mp3",
+      "bytes": 85292,
+      "sha256": "c429294e74503bc15cb48fa8f05ab9ca51113c1a1283f992d6732639b4855d97"
+    },
+    {
+      "reference": "2.17",
+      "file": "2.17.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.17.mp3",
+      "bytes": 78380,
+      "sha256": "6a3a4db3a84e3faff1adc59bd6d444ae64ddb6878302da5124c563df89d389db"
+    },
+    {
+      "reference": "2.18",
+      "file": "2.18.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.18.mp3",
+      "bytes": 86636,
+      "sha256": "220ad4d9c3280f4ef818385939419b9c5eee840b2b4099996eaa284d3b27a4c8"
+    },
+    {
+      "reference": "2.19",
+      "file": "2.19.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.19.mp3",
+      "bytes": 85676,
+      "sha256": "f73514e645da1216e40c94221695ddec02207d6c9cb401d586484a5d6742557b"
+    },
+    {
+      "reference": "2.20",
+      "file": "2.20.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.20.mp3",
+      "bytes": 106988,
+      "sha256": "5a6ab45241f9f1cc053c42525746b1f1d39fa96d5eb66daede4ced9e212f440d"
+    },
+    {
+      "reference": "2.21",
+      "file": "2.21.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.21.mp3",
+      "bytes": 81068,
+      "sha256": "6b0986b4e28034995a137af69e7db4d39dbb112a9b1d7f408022ec3553ad0af2"
+    },
+    {
+      "reference": "2.22",
+      "file": "2.22.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.22.mp3",
+      "bytes": 104300,
+      "sha256": "a333654e68a0cbaa98f58baab750a705b03da7c7996b62d39e2007be88402f56"
+    },
+    {
+      "reference": "2.23",
+      "file": "2.23.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.23.mp3",
+      "bytes": 80876,
+      "sha256": "60e139c96882e3c071335eb1c8ed64f151a3c67ac21e9ef4a15b08b6c4ff3484"
+    },
+    {
+      "reference": "2.24",
+      "file": "2.24.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.24.mp3",
+      "bytes": 85484,
+      "sha256": "3626ef21836ced73292cd7e4d385c9c0e3dfd41bacb371fe083014e553774e27"
+    },
+    {
+      "reference": "2.25",
+      "file": "2.25.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.25.mp3",
+      "bytes": 79916,
+      "sha256": "15c1d933a448f8d2db40ddd2eb328d861ee345f5342d3bcbe2a32d62e13287d2"
+    },
+    {
+      "reference": "2.26",
+      "file": "2.26.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.26.mp3",
+      "bytes": 83948,
+      "sha256": "a8af2d3a1c0438a37c285a19a861eb9d339e01a5bfcd70e2e72bb6d34aab4537"
+    },
+    {
+      "reference": "2.27",
+      "file": "2.27.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.27.mp3",
+      "bytes": 83564,
+      "sha256": "972c9ddb5e9f84cdb73b0d60f7f5f1cc9ccb56c0d7dc2c0e14616496c9b0d42b"
+    },
+    {
+      "reference": "2.28",
+      "file": "2.28.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.28.mp3",
+      "bytes": 81644,
+      "sha256": "1bf0eea6f12d58b8e30f10fc7adbc6b66fd8f163e25b66d502d1cde879b57cb7"
+    },
+    {
+      "reference": "2.29",
+      "file": "2.29.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.29.mp3",
+      "bytes": 107948,
+      "sha256": "18f5f026d71bdd7ef6749ab969a84676e26e59acf140dc936521573038fc6c7f"
+    },
+    {
+      "reference": "2.30",
+      "file": "2.30.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.30.mp3",
+      "bytes": 87212,
+      "sha256": "635b4ab9ddc8a9f5248692f6506d73182b44ca067006ade0fa2f255c83d7e429"
+    },
+    {
+      "reference": "2.31",
+      "file": "2.31.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.31.mp3",
+      "bytes": 78956,
+      "sha256": "4e0dbc0bf6211abae8f6e24135c8f14e0acbe7ac47536acb553be19297b79f1a"
+    },
+    {
+      "reference": "2.32",
+      "file": "2.32.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.32.mp3",
+      "bytes": 87596,
+      "sha256": "6b55b70da3c701357b341eb7e0b865c70b62d69d76e49c15ecb116c03757832d"
+    },
+    {
+      "reference": "2.33",
+      "file": "2.33.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.33.mp3",
+      "bytes": 79916,
+      "sha256": "f92180a927aa5c2eb67035852694ada7d04514046a3225611fe9cc4695bb349c"
+    },
+    {
+      "reference": "2.34",
+      "file": "2.34.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.34.mp3",
+      "bytes": 85292,
+      "sha256": "396279554bb487bfe627ecf7e15a7ae1343053ae6b68b29e703b11e076b343da"
+    },
+    {
+      "reference": "2.35",
+      "file": "2.35.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.35.mp3",
+      "bytes": 89324,
+      "sha256": "6502ccf174ffc940127757fb3695a80effbec4433eacdeb7c74278a4369510a5"
+    },
+    {
+      "reference": "2.36",
+      "file": "2.36.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.36.mp3",
+      "bytes": 82796,
+      "sha256": "174fdcc205a2502d62bcc4a774a9f3478304c7e7be2f616b202958f874ee12b6"
+    },
+    {
+      "reference": "2.37",
+      "file": "2.37.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.37.mp3",
+      "bytes": 87596,
+      "sha256": "04e1e3a32603cda9102e3f623215e8063db17c58a45e8f47e54cfceee1bb1d71"
+    },
+    {
+      "reference": "2.38",
+      "file": "2.38.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.38.mp3",
+      "bytes": 85868,
+      "sha256": "474a96dd3165ef52b3b9b97598c0b8caa9d1426668ce63fd33a409f458285697"
+    },
+    {
+      "reference": "2.39",
+      "file": "2.39.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.39.mp3",
+      "bytes": 88556,
+      "sha256": "5d94a76ee8fadb598b2e7922359972c4554d712558bc6bc41639408605ce45ae"
+    },
+    {
+      "reference": "2.40",
+      "file": "2.40.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.40.mp3",
+      "bytes": 85676,
+      "sha256": "e4653d9e3c44a88ee559493477325733e5b69549beb293d0889cbbeae763f38f"
+    },
+    {
+      "reference": "2.41",
+      "file": "2.41.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.41.mp3",
+      "bytes": 82604,
+      "sha256": "e7a0aab8812d94f2da8838f9cd9b7a68ae4f12d352d8e4e0d519013e9f0933e3"
+    },
+    {
+      "reference": "2.42",
+      "file": "2.42.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.42.mp3",
+      "bytes": 86252,
+      "sha256": "1522ca501c636b00c13465aacdac2ea317fdf9156181f187c2fab59e89862d1b"
+    },
+    {
+      "reference": "2.43",
+      "file": "2.43.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.43.mp3",
+      "bytes": 82796,
+      "sha256": "718813aa6ba03f9318360c908aac27e02e4d39105646b16f591e7ac0ec76c1f7"
+    },
+    {
+      "reference": "2.44",
+      "file": "2.44.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.44.mp3",
+      "bytes": 87596,
+      "sha256": "b64ab0af4e338e171910dc1395aee14489b735b4607910733dcc9fbe124268cd"
+    },
+    {
+      "reference": "2.45",
+      "file": "2.45.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.45.mp3",
+      "bytes": 89324,
+      "sha256": "7cc48e7ec104f37d3eef9a804837f09eab8f1c101dfd5065497f85f624d5a9a3"
+    },
+    {
+      "reference": "2.46",
+      "file": "2.46.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.46.mp3",
+      "bytes": 87212,
+      "sha256": "e2871a578750165897801279becf70a160c52af06d5ec8b1e1c55b0c0840dc1d"
+    },
+    {
+      "reference": "2.47",
+      "file": "2.47.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.47.mp3",
+      "bytes": 86828,
+      "sha256": "df45f6096b0a108b55b01b6d443624372db4dd202b4ac141d9b5fbc051374a4f"
+    },
+    {
+      "reference": "2.48",
+      "file": "2.48.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.48.mp3",
+      "bytes": 86060,
+      "sha256": "7e41770c1184459bc14fe0c750e8a2363062b1dd32734a7dd7bd2c1c7d0103f9"
+    },
+    {
+      "reference": "2.49",
+      "file": "2.49.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.49.mp3",
+      "bytes": 81644,
+      "sha256": "82861220ea6351d171897c0cb94a7fdbefdab2502067192d7e257ec0c921b148"
+    },
+    {
+      "reference": "2.50",
+      "file": "2.50.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.50.mp3",
+      "bytes": 81836,
+      "sha256": "b4e0111d4cc12be96c6eddd7f770949a60223e74ce5a471b0a1691edbd0209be"
+    },
+    {
+      "reference": "2.51",
+      "file": "2.51.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.51.mp3",
+      "bytes": 85676,
+      "sha256": "f341cf2f622e1825b7d35d30292120f48ea0d059dde60d1659883e70369c6412"
+    },
+    {
+      "reference": "2.52",
+      "file": "2.52.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.52.mp3",
+      "bytes": 81836,
+      "sha256": "e4fc532dcc102327c8713318bf4e3a893d0a84cbcd99f2ffcfb8ff286426f454"
+    },
+    {
+      "reference": "2.53",
+      "file": "2.53.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.53.mp3",
+      "bytes": 80876,
+      "sha256": "5fda144442b732c3bf8d35bca3d772db2a9f9f41ea2234c503b56923146a5758"
+    },
+    {
+      "reference": "2.54",
+      "file": "2.54.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.54.mp3",
+      "bytes": 107756,
+      "sha256": "ad4d921417bcbcddc47624d6d7d49ccdd43ac9fc752ab00315b2fd5a383628f4"
+    },
+    {
+      "reference": "2.55",
+      "file": "2.55.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.55.mp3",
+      "bytes": 110828,
+      "sha256": "21fa22385a351beeeb8beca1ac6d8b12ac3a7457c8fa005224c52f18028cf4af"
+    },
+    {
+      "reference": "2.56",
+      "file": "2.56.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.56.mp3",
+      "bytes": 79148,
+      "sha256": "184c41f54557dfc4bf261d49d68e9e9c602a17c298d1fb79c1a3b6adc3e4b200"
+    },
+    {
+      "reference": "2.57",
+      "file": "2.57.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.57.mp3",
+      "bytes": 88172,
+      "sha256": "0bedb0944c3ffa15aa4484e48238dd8f4028e13a50f9fb87a550c19070d2b45a"
+    },
+    {
+      "reference": "2.58",
+      "file": "2.58.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.58.mp3",
+      "bytes": 89132,
+      "sha256": "235d2335d1538e832dc58459ccae0aa4546c8dcf270fb56564b6e3fbb5a1bbf3"
+    },
+    {
+      "reference": "2.59",
+      "file": "2.59.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.59.mp3",
+      "bytes": 81260,
+      "sha256": "8739493f86b51ce57d9ac112ba4e6a26fbd2db26863658ac974a610b9e8b99a3"
+    },
+    {
+      "reference": "2.60",
+      "file": "2.60.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.60.mp3",
+      "bytes": 77612,
+      "sha256": "cb832d4708c67e5d78ff2b2f46a1d7690421533515724012093aa895e5bd70df"
+    },
+    {
+      "reference": "2.61",
+      "file": "2.61.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.61.mp3",
+      "bytes": 82796,
+      "sha256": "9989cc38cab7ea2110f8f97144549fb20f62763ac3322390dedf9d8c5adb63e8"
+    },
+    {
+      "reference": "2.62",
+      "file": "2.62.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.62.mp3",
+      "bytes": 90668,
+      "sha256": "162a2f2f2bb2ddb11c45d8b97f5b664065e4202fb9a2210b33d5887962c32453"
+    },
+    {
+      "reference": "2.63",
+      "file": "2.63.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.63.mp3",
+      "bytes": 89708,
+      "sha256": "6e43998455410275d791169b788c79c7a7b255833ab427e433745879a16856f2"
+    },
+    {
+      "reference": "2.64",
+      "file": "2.64.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.64.mp3",
+      "bytes": 82604,
+      "sha256": "742ce6691a4715dbde6b1c941211c0c88bb1b5e6b22d668ea4c70866f387e485"
+    },
+    {
+      "reference": "2.65",
+      "file": "2.65.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.65.mp3",
+      "bytes": 84908,
+      "sha256": "52166519d140fefcbb6a2d41fc6bea4ea9427052e83bf4a1e66e458f1ea31e33"
+    },
+    {
+      "reference": "2.66",
+      "file": "2.66.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.66.mp3",
+      "bytes": 81836,
+      "sha256": "17cc85ee546ba492ef352acdddcad37d2ce12e50f646fc770c3979d2091c64c6"
+    },
+    {
+      "reference": "2.67",
+      "file": "2.67.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.67.mp3",
+      "bytes": 80876,
+      "sha256": "cc52dbf582e1cfb19fa3195f5d2c9406becf272c4c836f8e62b84406a2e9edd9"
+    },
+    {
+      "reference": "2.68",
+      "file": "2.68.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.68.mp3",
+      "bytes": 88556,
+      "sha256": "944d79dded485e487c35ce0b573cf9168150ac1733034d0d954485e015debb82"
+    },
+    {
+      "reference": "2.69",
+      "file": "2.69.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.69.mp3",
+      "bytes": 88364,
+      "sha256": "2ba31b67d975f11de671ccc5f2fed57ed2eb6a5503c592a24ae99e1579e4085f"
+    },
+    {
+      "reference": "2.70",
+      "file": "2.70.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.70.mp3",
+      "bytes": 100268,
+      "sha256": "1f16a699be2584f1c35c6f26f2b2443fda6b68b09317a8bdda13ef3eed34db95"
+    },
+    {
+      "reference": "2.71",
+      "file": "2.71.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.71.mp3",
+      "bytes": 82604,
+      "sha256": "555707b2b52098a6f798080a73d510ab37f1428889863ee8a2819c73477121b0"
+    },
+    {
+      "reference": "2.72",
+      "file": "2.72.mp3",
+      "url": "https://gitadeep.com/audio/recitation/2.72.mp3",
+      "bytes": 86060,
+      "sha256": "e8f76751d1fe48e3a7455c6f9988c89999579125bb3fb8cb7e74334e234d68e8"
+    },
+    {
+      "reference": "3.1",
+      "file": "3.1.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.1.mp3",
+      "bytes": 103724,
+      "sha256": "f130d4c9e06899890d5d46f8406e69151e4a320c1d504bb161b76072fe8879a9"
+    },
+    {
+      "reference": "3.2",
+      "file": "3.2.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.2.mp3",
+      "bytes": 85100,
+      "sha256": "9f998eea4ea92aa45d57c7286f9e80f2f3b86898375f07bf731315c349b84fb6"
+    },
+    {
+      "reference": "3.3",
+      "file": "3.3.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.3.mp3",
+      "bytes": 111788,
+      "sha256": "aa7a2316900274a190fb141126ece28b04581f8ebd09adc428c7e5957c28e323"
+    },
+    {
+      "reference": "3.4",
+      "file": "3.4.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.4.mp3",
+      "bytes": 80492,
+      "sha256": "7edc581b9a0e56f1e059155c095409c57e9ef85b2904ce4f7a72e17da49b0674"
+    },
+    {
+      "reference": "3.5",
+      "file": "3.5.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.5.mp3",
+      "bytes": 76460,
+      "sha256": "8d83dd93e18d4872bd0179e4faae06a49926b72e0426e30d709792dbefe53d2f"
+    },
+    {
+      "reference": "3.6",
+      "file": "3.6.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.6.mp3",
+      "bytes": 88556,
+      "sha256": "13be82fe1ebd4306de5ee09e894fc6c474b1ecda0c471977c500fef9438aa6b6"
+    },
+    {
+      "reference": "3.7",
+      "file": "3.7.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.7.mp3",
+      "bytes": 77612,
+      "sha256": "9338d947b00a5b2c10db70a748f411128ca1d5f607bcc870ac202a58ef487840"
+    },
+    {
+      "reference": "3.8",
+      "file": "3.8.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.8.mp3",
+      "bytes": 82604,
+      "sha256": "84ae3db72b689224887b988d8bed578a4973226db5ecc9a9b156481d8e672aa6"
+    },
+    {
+      "reference": "3.9",
+      "file": "3.9.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.9.mp3",
+      "bytes": 89516,
+      "sha256": "3979170fb639c5f57070912a12fc9415237e11421afdd17133d63d05edc6477a"
+    },
+    {
+      "reference": "3.10",
+      "file": "3.10.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.10.mp3",
+      "bytes": 79532,
+      "sha256": "8f2140b36f1b8c44e83642c30c836b00fd303767b71f61d28c3bc201f433e2d1"
+    },
+    {
+      "reference": "3.11",
+      "file": "3.11.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.11.mp3",
+      "bytes": 87020,
+      "sha256": "3685fe0607bd7e8deaaede64b8dd48612c33f7c28d3901792bf270d1d4cbface"
+    },
+    {
+      "reference": "3.12",
+      "file": "3.12.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.12.mp3",
+      "bytes": 93932,
+      "sha256": "aaee1a369d27cb84271fb81f21731e67dc59e7920d1e2838bca03e542676abbd"
+    },
+    {
+      "reference": "3.13",
+      "file": "3.13.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.13.mp3",
+      "bytes": 86828,
+      "sha256": "b577f81d05cb3a5c2c31b0ed3baebd9f42eb39d2771f4f0e6d404e5c1c38f677"
+    },
+    {
+      "reference": "3.14",
+      "file": "3.14.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.14.mp3",
+      "bytes": 86636,
+      "sha256": "6652b86513d3c1ef6c59a36dbf63765ded9d91f6f2712ca6d4f1a91d99820d1b"
+    },
+    {
+      "reference": "3.15",
+      "file": "3.15.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.15.mp3",
+      "bytes": 91436,
+      "sha256": "b588f81104e66bb1cc8f0ad0d1c007906d2c9b72a59412caf4b2ae8f0916a23f"
+    },
+    {
+      "reference": "3.16",
+      "file": "3.16.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.16.mp3",
+      "bytes": 80300,
+      "sha256": "023445c052dc649f7cf9a50bd853d11265cb4512d21c3ec5a426582f57c6da2a"
+    },
+    {
+      "reference": "3.17",
+      "file": "3.17.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.17.mp3",
+      "bytes": 82988,
+      "sha256": "486a5964042262b3145ed36c4dc02295fc42ee15e8832aab32fa5c0f435cd88c"
+    },
+    {
+      "reference": "3.18",
+      "file": "3.18.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.18.mp3",
+      "bytes": 84716,
+      "sha256": "d24ed856079a6ac8450364387ccd007d2de39e833bcc86de029518dd031478f7"
+    },
+    {
+      "reference": "3.19",
+      "file": "3.19.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.19.mp3",
+      "bytes": 84524,
+      "sha256": "5df0eeeadaab87892374d7908e170513c006f76a689e5aa4532774b362cb7c10"
+    },
+    {
+      "reference": "3.20",
+      "file": "3.20.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.20.mp3",
+      "bytes": 80108,
+      "sha256": "95c1b5598173f4ce08c151c4a7dc2a9596f9dcd45ef3fb7b95d7a6aa7f95b02a"
+    },
+    {
+      "reference": "3.21",
+      "file": "3.21.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.21.mp3",
+      "bytes": 79148,
+      "sha256": "f5225847c8200f19e85c0c6164ec3f96d2deaf23b39cf862d917922d2755c88f"
+    },
+    {
+      "reference": "3.22",
+      "file": "3.22.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.22.mp3",
+      "bytes": 81644,
+      "sha256": "d584e2ae3bba5e51bca44cc3a958f5c0635afcd8e56b85a73011adf7e4b63298"
+    },
+    {
+      "reference": "3.23",
+      "file": "3.23.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.23.mp3",
+      "bytes": 86060,
+      "sha256": "e4d68945a260a0c4fb5191cc4df17f31af64f27382349f95176d4c91829a2e0a"
+    },
+    {
+      "reference": "3.24",
+      "file": "3.24.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.24.mp3",
+      "bytes": 85484,
+      "sha256": "8c897e908df4986905c3712e8e67eb4b47d8cb8c90b09e5b7f08ad43422712e6"
+    },
+    {
+      "reference": "3.25",
+      "file": "3.25.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.25.mp3",
+      "bytes": 91244,
+      "sha256": "53fd3157b4dae8f4a38aa5ed3c27ed4580dca5f50b09ff4aad3376a249fea1e5"
+    },
+    {
+      "reference": "3.26",
+      "file": "3.26.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.26.mp3",
+      "bytes": 89132,
+      "sha256": "0332746f5ac94e2b514202dec14f92bc7efdad726e973b9e631b6006306be3cb"
+    },
+    {
+      "reference": "3.27",
+      "file": "3.27.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.27.mp3",
+      "bytes": 80684,
+      "sha256": "7962907e3cc10f9a38b15f7c1551edb4d11f05d9410870024e49458340fce628"
+    },
+    {
+      "reference": "3.28",
+      "file": "3.28.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.28.mp3",
+      "bytes": 78188,
+      "sha256": "ce86338d9199a80a0377ab27b00a4e09d36940484f2aadbe9072f872fae5103c"
+    },
+    {
+      "reference": "3.29",
+      "file": "3.29.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.29.mp3",
+      "bytes": 81260,
+      "sha256": "15c0d1d3bebd27b2c580a6ee2a14fe9f902b1fd27856c1ac63ca20c851e13369"
+    },
+    {
+      "reference": "3.30",
+      "file": "3.30.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.30.mp3",
+      "bytes": 85484,
+      "sha256": "4cb837d25f3e77835e99eb62915f031034250561c789309958c8f522bb85cecd"
+    },
+    {
+      "reference": "3.31",
+      "file": "3.31.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.31.mp3",
+      "bytes": 84332,
+      "sha256": "374176271911767065be534770747624aa5943019b4d6ddc8591e8f713fb9278"
+    },
+    {
+      "reference": "3.32",
+      "file": "3.32.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.32.mp3",
+      "bytes": 89324,
+      "sha256": "15917b28f2a5f0b9848b561a171bcc7a47b8539491f3a8a23a22c9c247c1aaf5"
+    },
+    {
+      "reference": "3.33",
+      "file": "3.33.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.33.mp3",
+      "bytes": 82988,
+      "sha256": "7169e8ef997a26bb6a014dd92c73ce78f881c9539540eadd206573570695e912"
+    },
+    {
+      "reference": "3.34",
+      "file": "3.34.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.34.mp3",
+      "bytes": 84908,
+      "sha256": "ce9c12d5ef254f33bc5fe3181e60b308a17124cf262461dcd768c572821c9295"
+    },
+    {
+      "reference": "3.35",
+      "file": "3.35.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.35.mp3",
+      "bytes": 86636,
+      "sha256": "dc43af04ff63647b9d2524187e1f45e2633338058ecf49c448896b6a019b0bf0"
+    },
+    {
+      "reference": "3.36",
+      "file": "3.36.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.36.mp3",
+      "bytes": 100076,
+      "sha256": "9c5ad8371603df0c95d2bb1ad508a9a6817a648dba11592ed0d30ff9a12784bf"
+    },
+    {
+      "reference": "3.37",
+      "file": "3.37.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.37.mp3",
+      "bytes": 102572,
+      "sha256": "669a45cc695489b20c541b80a490a62e7a06217f0767982444592bde6e56d23d"
+    },
+    {
+      "reference": "3.38",
+      "file": "3.38.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.38.mp3",
+      "bytes": 88748,
+      "sha256": "f794d7093c5a04e02edf79ad5ede03dce16a058621be09aa1336d58606db7afc"
+    },
+    {
+      "reference": "3.39",
+      "file": "3.39.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.39.mp3",
+      "bytes": 85868,
+      "sha256": "ebf36aa7034e733cd2966ca7a40c7a1106f32f6bdfd6c1d1523df36f0606bf47"
+    },
+    {
+      "reference": "3.40",
+      "file": "3.40.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.40.mp3",
+      "bytes": 83756,
+      "sha256": "468163f1070d11ebb0b3d32f8cc8c5d83761cea657f19d63a7cdefbf352235b6"
+    },
+    {
+      "reference": "3.41",
+      "file": "3.41.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.41.mp3",
+      "bytes": 85676,
+      "sha256": "adff5ec48527fce5c90ddfc798149d6a1414d3099f8fa9d91224ed0d941ddec5"
+    },
+    {
+      "reference": "3.42",
+      "file": "3.42.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.42.mp3",
+      "bytes": 82796,
+      "sha256": "6b6c1eb2291a5e5e053e7a8eca8631c6e9bb57eb3abb59259da420d3bada29a3"
+    },
+    {
+      "reference": "3.43",
+      "file": "3.43.mp3",
+      "url": "https://gitadeep.com/audio/recitation/3.43.mp3",
+      "bytes": 87788,
+      "sha256": "79c42c6b9bc8e7dc51d26c1eeb1b54e8c340f34ae7bb8c7117cccc2e618f9351"
+    },
+    {
+      "reference": "4.1",
+      "file": "4.1.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.1.mp3",
+      "bytes": 105644,
+      "sha256": "f4127c02f15680166b51775c28a394223dd2fe7143e101a077c261aaa39e5854"
+    },
+    {
+      "reference": "4.2",
+      "file": "4.2.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.2.mp3",
+      "bytes": 82796,
+      "sha256": "974718b9e7f40ba9c5cab2022b887fa389896e6b31d5b34424fbadcd2c9b90bc"
+    },
+    {
+      "reference": "4.3",
+      "file": "4.3.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.3.mp3",
+      "bytes": 87788,
+      "sha256": "05a2aa35b9409adce25e95c9ffd0da5b5a89c80cdd8506ab705eb3907158e339"
+    },
+    {
+      "reference": "4.4",
+      "file": "4.4.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.4.mp3",
+      "bytes": 99884,
+      "sha256": "22ee9ea9fcec9ff7315a630815b21c8fefae4a5f09f05f3892ff959051161b28"
+    },
+    {
+      "reference": "4.5",
+      "file": "4.5.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.5.mp3",
+      "bytes": 102764,
+      "sha256": "fff8a7dc99fbb23cc4ec97aacd0e7abffe8c21b956820262fa7b611d2a21899b"
+    },
+    {
+      "reference": "4.6",
+      "file": "4.6.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.6.mp3",
+      "bytes": 88556,
+      "sha256": "807f36e9e58b8b6b6036555860199cdb1dd4d2b144be12492cc3d91aa3c4140c"
+    },
+    {
+      "reference": "4.7",
+      "file": "4.7.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.7.mp3",
+      "bytes": 83756,
+      "sha256": "f2cc697d700c378fb13700bd8108007327985bdaf7c5380a678c56688b987934"
+    },
+    {
+      "reference": "4.8",
+      "file": "4.8.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.8.mp3",
+      "bytes": 87212,
+      "sha256": "cf8c9eca3c2c2a734675eafabec9113326b260c6fbcfb011c63070510009457f"
+    },
+    {
+      "reference": "4.9",
+      "file": "4.9.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.9.mp3",
+      "bytes": 84524,
+      "sha256": "f6bfde18318968ebf1f40b5230976968d302520a36c1b0d9e79c9fd87398ef8b"
+    },
+    {
+      "reference": "4.10",
+      "file": "4.10.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.10.mp3",
+      "bytes": 85100,
+      "sha256": "d213b681ff96b2b4b9a7479261ba87a66a12ee8b204a9e8dc2f13cd38fdc7dbb"
+    },
+    {
+      "reference": "4.11",
+      "file": "4.11.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.11.mp3",
+      "bytes": 92012,
+      "sha256": "15624b1f053e4015c9f1af6e5f9dbd57661e304fd6139989cf96158f2ee911a2"
+    },
+    {
+      "reference": "4.12",
+      "file": "4.12.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.12.mp3",
+      "bytes": 82988,
+      "sha256": "ffeb7512f2a3ff74c848ef058d351939bbd8cb98a82d063a6a06510d20b08e32"
+    },
+    {
+      "reference": "4.13",
+      "file": "4.13.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.13.mp3",
+      "bytes": 84716,
+      "sha256": "9d0be62a040751357960157a9d27a2b8a32c2e2d3d0d50381c2c52b5ce1fd0c8"
+    },
+    {
+      "reference": "4.14",
+      "file": "4.14.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.14.mp3",
+      "bytes": 81836,
+      "sha256": "3bcd1913448f3f72ede16be07964730072c721d2b304817f654dd2fe38821cd3"
+    },
+    {
+      "reference": "4.15",
+      "file": "4.15.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.15.mp3",
+      "bytes": 85292,
+      "sha256": "17a14bd043c809a1deb5067cadc20cf2a64322420119f2424cf7db059600f31d"
+    },
+    {
+      "reference": "4.16",
+      "file": "4.16.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.16.mp3",
+      "bytes": 84908,
+      "sha256": "43354d8b83630d8ebf568d7a22ba394abb1aa1c89fb7004f9020de7c4bf84bfa"
+    },
+    {
+      "reference": "4.17",
+      "file": "4.17.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.17.mp3",
+      "bytes": 82988,
+      "sha256": "05691343af08e54ec55e15c716584e7dec7c3bf73d126abd543325de01200992"
+    },
+    {
+      "reference": "4.18",
+      "file": "4.18.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.18.mp3",
+      "bytes": 77804,
+      "sha256": "6bf63227622c5510e5a1b4281beee708f646856db74e835adc3bfb5b8eddc41b"
+    },
+    {
+      "reference": "4.19",
+      "file": "4.19.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.19.mp3",
+      "bytes": 87596,
+      "sha256": "791da64ab6a9308e710ec49b4a81bce33d1c870a9cbcf32b66ce5b7cad86849a"
+    },
+    {
+      "reference": "4.20",
+      "file": "4.20.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.20.mp3",
+      "bytes": 84140,
+      "sha256": "871c5b20c3314306f36e436ffe1eb780a2dea89dfe3f7d5456da1f2c0442c2c0"
+    },
+    {
+      "reference": "4.21",
+      "file": "4.21.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.21.mp3",
+      "bytes": 86060,
+      "sha256": "240ae8f0d20daf8c59e09b8ef4d19093bcb10467b4ef87605357e48bc65f2aa8"
+    },
+    {
+      "reference": "4.22",
+      "file": "4.22.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.22.mp3",
+      "bytes": 87020,
+      "sha256": "0a38a67643f7165365bdee1db5e53b124f120e11bee3afa4d464d2fef020b377"
+    },
+    {
+      "reference": "4.23",
+      "file": "4.23.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.23.mp3",
+      "bytes": 84716,
+      "sha256": "edc7ebc5fd33999d9188cc5c7b4e46f9f8d6c42e312c0528cffc9d1006b49b19"
+    },
+    {
+      "reference": "4.24",
+      "file": "4.24.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.24.mp3",
+      "bytes": 88172,
+      "sha256": "5550f650162e4c0e3429a85af4301a330993c3f607d193e961bb740a8a5ffbfd"
+    },
+    {
+      "reference": "4.25",
+      "file": "4.25.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.25.mp3",
+      "bytes": 85100,
+      "sha256": "2923242ed2482482ae32f5bfa9001071f5726fc2cc3983017b432d96df978f75"
+    },
+    {
+      "reference": "4.26",
+      "file": "4.26.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.26.mp3",
+      "bytes": 81260,
+      "sha256": "70fdf6c6bee417813122048cc655b9bf43dfbff906ff46bb3dbdf2330b412f43"
+    },
+    {
+      "reference": "4.27",
+      "file": "4.27.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.27.mp3",
+      "bytes": 81836,
+      "sha256": "b24b61aeca8a0891722fe20418e9ed12b57ab6ad61ae85cd331ba5d18e9ad198"
+    },
+    {
+      "reference": "4.28",
+      "file": "4.28.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.28.mp3",
+      "bytes": 84332,
+      "sha256": "c0a10183d352af31a38e341c3a1f8fd183241b79170a8482c01bbe3c3cd0669c"
+    },
+    {
+      "reference": "4.29",
+      "file": "4.29.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.29.mp3",
+      "bytes": 87596,
+      "sha256": "a54e7c1cf81c27fb72025661fbd7d39ca6741221739d9842eac23e38349134f1"
+    },
+    {
+      "reference": "4.30",
+      "file": "4.30.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.30.mp3",
+      "bytes": 81836,
+      "sha256": "28df4f3ca665474b6e61ba24d4b9ea4f6b857b45fae6135b893cd7891491282a"
+    },
+    {
+      "reference": "4.31",
+      "file": "4.31.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.31.mp3",
+      "bytes": 86636,
+      "sha256": "b8cbe329d47c7184af58a16887510e2d8bfb414382c6ccd3c00f4223182a8b36"
+    },
+    {
+      "reference": "4.32",
+      "file": "4.32.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.32.mp3",
+      "bytes": 86060,
+      "sha256": "4ca6f5f867abe624721e7653d4d8f35a6d40431773bada3dfd95d2c35f439a60"
+    },
+    {
+      "reference": "4.33",
+      "file": "4.33.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.33.mp3",
+      "bytes": 89324,
+      "sha256": "4488c33e31ab87e903154a0f7f5425acfd5a1dad26453c3690619f0fababc905"
+    },
+    {
+      "reference": "4.34",
+      "file": "4.34.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.34.mp3",
+      "bytes": 84716,
+      "sha256": "4c89653dd32a3b6de16a9172148d7a788f1d184c914dcff7b49e54bbac02d0e9"
+    },
+    {
+      "reference": "4.35",
+      "file": "4.35.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.35.mp3",
+      "bytes": 85484,
+      "sha256": "38a4a1816c4de19d4dc0b3bb3741dae89f55a1799cf0eff2cff3c05a0faf3100"
+    },
+    {
+      "reference": "4.36",
+      "file": "4.36.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.36.mp3",
+      "bytes": 84332,
+      "sha256": "3e13fbfdf382a04973165b56abc348934fcedd075384e6f49132147acffc921f"
+    },
+    {
+      "reference": "4.37",
+      "file": "4.37.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.37.mp3",
+      "bytes": 89324,
+      "sha256": "a154c509261ba7813a5133d9b4258df01ae87553ce601b14d72c72d731a5dc10"
+    },
+    {
+      "reference": "4.38",
+      "file": "4.38.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.38.mp3",
+      "bytes": 77612,
+      "sha256": "66827e1c36a76277cdde2fedee875d4ed33be0fc548d0127dda9fad4f87d3dd7"
+    },
+    {
+      "reference": "4.39",
+      "file": "4.39.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.39.mp3",
+      "bytes": 87404,
+      "sha256": "1c9eba6c8956e1fb7cdc974ecb6427336eb53ae37fe6dfb0d5229031bb7d8130"
+    },
+    {
+      "reference": "4.40",
+      "file": "4.40.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.40.mp3",
+      "bytes": 84332,
+      "sha256": "cd8e151bae02fbce7b62d71b8a01bee23b18a90a28a3a544fa5bc786be72cdb6"
+    },
+    {
+      "reference": "4.41",
+      "file": "4.41.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.41.mp3",
+      "bytes": 85292,
+      "sha256": "702881fa44f62e9609248f385cec744226095b7779f11d77958768ef3021b288"
+    },
+    {
+      "reference": "4.42",
+      "file": "4.42.mp3",
+      "url": "https://gitadeep.com/audio/recitation/4.42.mp3",
+      "bytes": 91436,
+      "sha256": "faa206f35d9d024611832382f6c083acd3f71076c450884534112f0f85e81f04"
+    },
+    {
+      "reference": "5.1",
+      "file": "5.1.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.1.mp3",
+      "bytes": 103724,
+      "sha256": "887bca909945113f1b7593fd45c32a5ebfbc479cd4c1aaac7db4c2cd81ef1c35"
+    },
+    {
+      "reference": "5.2",
+      "file": "5.2.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.2.mp3",
+      "bytes": 106604,
+      "sha256": "4444d5daec07994610f3a5f531e6b416df7f77ceef49791bdb4923f61f43764e"
+    },
+    {
+      "reference": "5.3",
+      "file": "5.3.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.3.mp3",
+      "bytes": 87596,
+      "sha256": "ebadfe17d43088b93d3449262634df62cae3100f1092e7728fb12c630fca862f"
+    },
+    {
+      "reference": "5.4",
+      "file": "5.4.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.4.mp3",
+      "bytes": 84716,
+      "sha256": "41f069439b7ca6576a8652d88ecb3141fc9cd423c6f408403c3c006252ccae57"
+    },
+    {
+      "reference": "5.5",
+      "file": "5.5.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.5.mp3",
+      "bytes": 84908,
+      "sha256": "a856db09a38ec1c6960835248ab3797d991fee3dcd2a5709a071c4d01c206e26"
+    },
+    {
+      "reference": "5.6",
+      "file": "5.6.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.6.mp3",
+      "bytes": 83756,
+      "sha256": "64a0a3c591e471259f36a25f5ca7923ceca3ed0b035a0367746577f990ff9939"
+    },
+    {
+      "reference": "5.7",
+      "file": "5.7.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.7.mp3",
+      "bytes": 87596,
+      "sha256": "50ac62d749e7a6977b0c7439359e514bdeeff4865c71e5e74c662927e9b322fc"
+    },
+    {
+      "reference": "5.8",
+      "file": "5.8.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.8.mp3",
+      "bytes": 85484,
+      "sha256": "68d7905abbe4e8d8334c7bddf3487cc938df9d599669c7f5ac1625edaab1b1c2"
+    },
+    {
+      "reference": "5.9",
+      "file": "5.9.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.9.mp3",
+      "bytes": 78572,
+      "sha256": "c89c1bfc1b1610f34a90938218b9bffe100c9046653608d77ce738f83f17a05e"
+    },
+    {
+      "reference": "5.10",
+      "file": "5.10.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.10.mp3",
+      "bytes": 84716,
+      "sha256": "affc18c07971ab575fc007f1c0b5d24b544293fb723cd9a217f87ff6f760a159"
+    },
+    {
+      "reference": "5.11",
+      "file": "5.11.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.11.mp3",
+      "bytes": 83180,
+      "sha256": "5486b9bd251f3d9540f722b18720807d551c41efbe17ce3c5b63fe8ed190038a"
+    },
+    {
+      "reference": "5.12",
+      "file": "5.12.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.12.mp3",
+      "bytes": 87404,
+      "sha256": "d8cafc752bde355ce70a3827bae8d1f78f7252ffb7c20b8a10589e89229b9a8d"
+    },
+    {
+      "reference": "5.13",
+      "file": "5.13.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.13.mp3",
+      "bytes": 83564,
+      "sha256": "76504db1bfb1c254d429784c5193f17fcd1f1902c476c794c6df36467db318f5"
+    },
+    {
+      "reference": "5.14",
+      "file": "5.14.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.14.mp3",
+      "bytes": 80876,
+      "sha256": "17adba4d471d7e0efc7251a1ecc2c57acb713c88f85c8cc40c76f9e659567a65"
+    },
+    {
+      "reference": "5.15",
+      "file": "5.15.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.15.mp3",
+      "bytes": 84140,
+      "sha256": "0680c9410a7ecfb4c14f645ec4bd9720b63394e126f5739a3244bc7b996a809c"
+    },
+    {
+      "reference": "5.16",
+      "file": "5.16.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.16.mp3",
+      "bytes": 86252,
+      "sha256": "ebc302e3cfae6456a507fa3282261ff4cfd405be82252d3d542cd74415b514d5"
+    },
+    {
+      "reference": "5.17",
+      "file": "5.17.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.17.mp3",
+      "bytes": 88556,
+      "sha256": "8ac6d87fc48e3f27247cefcc553740e18b1ede5209f64f5a8f111b6a3ed64222"
+    },
+    {
+      "reference": "5.18",
+      "file": "5.18.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.18.mp3",
+      "bytes": 79532,
+      "sha256": "c023570a5c4114bdb43cd1fc935136838bf656c0a1f8c6f8d3c91947a12e0c88"
+    },
+    {
+      "reference": "5.19",
+      "file": "5.19.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.19.mp3",
+      "bytes": 87212,
+      "sha256": "a425678a740e4f77b3af7486c08a4db942e446d477610de475e3670df44e1f62"
+    },
+    {
+      "reference": "5.20",
+      "file": "5.20.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.20.mp3",
+      "bytes": 87788,
+      "sha256": "d1468be379558c30314dc7f8478f6f7bca0839b17d50e5edf0d9aa7f96f862ee"
+    },
+    {
+      "reference": "5.21",
+      "file": "5.21.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.21.mp3",
+      "bytes": 87404,
+      "sha256": "5c1ca2d84f405b5f16e2c70285c97637c66e32981a02882c084d9018c8b92db9"
+    },
+    {
+      "reference": "5.22",
+      "file": "5.22.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.22.mp3",
+      "bytes": 81068,
+      "sha256": "7566fde2ce20c8834a9b3eddfd762e563eacdd0c0b500e730ff278e6a0844420"
+    },
+    {
+      "reference": "5.23",
+      "file": "5.23.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.23.mp3",
+      "bytes": 88556,
+      "sha256": "5674ebac180e044e017a2ff323882412b339e37a737a61a564cd5174d0336bd9"
+    },
+    {
+      "reference": "5.24",
+      "file": "5.24.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.24.mp3",
+      "bytes": 88556,
+      "sha256": "72f4b284f8b426605c192d78e4740c9decc2d54ab36fdb610ff2a19b17f52528"
+    },
+    {
+      "reference": "5.25",
+      "file": "5.25.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.25.mp3",
+      "bytes": 86060,
+      "sha256": "d7e10e4e675457da054942b789be53e3b00152ff121e2514925fec0790bd7b19"
+    },
+    {
+      "reference": "5.26",
+      "file": "5.26.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.26.mp3",
+      "bytes": 87404,
+      "sha256": "74a139d274bc286c8f5dd2f3f4b443bcd6aa3f2cb41cea58021660e1dccc56e4"
+    },
+    {
+      "reference": "5.27",
+      "file": "5.27.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.27.mp3",
+      "bytes": 90476,
+      "sha256": "fca79aa7f2abbc5bb4b1236ffd6b78b2b892260f07b1e6900b634442ba50e7de"
+    },
+    {
+      "reference": "5.28",
+      "file": "5.28.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.28.mp3",
+      "bytes": 83564,
+      "sha256": "a25dfa4b7ae24770276b2b4f980bdb86942228c1d1596bcda107a8170f63c7c6"
+    },
+    {
+      "reference": "5.29",
+      "file": "5.29.mp3",
+      "url": "https://gitadeep.com/audio/recitation/5.29.mp3",
+      "bytes": 90284,
+      "sha256": "c8edfe818fd63f5f7d135f9a79d6208a16871dbf260eed6abb55ec403585d865"
+    },
+    {
+      "reference": "6.1",
+      "file": "6.1.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.1.mp3",
+      "bytes": 105836,
+      "sha256": "6d9cd96ab2c61f657d6a976817a492e6853bb1bdea13ebb602ba1b86192b784b"
+    },
+    {
+      "reference": "6.2",
+      "file": "6.2.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.2.mp3",
+      "bytes": 85484,
+      "sha256": "3fc698ff7aa383a11aceb070da010ca3ea99d53bec09bb7116e5d89d98875d1a"
+    },
+    {
+      "reference": "6.3",
+      "file": "6.3.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.3.mp3",
+      "bytes": 81260,
+      "sha256": "9c588c42c757291de9787a74200df4687e5b042af53e2bc8aa63af64c4f1349e"
+    },
+    {
+      "reference": "6.4",
+      "file": "6.4.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.4.mp3",
+      "bytes": 83756,
+      "sha256": "90b24d88300484e9b567bcfff0245e062759c2507ba8bb127771ebe55e9545da"
+    },
+    {
+      "reference": "6.5",
+      "file": "6.5.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.5.mp3",
+      "bytes": 87404,
+      "sha256": "d76b9529498dc8f9d5f3c167bba15e1d2c9b5e319986bbba761a9cfe1d133bce"
+    },
+    {
+      "reference": "6.6",
+      "file": "6.6.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.6.mp3",
+      "bytes": 86444,
+      "sha256": "9fea1e06151e31b611077e8d23b1a70acdc94ad58aad5ebc39228d4e4ee35c7d"
+    },
+    {
+      "reference": "6.7",
+      "file": "6.7.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.7.mp3",
+      "bytes": 85484,
+      "sha256": "5bad2714643af26deee19294e943733984b062f98d63a2b7d9b89c35bb5e2404"
+    },
+    {
+      "reference": "6.8",
+      "file": "6.8.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.8.mp3",
+      "bytes": 91628,
+      "sha256": "045bbf1e5b84ef403628224fd77f5549a778717ae18fcf0b2c059d91992b7657"
+    },
+    {
+      "reference": "6.9",
+      "file": "6.9.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.9.mp3",
+      "bytes": 82412,
+      "sha256": "b77774047472a7a6bf50e4e8aae8608d4244989665e5120d91a8445a97e290a8"
+    },
+    {
+      "reference": "6.10",
+      "file": "6.10.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.10.mp3",
+      "bytes": 82412,
+      "sha256": "39adfcab7de3de2711a971eba4a6417e135c419d504c6a207ef8775a4804807a"
+    },
+    {
+      "reference": "6.11",
+      "file": "6.11.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.11.mp3",
+      "bytes": 85292,
+      "sha256": "ab59ec009f546139a981efde96414f3675418d7c5d5babb966b9777432db1bee"
+    },
+    {
+      "reference": "6.12",
+      "file": "6.12.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.12.mp3",
+      "bytes": 86828,
+      "sha256": "ef59b207572c8c677e9fe26096904ee3b34524c562cf9a68a937001fdba668f3"
+    },
+    {
+      "reference": "6.13",
+      "file": "6.13.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.13.mp3",
+      "bytes": 86444,
+      "sha256": "7d6f5f76a41d74eaecb3dc8090f3526afc5514143a6b02c54444d75bd1038fa2"
+    },
+    {
+      "reference": "6.14",
+      "file": "6.14.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.14.mp3",
+      "bytes": 86252,
+      "sha256": "6e96bdc0e450292b779b3950dfd8fce992dc50c5d88c8e976b882078741ddc46"
+    },
+    {
+      "reference": "6.15",
+      "file": "6.15.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.15.mp3",
+      "bytes": 88364,
+      "sha256": "446fd439ac1861e840102794f4464e96a918d8946c7cca40fe94a1a4c2987027"
+    },
+    {
+      "reference": "6.16",
+      "file": "6.16.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.16.mp3",
+      "bytes": 85676,
+      "sha256": "3cbf2d8d48b5582b338c8b9388de3eed35ae542e5efebb71894b4d361eaae865"
+    },
+    {
+      "reference": "6.17",
+      "file": "6.17.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.17.mp3",
+      "bytes": 81452,
+      "sha256": "b2324b56630f398fb41b96aeb4422bcb98767c1a9209879582b3491739714978"
+    },
+    {
+      "reference": "6.18",
+      "file": "6.18.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.18.mp3",
+      "bytes": 82604,
+      "sha256": "4443700e3748f06a65a60b09259ac977c2859a4ac7a9f91f61bd1ffeb4797112"
+    },
+    {
+      "reference": "6.19",
+      "file": "6.19.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.19.mp3",
+      "bytes": 83948,
+      "sha256": "d0c0a227b57939c7867b6d18be2fe99a99f7161cfafd8ef0ec5d4fc5b26db436"
+    },
+    {
+      "reference": "6.20",
+      "file": "6.20.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.20.mp3",
+      "bytes": 84140,
+      "sha256": "31e63e8a60d465150df5ddaaeeb07eddd95f26a6dc574169d6dadd63444fe872"
+    },
+    {
+      "reference": "6.21",
+      "file": "6.21.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.21.mp3",
+      "bytes": 83756,
+      "sha256": "f5b5609995e85ebda6826c8e2fd5398e0f88bae08239c32b8f407d0965268030"
+    },
+    {
+      "reference": "6.22",
+      "file": "6.22.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.22.mp3",
+      "bytes": 83372,
+      "sha256": "b3d9627588918a1371240e0961f37e0b3f814adc6aa1975ad9aaa5fbccdcb57c"
+    },
+    {
+      "reference": "6.23",
+      "file": "6.23.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.23.mp3",
+      "bytes": 89324,
+      "sha256": "4ccd56fd947a505c0cb33b0bff114f3ed823504cbd9c968453062bf5be33efe4"
+    },
+    {
+      "reference": "6.24",
+      "file": "6.24.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.24.mp3",
+      "bytes": 87980,
+      "sha256": "1475a98bc2cd11c93d66b7afe149c90d38228d71af14810bbab4d4efe1479806"
+    },
+    {
+      "reference": "6.25",
+      "file": "6.25.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.25.mp3",
+      "bytes": 81068,
+      "sha256": "92c50655606b1c45ddd82144ace275d3b72a46ae1556d367920e6d4cd7ac542f"
+    },
+    {
+      "reference": "6.26",
+      "file": "6.26.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.26.mp3",
+      "bytes": 79148,
+      "sha256": "791be8ad430eb0834759a48f0597d1ac45cd97a3012b04da21e35fc43a8f4386"
+    },
+    {
+      "reference": "6.27",
+      "file": "6.27.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.27.mp3",
+      "bytes": 79148,
+      "sha256": "c1ec8a1d8bb80f5c84be3fc03beaca07a9ebe49bfe51d8969ba8704ab545b396"
+    },
+    {
+      "reference": "6.28",
+      "file": "6.28.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.28.mp3",
+      "bytes": 83756,
+      "sha256": "7a82a48ab2f152cc85b7fa8e73539e674bed19aa69fcfbd1076f2e26878b3b24"
+    },
+    {
+      "reference": "6.29",
+      "file": "6.29.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.29.mp3",
+      "bytes": 86252,
+      "sha256": "c5819555ee36faa17bb3e22b38009936c97f309d4167651c616512d4f9556a8a"
+    },
+    {
+      "reference": "6.30",
+      "file": "6.30.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.30.mp3",
+      "bytes": 80108,
+      "sha256": "c97d637794b0efe2265ac987bdf48c365d60a7a5c18affdd9cf9c6e9c6dd11dd"
+    },
+    {
+      "reference": "6.31",
+      "file": "6.31.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.31.mp3",
+      "bytes": 86444,
+      "sha256": "90ebc77c30027c7b610e06a9ce233f5283c09fba352a0f45b3911396c4ecf12f"
+    },
+    {
+      "reference": "6.32",
+      "file": "6.32.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.32.mp3",
+      "bytes": 79916,
+      "sha256": "8758c52dbeb6313a89fb257b3a2d77fe7208787f28bcc3e6e7a11704485ce71e"
+    },
+    {
+      "reference": "6.33",
+      "file": "6.33.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.33.mp3",
+      "bytes": 108332,
+      "sha256": "1141a143f62a3ee087c846ccbd0091ffd4a712dd740ca088bdfac48a6017216d"
+    },
+    {
+      "reference": "6.34",
+      "file": "6.34.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.34.mp3",
+      "bytes": 83180,
+      "sha256": "20fac95a668c2bb6a130b92f71fd0d374052005fd10e6af352fde56d7658024d"
+    },
+    {
+      "reference": "6.35",
+      "file": "6.35.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.35.mp3",
+      "bytes": 105644,
+      "sha256": "867dadd542763994680bf5d86f36a2783fb9ecbfa03b907d15b466f4e18fbb8d"
+    },
+    {
+      "reference": "6.36",
+      "file": "6.36.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.36.mp3",
+      "bytes": 81068,
+      "sha256": "3ed5cbe0c850c60a3259f7189fc6c79d80086db8e1a020c083a3cd2b702c8f39"
+    },
+    {
+      "reference": "6.37",
+      "file": "6.37.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.37.mp3",
+      "bytes": 100268,
+      "sha256": "613f1cc5400538f501a4836e09c4edd73cee07adc2297c0c3b2a0a896b1ad912"
+    },
+    {
+      "reference": "6.38",
+      "file": "6.38.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.38.mp3",
+      "bytes": 83756,
+      "sha256": "03677783dde412099dc3fc6e825e8c6fe8f1486616021679a4cbc1cc0c030a06"
+    },
+    {
+      "reference": "6.39",
+      "file": "6.39.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.39.mp3",
+      "bytes": 84908,
+      "sha256": "7bbbd68e69ee5ed0854297380d61d07b25a1e898aaa62d6cca44ce2303bc5a5b"
+    },
+    {
+      "reference": "6.40",
+      "file": "6.40.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.40.mp3",
+      "bytes": 103724,
+      "sha256": "faa18e5877a4b46a4629412400e023524935a272d01bf767447f7d8770c63603"
+    },
+    {
+      "reference": "6.41",
+      "file": "6.41.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.41.mp3",
+      "bytes": 89708,
+      "sha256": "ca97d197fb6ae73a82cf132ba9f5b807d2196162a854236a2ba5a2af3ae6ac59"
+    },
+    {
+      "reference": "6.42",
+      "file": "6.42.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.42.mp3",
+      "bytes": 82028,
+      "sha256": "152616bbd307e9cd4b7722fb2f925651613b0cecf29ffa8b0e61791e64ad269c"
+    },
+    {
+      "reference": "6.43",
+      "file": "6.43.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.43.mp3",
+      "bytes": 85100,
+      "sha256": "13abe4b274bca099bce4be218b7b09ba544f636eb0cb964769e2959b572f6090"
+    },
+    {
+      "reference": "6.44",
+      "file": "6.44.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.44.mp3",
+      "bytes": 82604,
+      "sha256": "0dab1480fcec4ca60e1334e98f9a1b26c993d153e51fbad2527754e351850280"
+    },
+    {
+      "reference": "6.45",
+      "file": "6.45.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.45.mp3",
+      "bytes": 83180,
+      "sha256": "724849e0e02d5c2e819f89df6dced5ff26f5b857bcd3bd0c1289d9728c810e19"
+    },
+    {
+      "reference": "6.46",
+      "file": "6.46.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.46.mp3",
+      "bytes": 90668,
+      "sha256": "b3595cf38b1cf3e7a5c69a3b7dabfd427b0c8954177a3c45835698f06ff5307c"
+    },
+    {
+      "reference": "6.47",
+      "file": "6.47.mp3",
+      "url": "https://gitadeep.com/audio/recitation/6.47.mp3",
+      "bytes": 87020,
+      "sha256": "babce213a5c4c5a43f7acde2369feba8c30eeaacb1749b76966b9670ecc30d2d"
+    },
+    {
+      "reference": "7.1",
+      "file": "7.1.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.1.mp3",
+      "bytes": 109484,
+      "sha256": "8850caa8ddb9ba63876c1c358cee8c73cecbf0ffb599c33e3e3a007fbbf7910f"
+    },
+    {
+      "reference": "7.2",
+      "file": "7.2.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.2.mp3",
+      "bytes": 89324,
+      "sha256": "b23838a24a0e53450d20eb175e347031dc39f41db35ed6f4f51448c510d96ef2"
+    },
+    {
+      "reference": "7.3",
+      "file": "7.3.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.3.mp3",
+      "bytes": 82796,
+      "sha256": "1092e73e37f88f52b896c68377054abe84066a3d38cb9edca592a1188bd129c8"
+    },
+    {
+      "reference": "7.4",
+      "file": "7.4.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.4.mp3",
+      "bytes": 84140,
+      "sha256": "ca63c3975a350dd76b6d69e5a4e7cfed696bc3a69ee2fe5347907679eff54f36"
+    },
+    {
+      "reference": "7.5",
+      "file": "7.5.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.5.mp3",
+      "bytes": 86636,
+      "sha256": "4e582e2df49684b29c64b20868301bc0c6a5b0491569d3709977e3664033575f"
+    },
+    {
+      "reference": "7.6",
+      "file": "7.6.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.6.mp3",
+      "bytes": 82220,
+      "sha256": "c3ae698bad0a2f116367c7928f28cba5795122f759c53f915404c77cf48fab15"
+    },
+    {
+      "reference": "7.7",
+      "file": "7.7.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.7.mp3",
+      "bytes": 77612,
+      "sha256": "923cfe2857abfb2df36a7b8f525c52c1932d264b8056fea1a3f664753fa407be"
+    },
+    {
+      "reference": "7.8",
+      "file": "7.8.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.8.mp3",
+      "bytes": 77228,
+      "sha256": "8b91bfa55bb61645bac9c9c900fa78cd5f34fbfa7ba77263cd49584e22a280c3"
+    },
+    {
+      "reference": "7.9",
+      "file": "7.9.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.9.mp3",
+      "bytes": 85484,
+      "sha256": "c0ad343951565148114fd7379dcee866f4a9d105f75cd89d13a44f498087a094"
+    },
+    {
+      "reference": "7.10",
+      "file": "7.10.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.10.mp3",
+      "bytes": 89324,
+      "sha256": "5cfc04f99d97212728e22717abb5e94e18a8aae4247f54c13c50dea9c46d5741"
+    },
+    {
+      "reference": "7.11",
+      "file": "7.11.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.11.mp3",
+      "bytes": 84908,
+      "sha256": "ccafb5c6f81117ac46beac2b72bc719d90adb9a054981a6c0536d1da0699ae79"
+    },
+    {
+      "reference": "7.12",
+      "file": "7.12.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.12.mp3",
+      "bytes": 84332,
+      "sha256": "7e562da343665280fa63da809c9a3973a06b55fc747f9677d55c89afb6ab0605"
+    },
+    {
+      "reference": "7.13",
+      "file": "7.13.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.13.mp3",
+      "bytes": 79340,
+      "sha256": "ddee594482825cec6f004c09827d49e9e9fb3beac6dda9baef7d48162143b0be"
+    },
+    {
+      "reference": "7.14",
+      "file": "7.14.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.14.mp3",
+      "bytes": 85292,
+      "sha256": "7b89a568a37e8a6b9698ac3de36b19a631ae00a9d69765e166bf22b2b1e26053"
+    },
+    {
+      "reference": "7.15",
+      "file": "7.15.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.15.mp3",
+      "bytes": 88364,
+      "sha256": "e1511c43738a3958ea231ad4ffa6d031f9b0a2ab26e10a7adc0b317dd6d107c1"
+    },
+    {
+      "reference": "7.16",
+      "file": "7.16.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.16.mp3",
+      "bytes": 86636,
+      "sha256": "dcf698247e100993d02368d251aa5744aef87f3603fe9713dccb15f765e8fb3f"
+    },
+    {
+      "reference": "7.17",
+      "file": "7.17.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.17.mp3",
+      "bytes": 83756,
+      "sha256": "2feb7c063339ed88b8197bfc07e222a0e3ec651d9df3679c26e43f832b59a370"
+    },
+    {
+      "reference": "7.18",
+      "file": "7.18.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.18.mp3",
+      "bytes": 89324,
+      "sha256": "b08c3d756f242072f6781d6c0a4ab762ba65715c269cebba4b22e5009057aaf1"
+    },
+    {
+      "reference": "7.19",
+      "file": "7.19.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.19.mp3",
+      "bytes": 85676,
+      "sha256": "e2064c650011eaa5aa0a6f6bf24fbfaf080a6fa6daa41a1acfd4aeb3e2083f9c"
+    },
+    {
+      "reference": "7.20",
+      "file": "7.20.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.20.mp3",
+      "bytes": 87404,
+      "sha256": "850467230280ded399b010d987bd05868b449b079909a6db598a8ef5133ae177"
+    },
+    {
+      "reference": "7.21",
+      "file": "7.21.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.21.mp3",
+      "bytes": 90476,
+      "sha256": "7fe549bf6633660f16d14f8a67f580ec128ee165a5bc9950ba75fdeea2eafa47"
+    },
+    {
+      "reference": "7.22",
+      "file": "7.22.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.22.mp3",
+      "bytes": 83372,
+      "sha256": "85b3115507e0fb4a6356d7698fe9df5675cc04251d71095ea4d54330932b6d81"
+    },
+    {
+      "reference": "7.23",
+      "file": "7.23.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.23.mp3",
+      "bytes": 88556,
+      "sha256": "86e5690e8601ac25b44a043f8e0cd18a4a488e629f8d4462299fbc47b8254240"
+    },
+    {
+      "reference": "7.24",
+      "file": "7.24.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.24.mp3",
+      "bytes": 86828,
+      "sha256": "82f83f67f3c62ad9c767be3c2e15039727f9d4840b8fe9ac4d753d2f64edca99"
+    },
+    {
+      "reference": "7.25",
+      "file": "7.25.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.25.mp3",
+      "bytes": 87596,
+      "sha256": "199622b07ec427d12790866c676f4a73eef8cba312034dcf0b32338ffbf86fbd"
+    },
+    {
+      "reference": "7.26",
+      "file": "7.26.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.26.mp3",
+      "bytes": 80492,
+      "sha256": "548a78ead453ef1e0bf4a73b42b5eab461d960f41ea00083f77092c8776659fd"
+    },
+    {
+      "reference": "7.27",
+      "file": "7.27.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.27.mp3",
+      "bytes": 83948,
+      "sha256": "1958d01f4a6b8e473028ab892ada80f4189bf9bd38bad7fe067eb4732c8a7924"
+    },
+    {
+      "reference": "7.28",
+      "file": "7.28.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.28.mp3",
+      "bytes": 91436,
+      "sha256": "8a9341cf9a0b525b130c3d561cdf589f1c273546de27b38e4c7de654b6765794"
+    },
+    {
+      "reference": "7.29",
+      "file": "7.29.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.29.mp3",
+      "bytes": 83180,
+      "sha256": "a20cd462cc3a54128bb86adf28ce7434a2106f4625e6c0a3ee2eda2a7d660d0d"
+    },
+    {
+      "reference": "7.30",
+      "file": "7.30.mp3",
+      "url": "https://gitadeep.com/audio/recitation/7.30.mp3",
+      "bytes": 85868,
+      "sha256": "79a4510bb2bdbd1a6d35a4fab8b688d19ee4264cf8acadb7e44325c68eed35b9"
+    },
+    {
+      "reference": "8.1",
+      "file": "8.1.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.1.mp3",
+      "bytes": 102764,
+      "sha256": "244e8666364776eb91f0a696467192c4cada7cc29c5d719877e6d0ed4398b3e5"
+    },
+    {
+      "reference": "8.2",
+      "file": "8.2.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.2.mp3",
+      "bytes": 80876,
+      "sha256": "ef3ee53271ff6542e8a476b4d73f854edaaff82b5ddf9fa4587f89d2ca249953"
+    },
+    {
+      "reference": "8.3",
+      "file": "8.3.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.3.mp3",
+      "bytes": 106988,
+      "sha256": "adca83385e574511a49b76ecf5ad144a6f0826df5bbccab63ceaf661471f0813"
+    },
+    {
+      "reference": "8.4",
+      "file": "8.4.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.4.mp3",
+      "bytes": 84332,
+      "sha256": "f81ca5bb2d33bba1e8ab41a23127891c1d5a1fc499427bdcdc99ddd6b0b9d652"
+    },
+    {
+      "reference": "8.5",
+      "file": "8.5.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.5.mp3",
+      "bytes": 87980,
+      "sha256": "f5e806055b562921ec40e6f9fd91a0cf3615284ba2a6daa483b1f04db5d1d678"
+    },
+    {
+      "reference": "8.6",
+      "file": "8.6.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.6.mp3",
+      "bytes": 87788,
+      "sha256": "cf285098953016275abbcc0c7e2a543d1ffa3265f8340014719f1cfdcf929cc4"
+    },
+    {
+      "reference": "8.7",
+      "file": "8.7.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.7.mp3",
+      "bytes": 84908,
+      "sha256": "2a575e70d50929ff6a891cf00ef70463b97e91f0aa095f354341f25eb04635a5"
+    },
+    {
+      "reference": "8.8",
+      "file": "8.8.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.8.mp3",
+      "bytes": 82412,
+      "sha256": "5e8d57554bddf4f056485a60ab71b1d5a081f4754f5229fba03fbd9aadd063b4"
+    },
+    {
+      "reference": "8.9",
+      "file": "8.9.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.9.mp3",
+      "bytes": 105452,
+      "sha256": "0ce0231945091a84504fbefca6308d4cb6d984f86aeb73893912946277a98569"
+    },
+    {
+      "reference": "8.10",
+      "file": "8.10.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.10.mp3",
+      "bytes": 106412,
+      "sha256": "dd79865770a2b621fff186068ebd76767a3c32c1b13160d20e05686b27f65093"
+    },
+    {
+      "reference": "8.11",
+      "file": "8.11.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.11.mp3",
+      "bytes": 104300,
+      "sha256": "19331f4b59296bc96da8279a1100970e1af9ffb3eb0dc3ec57d1fd8adca54737"
+    },
+    {
+      "reference": "8.12",
+      "file": "8.12.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.12.mp3",
+      "bytes": 84524,
+      "sha256": "3795e8aac712706da2fb341184be45260342ade3354d184d9359932b9241bf43"
+    },
+    {
+      "reference": "8.13",
+      "file": "8.13.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.13.mp3",
+      "bytes": 86444,
+      "sha256": "122bef96016e6adbe90867b591b7a431d145cd86dab6aedc32ba62cb0985a6c2"
+    },
+    {
+      "reference": "8.14",
+      "file": "8.14.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.14.mp3",
+      "bytes": 84140,
+      "sha256": "dd6b84bf22dbda3b35087fb19768f96e30b8fd0271b5d459802be842244599e8"
+    },
+    {
+      "reference": "8.15",
+      "file": "8.15.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.15.mp3",
+      "bytes": 84332,
+      "sha256": "9ee70c987f6fdb071550a1cf12381c29cd0082cccc7df1e0b6b85ec565aa7f38"
+    },
+    {
+      "reference": "8.16",
+      "file": "8.16.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.16.mp3",
+      "bytes": 81068,
+      "sha256": "5db278be70ba77118eb0b1e1cbc76896fcc3de38ff9ac7e3bcc51449c2c93282"
+    },
+    {
+      "reference": "8.17",
+      "file": "8.17.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.17.mp3",
+      "bytes": 82412,
+      "sha256": "4a67ab305d0af9a49a78c5add3bc002b91f0f6d95d3a50745f1d5969e3becd1c"
+    },
+    {
+      "reference": "8.18",
+      "file": "8.18.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.18.mp3",
+      "bytes": 87980,
+      "sha256": "17443b87e68b766309d0249167763e3dc29a493f3a5034e71c3b40c5a853243e"
+    },
+    {
+      "reference": "8.19",
+      "file": "8.19.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.19.mp3",
+      "bytes": 85676,
+      "sha256": "b26e6399760b085a083197fdacd0ff54dba3dd4b59292c3e1d318e78d95cdb82"
+    },
+    {
+      "reference": "8.20",
+      "file": "8.20.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.20.mp3",
+      "bytes": 84140,
+      "sha256": "66fb8d24ebb044bddefdb1f4b1ad389d9dea9cfc6077ea60cece706b3156f6b6"
+    },
+    {
+      "reference": "8.21",
+      "file": "8.21.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.21.mp3",
+      "bytes": 82796,
+      "sha256": "8edfdf6bcd2760e3adf67cfcb40a9dbcfc110508a9f7558d18227c548ce0de1c"
+    },
+    {
+      "reference": "8.22",
+      "file": "8.22.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.22.mp3",
+      "bytes": 83564,
+      "sha256": "d88b9044f01a0786f4899f984d077c2ea96af7f9b69c7d079e5304a9b33bc410"
+    },
+    {
+      "reference": "8.23",
+      "file": "8.23.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.23.mp3",
+      "bytes": 86060,
+      "sha256": "593c46214ee9abf415f84ffcf6d43b2030c8924cc10080335b63508cf1618cab"
+    },
+    {
+      "reference": "8.24",
+      "file": "8.24.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.24.mp3",
+      "bytes": 87788,
+      "sha256": "4001086fec2422729621b48bfd9a3846a57694e9184c7ad63755ef7908098d42"
+    },
+    {
+      "reference": "8.25",
+      "file": "8.25.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.25.mp3",
+      "bytes": 87980,
+      "sha256": "c29cd5117a63c9e31def4f9a08ce159a71d7bf6fd171005f7207422fd154cba9"
+    },
+    {
+      "reference": "8.26",
+      "file": "8.26.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.26.mp3",
+      "bytes": 83564,
+      "sha256": "e6aba812677ecb6804bfce8d36ac0a12e979d2ef72b70f3ab80df23292645d1b"
+    },
+    {
+      "reference": "8.27",
+      "file": "8.27.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.27.mp3",
+      "bytes": 85868,
+      "sha256": "f8b0b02351f17ecda7cd06ae15ecfc97482a83751b5e2160d707261081603493"
+    },
+    {
+      "reference": "8.28",
+      "file": "8.28.mp3",
+      "url": "https://gitadeep.com/audio/recitation/8.28.mp3",
+      "bytes": 99884,
+      "sha256": "37f6f62568355f68ca359a0161897924263f075acbd60dbb7e7e5cf6c177ab5c"
+    },
+    {
+      "reference": "9.1",
+      "file": "9.1.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.1.mp3",
+      "bytes": 107180,
+      "sha256": "0b7ee6c3291412477ddbe3f020b0ba10778cc64b25e0b97009829b7ca0d001bf"
+    },
+    {
+      "reference": "9.2",
+      "file": "9.2.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.2.mp3",
+      "bytes": 85676,
+      "sha256": "c9c06143b58e5466f76017607753c763bd36f833d71dc1a458b721a8a3201ef5"
+    },
+    {
+      "reference": "9.3",
+      "file": "9.3.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.3.mp3",
+      "bytes": 83180,
+      "sha256": "0462f76bc5ea790a56f9930e7f40628529c2b5fe92f5c8d51e181491a95d8526"
+    },
+    {
+      "reference": "9.4",
+      "file": "9.4.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.4.mp3",
+      "bytes": 81452,
+      "sha256": "ca1e719372f0f580e4b69a91d3433c9641e5eae2d954ef5416f0efdee0474248"
+    },
+    {
+      "reference": "9.5",
+      "file": "9.5.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.5.mp3",
+      "bytes": 90284,
+      "sha256": "4b4970f1f56c3c396cd5dc9dd9ec7138a9578d350ead64e759a0a0c7a5986f39"
+    },
+    {
+      "reference": "9.6",
+      "file": "9.6.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.6.mp3",
+      "bytes": 90476,
+      "sha256": "ca3c76da69f9b1466e165c292f2b607be7b92a6565b66e2489e027cf61f38889"
+    },
+    {
+      "reference": "9.7",
+      "file": "9.7.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.7.mp3",
+      "bytes": 88940,
+      "sha256": "9eae9b972131bcbdbaaf14926ea57f18cae43cee1783547b9ef6f2305c2f21c1"
+    },
+    {
+      "reference": "9.8",
+      "file": "9.8.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.8.mp3",
+      "bytes": 79724,
+      "sha256": "818aa545a060ec2e965cfccad77fff1d1c198aa283eb9dfb0002c3fd7d0eb078"
+    },
+    {
+      "reference": "9.9",
+      "file": "9.9.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.9.mp3",
+      "bytes": 77420,
+      "sha256": "5f7fe0debaa26e221c66cd3d1c50095304741d724f7a352e0135478c0e1074f7"
+    },
+    {
+      "reference": "9.10",
+      "file": "9.10.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.10.mp3",
+      "bytes": 79916,
+      "sha256": "45161983bc624ef369ffbc0b7783e48ff93035af272711490b24d47458047a51"
+    },
+    {
+      "reference": "9.11",
+      "file": "9.11.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.11.mp3",
+      "bytes": 82796,
+      "sha256": "26ae448b2fc0bc9aee884b9a952bb49e59177d23b07f8952df1ac7ddd6d58e97"
+    },
+    {
+      "reference": "9.12",
+      "file": "9.12.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.12.mp3",
+      "bytes": 89516,
+      "sha256": "4c2ccf2c1d2a220d35c28176bc10b1f665627e1a8338071d4efafc85f043d186"
+    },
+    {
+      "reference": "9.13",
+      "file": "9.13.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.13.mp3",
+      "bytes": 86828,
+      "sha256": "a28cb261d81222cd46ec24b2e07d1b9e7f73f07461c8035d6e4b1ed8750bb9a8"
+    },
+    {
+      "reference": "9.14",
+      "file": "9.14.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.14.mp3",
+      "bytes": 86252,
+      "sha256": "ed6aa27b77b12a5697ee01f319bc3a5aa05b22262ca719830b47e94d3a62bb3b"
+    },
+    {
+      "reference": "9.15",
+      "file": "9.15.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.15.mp3",
+      "bytes": 83756,
+      "sha256": "0b92b0aec2328a4b1604390c1dcdf51096d4f48a8d1f4535e29bbfa25140b219"
+    },
+    {
+      "reference": "9.16",
+      "file": "9.16.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.16.mp3",
+      "bytes": 80300,
+      "sha256": "7c93e34f01e0ece1d7ca15ecd9492158acd4f470a244e892df65e822b1cc9265"
+    },
+    {
+      "reference": "9.17",
+      "file": "9.17.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.17.mp3",
+      "bytes": 81452,
+      "sha256": "66789a21928f28daf4b5cec0a9a3f1db5dfca2eb07dd931dbcc1566fb6c96703"
+    },
+    {
+      "reference": "9.18",
+      "file": "9.18.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.18.mp3",
+      "bytes": 83756,
+      "sha256": "87023803cbf7d1dca789a520292e332ed6e37c77f3f0d75c1454a34d4bcf3d74"
+    },
+    {
+      "reference": "9.19",
+      "file": "9.19.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.19.mp3",
+      "bytes": 80684,
+      "sha256": "f952dd596ee2b6287d851725a95cf9483e961f7f319ced18a1ae3c5f36379295"
+    },
+    {
+      "reference": "9.20",
+      "file": "9.20.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.20.mp3",
+      "bytes": 106412,
+      "sha256": "23bed680fa16f21acfcd0449d62605409772642952e0d61bc1f3a49534815dfd"
+    },
+    {
+      "reference": "9.21",
+      "file": "9.21.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.21.mp3",
+      "bytes": 105068,
+      "sha256": "6e1a4c981490defe1960f27e48133c49c10d24d5148b07de72dcd6699f2b4ad3"
+    },
+    {
+      "reference": "9.22",
+      "file": "9.22.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.22.mp3",
+      "bytes": 89324,
+      "sha256": "8ccef57c8beb40ec00cc2b4ff7c5f35a6e2a196f53c3941f123b35b38e5c21e4"
+    },
+    {
+      "reference": "9.23",
+      "file": "9.23.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.23.mp3",
+      "bytes": 85292,
+      "sha256": "70d044746fac8a3724f1ea56768fa409e540a75a852ef398ecf7be9e09ce41c6"
+    },
+    {
+      "reference": "9.24",
+      "file": "9.24.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.24.mp3",
+      "bytes": 83948,
+      "sha256": "ae154fc231cfe44a9d2caec90b87972c8d31ed2b0dd711c41a40ef04523a2bdf"
+    },
+    {
+      "reference": "9.25",
+      "file": "9.25.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.25.mp3",
+      "bytes": 90476,
+      "sha256": "44cab59798a30f36d13aa8b85ff8d81db098275a810fbc3f55f4cd1dc7dca472"
+    },
+    {
+      "reference": "9.26",
+      "file": "9.26.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.26.mp3",
+      "bytes": 82412,
+      "sha256": "504953814d63e643ee76bf65c829e29198972b4ed0de82d888a9be28e44d2fd4"
+    },
+    {
+      "reference": "9.27",
+      "file": "9.27.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.27.mp3",
+      "bytes": 75116,
+      "sha256": "f6a3eb232d514850cef76b39b4dc7d0366acdadd2cdf1f548caeba8c07144fa0"
+    },
+    {
+      "reference": "9.28",
+      "file": "9.28.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.28.mp3",
+      "bytes": 87212,
+      "sha256": "1fa4dff081fbec49a2be0007f0807bd503392997084cdfa90eed4b732cff838c"
+    },
+    {
+      "reference": "9.29",
+      "file": "9.29.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.29.mp3",
+      "bytes": 91244,
+      "sha256": "8336db8adc1fd11d2d8289882511aab03b03aa8442d445f96772abcf52310c79"
+    },
+    {
+      "reference": "9.30",
+      "file": "9.30.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.30.mp3",
+      "bytes": 82220,
+      "sha256": "d50472548a759bd3d7201c2eee32a43bd2520c423d6b13d777130065ef39080f"
+    },
+    {
+      "reference": "9.31",
+      "file": "9.31.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.31.mp3",
+      "bytes": 82988,
+      "sha256": "ce73caf8d6b43b845eaf6fd7fee9b51b69594f4d48fec55431cfeadf64da40d1"
+    },
+    {
+      "reference": "9.32",
+      "file": "9.32.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.32.mp3",
+      "bytes": 89324,
+      "sha256": "376f0b4fb81e96a704a730c939c3e79c6179c3af3663ca34248542a0093f9af1"
+    },
+    {
+      "reference": "9.33",
+      "file": "9.33.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.33.mp3",
+      "bytes": 86636,
+      "sha256": "b1661c71410a4526a05fcb62ceb517eacd716832c55341ac7fbf298c7710b030"
+    },
+    {
+      "reference": "9.34",
+      "file": "9.34.mp3",
+      "url": "https://gitadeep.com/audio/recitation/9.34.mp3",
+      "bytes": 87212,
+      "sha256": "a908ab8f619ac701df1bd311202aa4bc3878c48b5084c8f033356328505e7d86"
+    },
+    {
+      "reference": "10.1",
+      "file": "10.1.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.1.mp3",
+      "bytes": 105260,
+      "sha256": "180726376012b2d5867056df9d555f6970ab045533549a5a8d54e364d5705ad3"
+    },
+    {
+      "reference": "10.2",
+      "file": "10.2.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.2.mp3",
+      "bytes": 81068,
+      "sha256": "b86c13334285487d793c790fd47754ab33d2784313d915e3f42c01f3962934a7"
+    },
+    {
+      "reference": "10.3",
+      "file": "10.3.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.3.mp3",
+      "bytes": 82412,
+      "sha256": "583b04feab8b239b44b67552abd1fc1e914f2eca1ea44f52940fa988d9b67ca0"
+    },
+    {
+      "reference": "10.4",
+      "file": "10.4.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.4.mp3",
+      "bytes": 86828,
+      "sha256": "ea98bf4e4df7319445e04fff0428f00a47a9091fbd92e5d33d7257e6d4a05e1f"
+    },
+    {
+      "reference": "10.5",
+      "file": "10.5.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.5.mp3",
+      "bytes": 85484,
+      "sha256": "6b5e0e5fb7630153904e137f2daec24fed1eb8fc39fe1bea3055731e1f0b82e7"
+    },
+    {
+      "reference": "10.6",
+      "file": "10.6.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.6.mp3",
+      "bytes": 86444,
+      "sha256": "756b7139b48d9020bb895cb1a82b7c764774cc3d7fd9ed718ebdd7702422bcfa"
+    },
+    {
+      "reference": "10.7",
+      "file": "10.7.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.7.mp3",
+      "bytes": 84332,
+      "sha256": "920ad0a20d36327ddf36e3385a81b99931cba0359e700e1c60973c7c022c3f12"
+    },
+    {
+      "reference": "10.8",
+      "file": "10.8.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.8.mp3",
+      "bytes": 84332,
+      "sha256": "873b638b682c016f346fce24244c8683572a2b28c85dcb349dfa99a3fad6f51c"
+    },
+    {
+      "reference": "10.9",
+      "file": "10.9.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.9.mp3",
+      "bytes": 85868,
+      "sha256": "5ebe34da786abb1781602fff6a2094c5eb620133236e2d241f0ca5dd9ed874d6"
+    },
+    {
+      "reference": "10.10",
+      "file": "10.10.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.10.mp3",
+      "bytes": 86060,
+      "sha256": "9fb40c72fed3a31fef1eaeb79c5f11dea1fd2d03ce21dacd535df10de6623e18"
+    },
+    {
+      "reference": "10.11",
+      "file": "10.11.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.11.mp3",
+      "bytes": 90284,
+      "sha256": "602712370364c5113fe03a10b7e42011053fbce94160e46a1d822b0d495b0460"
+    },
+    {
+      "reference": "10.12",
+      "file": "10.12.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.12.mp3",
+      "bytes": 101612,
+      "sha256": "9a6499a01769f544f89457a40045e2403e6af19e4fb7d31f51b90cce1076106f"
+    },
+    {
+      "reference": "10.13",
+      "file": "10.13.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.13.mp3",
+      "bytes": 85868,
+      "sha256": "80b5d08ab46843cdfce7eaa2b8cb49a764e5f06c653438196689cd9a3ffa3f92"
+    },
+    {
+      "reference": "10.14",
+      "file": "10.14.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.14.mp3",
+      "bytes": 81644,
+      "sha256": "21caace41ef39e23a36d45046a3ee08029c8a1f081583123b9147980644c3d9c"
+    },
+    {
+      "reference": "10.15",
+      "file": "10.15.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.15.mp3",
+      "bytes": 82604,
+      "sha256": "fd6245957bee374383397c5eaf6d5829959269523365578c13b3eba07d70773d"
+    },
+    {
+      "reference": "10.16",
+      "file": "10.16.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.16.mp3",
+      "bytes": 87404,
+      "sha256": "d0cac8869a7600cee93f348f3faa1e1b55a2bb2352919abb79ba54662101fcec"
+    },
+    {
+      "reference": "10.17",
+      "file": "10.17.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.17.mp3",
+      "bytes": 84332,
+      "sha256": "e672a9d06da93f81abbb0fcd69cc967ef23cf95659ea97fc3ae3bdc7f59230ef"
+    },
+    {
+      "reference": "10.18",
+      "file": "10.18.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.18.mp3",
+      "bytes": 83948,
+      "sha256": "3f63291927f858ecc42e1ab3c1a95bddc6f5fa05a1b2f55d6e65fb20e330767b"
+    },
+    {
+      "reference": "10.19",
+      "file": "10.19.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.19.mp3",
+      "bytes": 111212,
+      "sha256": "e9f936d166b55462c654d63fc110dfc80284c3bee313c1e353e8cdb0ba948dad"
+    },
+    {
+      "reference": "10.20",
+      "file": "10.20.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.20.mp3",
+      "bytes": 85676,
+      "sha256": "f73a2fe774ac379d15af1774965a2d216eea56e96b747918ea6df518be77ba99"
+    },
+    {
+      "reference": "10.21",
+      "file": "10.21.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.21.mp3",
+      "bytes": 86828,
+      "sha256": "e9581f80923dc2e4efff2f954eb1eabca36054a8c4908db0c22be36b6b59e15a"
+    },
+    {
+      "reference": "10.22",
+      "file": "10.22.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.22.mp3",
+      "bytes": 91052,
+      "sha256": "02ee63482d2ed414925399ac3cb6b21ba40ff3ac2effdb8d696424da568b12e1"
+    },
+    {
+      "reference": "10.23",
+      "file": "10.23.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.23.mp3",
+      "bytes": 88940,
+      "sha256": "4266bf08bc8b75c932bb530de0cb23de024ac061dd63f905d01ed218b49399b1"
+    },
+    {
+      "reference": "10.24",
+      "file": "10.24.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.24.mp3",
+      "bytes": 87596,
+      "sha256": "4a2c3e81f4556b7878484185fa7db6f8dfd81817ec918dbe236256d8b6c66e5b"
+    },
+    {
+      "reference": "10.25",
+      "file": "10.25.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.25.mp3",
+      "bytes": 91052,
+      "sha256": "3a928b62de72cb8604c77f71a870c451417dcd6de1e1cccd71f2b4ea7e616a4b"
+    },
+    {
+      "reference": "10.26",
+      "file": "10.26.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.26.mp3",
+      "bytes": 89708,
+      "sha256": "36f6da58bb558874383df9fd82b8584a581a021405c299fafa6dfaf3e82774ec"
+    },
+    {
+      "reference": "10.27",
+      "file": "10.27.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.27.mp3",
+      "bytes": 86444,
+      "sha256": "572bcf3d476550a0c11d27e79165e7ec5dd2e7dd85b0be3046aaf0c80d005a95"
+    },
+    {
+      "reference": "10.28",
+      "file": "10.28.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.28.mp3",
+      "bytes": 83756,
+      "sha256": "c44fb6c5a389334c6f76aaee90044cfcdbc34b893b49e7e82c5cfaa6f074b4f9"
+    },
+    {
+      "reference": "10.29",
+      "file": "10.29.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.29.mp3",
+      "bytes": 86252,
+      "sha256": "a021c467b04b4b01a27e10652900655d62b034040ba2c9fecade2d94fb42b9a8"
+    },
+    {
+      "reference": "10.30",
+      "file": "10.30.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.30.mp3",
+      "bytes": 92012,
+      "sha256": "db666eb000102bfcec728a4ee916fc9d6e7bcd054ae8a9c8b9f69ac58aabffba"
+    },
+    {
+      "reference": "10.31",
+      "file": "10.31.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.31.mp3",
+      "bytes": 84524,
+      "sha256": "115cb822f3b93b532aa2f4eeaf55686ed88dfeba38534220a3f07c7870777fd8"
+    },
+    {
+      "reference": "10.32",
+      "file": "10.32.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.32.mp3",
+      "bytes": 88940,
+      "sha256": "083701b08673f7c4634313c2ba5f55fd66ef6d5b19a2a38c1c2192185b7b793a"
+    },
+    {
+      "reference": "10.33",
+      "file": "10.33.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.33.mp3",
+      "bytes": 86828,
+      "sha256": "484d5cc3735e9e4e0a5113607211d9b599eb1e898b52edd1cf1485b8121bfb02"
+    },
+    {
+      "reference": "10.34",
+      "file": "10.34.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.34.mp3",
+      "bytes": 88172,
+      "sha256": "08c42471c0904faa0782bc7cc23168ab3ea1a10208bbd748e7856728382de5e0"
+    },
+    {
+      "reference": "10.35",
+      "file": "10.35.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.35.mp3",
+      "bytes": 91052,
+      "sha256": "6263a3133fb32db11ad9ef81a518661a82079c46802608085d155cb09ad5263d"
+    },
+    {
+      "reference": "10.36",
+      "file": "10.36.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.36.mp3",
+      "bytes": 88556,
+      "sha256": "b1c5d1a170bbbbfa2071346958a7a865fffb44be7d9671327153fca13954b4b7"
+    },
+    {
+      "reference": "10.37",
+      "file": "10.37.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.37.mp3",
+      "bytes": 87980,
+      "sha256": "470705faf25a657ebe976ec9b5e60b50080263699fef255d9b0d8632ac6fd7a6"
+    },
+    {
+      "reference": "10.38",
+      "file": "10.38.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.38.mp3",
+      "bytes": 87212,
+      "sha256": "d114de202c4ac985372e6a98bfa16141ca0cd5fb8abc632d35b8172489bf7481"
+    },
+    {
+      "reference": "10.39",
+      "file": "10.39.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.39.mp3",
+      "bytes": 81452,
+      "sha256": "7f596e9bdaea0cf1f8d350de39c778438d1a655c1ca78bfe2808b99f55db4e84"
+    },
+    {
+      "reference": "10.40",
+      "file": "10.40.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.40.mp3",
+      "bytes": 90092,
+      "sha256": "12347609d7ce6bba5a69b7a04800895e80a0b5e34dbf52fe94b2cfab18abd833"
+    },
+    {
+      "reference": "10.41",
+      "file": "10.41.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.41.mp3",
+      "bytes": 83180,
+      "sha256": "9ba39fec8fe575eb2340b44a02275044b1faa1489757b2edab5ae2c6453cc976"
+    },
+    {
+      "reference": "10.42",
+      "file": "10.42.mp3",
+      "url": "https://gitadeep.com/audio/recitation/10.42.mp3",
+      "bytes": 82412,
+      "sha256": "7d8d1da66ea8ded79e360a7231c36e4740cf983de81a1ea12c3bab435b040110"
+    },
+    {
+      "reference": "11.1",
+      "file": "11.1.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.1.mp3",
+      "bytes": 105068,
+      "sha256": "fec55813568c86980857a35ff266e728c0ff702fec2e12eec5505ac22b837228"
+    },
+    {
+      "reference": "11.2",
+      "file": "11.2.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.2.mp3",
+      "bytes": 82604,
+      "sha256": "25e589dbc841f2a7a0248e6ffd30414e9d5493d212c65acaf5595f67829f6fc7"
+    },
+    {
+      "reference": "11.3",
+      "file": "11.3.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.3.mp3",
+      "bytes": 83756,
+      "sha256": "9de11b6f149f85602fb26994dedc48d8d1a6d6b319e52d74bd60c451b7059154"
+    },
+    {
+      "reference": "11.4",
+      "file": "11.4.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.4.mp3",
+      "bytes": 83372,
+      "sha256": "537a452f4ef191615985b1cc7f2d870d45c0a5fedea1f1bd3d9ddd363f67031c"
+    },
+    {
+      "reference": "11.5",
+      "file": "11.5.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.5.mp3",
+      "bytes": 106604,
+      "sha256": "d26be213e19a0358775216ed72ce9c8206adaabcc97618c13bde3ade0e2da014"
+    },
+    {
+      "reference": "11.6",
+      "file": "11.6.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.6.mp3",
+      "bytes": 88556,
+      "sha256": "fe61a4c036ac1dda9151e61536b118da236d44aebe0ea5cfcbdfbaed6a4ed033"
+    },
+    {
+      "reference": "11.7",
+      "file": "11.7.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.7.mp3",
+      "bytes": 84332,
+      "sha256": "4a4352be96e6f25a1664bec89e6e23000a46e37e6cf99895b4aaec9851424cc4"
+    },
+    {
+      "reference": "11.8",
+      "file": "11.8.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.8.mp3",
+      "bytes": 82988,
+      "sha256": "febf9ed852d5380f42754063e393d98b0e2bb1cf2caa013baaf02f26af587377"
+    },
+    {
+      "reference": "11.9",
+      "file": "11.9.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.9.mp3",
+      "bytes": 104108,
+      "sha256": "a4ec5caba42a32345eca4e881e726c92fbcb309220562c7b2b16d4bd092f935d"
+    },
+    {
+      "reference": "11.10",
+      "file": "11.10.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.10.mp3",
+      "bytes": 80492,
+      "sha256": "2ac79607a94859b82b8fa5e358ba32dc7f2d448bc697cff317a5c48e159c7c18"
+    },
+    {
+      "reference": "11.11",
+      "file": "11.11.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.11.mp3",
+      "bytes": 86060,
+      "sha256": "73498c849fc6d54f8840902017163224b6e4452f5b98eafa4b5b8a8588155128"
+    },
+    {
+      "reference": "11.12",
+      "file": "11.12.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.12.mp3",
+      "bytes": 80492,
+      "sha256": "ceaee22056bf83bee10e71a05ce5d8d524cd0f0facce8dd1199cdfdd29f29dfb"
+    },
+    {
+      "reference": "11.13",
+      "file": "11.13.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.13.mp3",
+      "bytes": 81452,
+      "sha256": "6580d723563e9bf2f72f343dffc85352e81da60a22175c36ffda76d4347e34b9"
+    },
+    {
+      "reference": "11.14",
+      "file": "11.14.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.14.mp3",
+      "bytes": 80684,
+      "sha256": "b3a1d544b55cad1c32ca6be797091059562e5d670401dd077b9f6f8c9ecad89b"
+    },
+    {
+      "reference": "11.15",
+      "file": "11.15.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.15.mp3",
+      "bytes": 127724,
+      "sha256": "774c92a29be80a260ccf4a182606bab40855cf96e29a32b248f71b09750e9454"
+    },
+    {
+      "reference": "11.16",
+      "file": "11.16.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.16.mp3",
+      "bytes": 106604,
+      "sha256": "ca1b8f97319f053dd8869045a192022516fe15085173ec2d945a3272ec9e587f"
+    },
+    {
+      "reference": "11.17",
+      "file": "11.17.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.17.mp3",
+      "bytes": 105836,
+      "sha256": "5a99ebf3d0595c49941f40092188edc9adc84467ce80492712653fdfd0fabc4d"
+    },
+    {
+      "reference": "11.18",
+      "file": "11.18.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.18.mp3",
+      "bytes": 105260,
+      "sha256": "e841b5ff8c157ade59328fa1dee5876cd1898eb9f280dc21157145ad29f40242"
+    },
+    {
+      "reference": "11.19",
+      "file": "11.19.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.19.mp3",
+      "bytes": 106028,
+      "sha256": "608dbdf5d8b607297b9c042e66fc7cc2b59538d639c94d6112337559e5be05d1"
+    },
+    {
+      "reference": "11.20",
+      "file": "11.20.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.20.mp3",
+      "bytes": 105644,
+      "sha256": "6f8cd41da07e666b6728d220e7eee7073d9c637500a664abc269fc7f8a6cff38"
+    },
+    {
+      "reference": "11.21",
+      "file": "11.21.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.21.mp3",
+      "bytes": 105260,
+      "sha256": "09236ff71e00c6fa3da3012eb5f492bf726d1baf5dc17ef9a041bc6d36386b69"
+    },
+    {
+      "reference": "11.22",
+      "file": "11.22.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.22.mp3",
+      "bytes": 105836,
+      "sha256": "dbbc12a10e0ade51c6217998b1e84e9b1914202475f83989561ae1e0e210fe16"
+    },
+    {
+      "reference": "11.23",
+      "file": "11.23.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.23.mp3",
+      "bytes": 107180,
+      "sha256": "1c5e967e23165f9d7f5873b641e38932b8bcbf6dad7390a5ff04e4e34269444f"
+    },
+    {
+      "reference": "11.24",
+      "file": "11.24.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.24.mp3",
+      "bytes": 106604,
+      "sha256": "5de9fbc3a4ce61c95ff18ce1a7107a4cab24f4cc7b90493dc73c2ceb58e5a526"
+    },
+    {
+      "reference": "11.25",
+      "file": "11.25.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.25.mp3",
+      "bytes": 102572,
+      "sha256": "630eb56884d778c7b0874d40a1d71f47fc24c40a1881be55bedcc8c115f121a6"
+    },
+    {
+      "reference": "11.26",
+      "file": "11.26.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.26.mp3",
+      "bytes": 106028,
+      "sha256": "74202a8b1dacfa2f2d55ad29bfb604588d2db13aa5af4ab8abfb134d88b6e032"
+    },
+    {
+      "reference": "11.27",
+      "file": "11.27.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.27.mp3",
+      "bytes": 104492,
+      "sha256": "302d9aec35ed08383fb23fc3877d1b54830c0ae4b4a642a25cab47da4faa1f1a"
+    },
+    {
+      "reference": "11.28",
+      "file": "11.28.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.28.mp3",
+      "bytes": 100076,
+      "sha256": "fc457bf4e7e82db02603ec2237da670cb0b94355a9d996b9b68543c8cbaf79e6"
+    },
+    {
+      "reference": "11.29",
+      "file": "11.29.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.29.mp3",
+      "bytes": 101612,
+      "sha256": "96f3df86af0b587d93a57d58714fbaaa2766bbdb012c3ae92c0a280d83078f2b"
+    },
+    {
+      "reference": "11.30",
+      "file": "11.30.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.30.mp3",
+      "bytes": 105452,
+      "sha256": "d49d92b847ae517d29534daaf61b6c812448fdef36f17d601713034a8f34e38a"
+    },
+    {
+      "reference": "11.31",
+      "file": "11.31.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.31.mp3",
+      "bytes": 104492,
+      "sha256": "d8659a6e15b487df995b4c32a7dcee271c5598a40e9e0de8f1d3d1643e6216cf"
+    },
+    {
+      "reference": "11.32",
+      "file": "11.32.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.32.mp3",
+      "bytes": 130220,
+      "sha256": "fe4e1aab2947617118248be350b396719810269196e9f7caa2e5178e9f0f874c"
+    },
+    {
+      "reference": "11.33",
+      "file": "11.33.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.33.mp3",
+      "bytes": 106604,
+      "sha256": "1c84504638b7a6fed48064017cf74862df0de3fe34d2b93ee487d9be0e1bc4c0"
+    },
+    {
+      "reference": "11.34",
+      "file": "11.34.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.34.mp3",
+      "bytes": 107372,
+      "sha256": "6fb20a0859ee73a552e137f03f0bcabdb6dd7966f713ff538b6d8cd13bdd55ef"
+    },
+    {
+      "reference": "11.35",
+      "file": "11.35.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.35.mp3",
+      "bytes": 124076,
+      "sha256": "96332b7cedf8b9707226fa118e25cb9f80e3ba0f7ce34358dd1a204e7ebdd682"
+    },
+    {
+      "reference": "11.36",
+      "file": "11.36.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.36.mp3",
+      "bytes": 125228,
+      "sha256": "9ea9cc733a4e54039d3870983bb8352aac74ee4bdbda0b3ad8feaa401ac7f6c6"
+    },
+    {
+      "reference": "11.37",
+      "file": "11.37.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.37.mp3",
+      "bytes": 99308,
+      "sha256": "314aa676b515e41451341d26bb432e4afa00d9098df25f8230665ff26d4a2086"
+    },
+    {
+      "reference": "11.38",
+      "file": "11.38.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.38.mp3",
+      "bytes": 105260,
+      "sha256": "4a7b7a31755ea2deb578d6ac9c25f099211582878c5621effb522c81c2373f01"
+    },
+    {
+      "reference": "11.39",
+      "file": "11.39.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.39.mp3",
+      "bytes": 103148,
+      "sha256": "106d04d0eb0d8bd79920920109414dd42f127a06db11ce9b270ad1c98494705e"
+    },
+    {
+      "reference": "11.40",
+      "file": "11.40.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.40.mp3",
+      "bytes": 105068,
+      "sha256": "f73185f6c51fd935816d3d1b4e3ca11f85976c1da1ee13bb2d071e5930ab8959"
+    },
+    {
+      "reference": "11.41",
+      "file": "11.41.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.41.mp3",
+      "bytes": 101996,
+      "sha256": "1c6b66b61e940df0c71da3f73fa7783960f89ca10269c102b46512fdcbd2807e"
+    },
+    {
+      "reference": "11.42",
+      "file": "11.42.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.42.mp3",
+      "bytes": 103916,
+      "sha256": "2af5afa9d29bf7934cf5b3ac45f7bb6a80877a2ead64649eff146e994b70bcad"
+    },
+    {
+      "reference": "11.43",
+      "file": "11.43.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.43.mp3",
+      "bytes": 106028,
+      "sha256": "ecf39a72b14e65d2759d06f567c2de137259ba60c11f391103fa950131b3afca"
+    },
+    {
+      "reference": "11.44",
+      "file": "11.44.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.44.mp3",
+      "bytes": 107564,
+      "sha256": "e25192f72b1e368f219b0b5ee1866b21543d39f4202d28babdb13e0c64ee299a"
+    },
+    {
+      "reference": "11.45",
+      "file": "11.45.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.45.mp3",
+      "bytes": 99500,
+      "sha256": "022db17898ca5114eba05d233b819d9d2d89d6643c6c6ea0075f34e437507ae0"
+    },
+    {
+      "reference": "11.46",
+      "file": "11.46.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.46.mp3",
+      "bytes": 103532,
+      "sha256": "c95b10f95a2a2c3d0ecd2f57db2a27555ab1dd252b28372462f0d5b33ec5a357"
+    },
+    {
+      "reference": "11.47",
+      "file": "11.47.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.47.mp3",
+      "bytes": 128300,
+      "sha256": "287992dee64f8a38a9f9fcf4ef21a21d434842741b7a7b2323b2c4cd280b716e"
+    },
+    {
+      "reference": "11.48",
+      "file": "11.48.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.48.mp3",
+      "bytes": 104684,
+      "sha256": "48880f94429732b2fa42f0e987417d6e90de35dd05603a9ff840f03e32a49cf9"
+    },
+    {
+      "reference": "11.49",
+      "file": "11.49.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.49.mp3",
+      "bytes": 106988,
+      "sha256": "a3889b0107b0270fc6516c053db3e90e337d9f61bff9d2f68287d2fc92c327b1"
+    },
+    {
+      "reference": "11.50",
+      "file": "11.50.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.50.mp3",
+      "bytes": 129644,
+      "sha256": "80c87b511f9b2516f6ad74da676cc588254fdf134e025b8031e2ac7092e80356"
+    },
+    {
+      "reference": "11.51",
+      "file": "11.51.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.51.mp3",
+      "bytes": 105260,
+      "sha256": "ce8368c97313aa521348a04b2cde0f3353493020d7b39e39e079e417835b7203"
+    },
+    {
+      "reference": "11.52",
+      "file": "11.52.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.52.mp3",
+      "bytes": 105452,
+      "sha256": "dc83ba9a96c8897a4fd1461119e6b85815a0b9dff288ca7c919dc5bfd5c30270"
+    },
+    {
+      "reference": "11.53",
+      "file": "11.53.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.53.mp3",
+      "bytes": 81836,
+      "sha256": "a3999fd8b2132557d7ebffdb2665250703f7166e2a05c6c0fb8361a4f484df7d"
+    },
+    {
+      "reference": "11.54",
+      "file": "11.54.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.54.mp3",
+      "bytes": 86636,
+      "sha256": "e4b843a40bb94f657d4bc6dea43458aa910c4debdeca8911c3624dacaa58eff2"
+    },
+    {
+      "reference": "11.55",
+      "file": "11.55.mp3",
+      "url": "https://gitadeep.com/audio/recitation/11.55.mp3",
+      "bytes": 85868,
+      "sha256": "bf9fde98ef5a336ab09465e398b23e1ebfd35ae6f672550fc3e6f1b0dcc76011"
+    },
+    {
+      "reference": "12.1",
+      "file": "12.1.mp3",
+      "url": "https://gitadeep.com/audio/recitation/12.1.mp3",
+      "bytes": 105836,
+      "sha256": "bea91e151c76f0fa0e06eb969a6634b135b31bd71000523b0b60dcdadac67c73"
+    },
+    {
+      "reference": "12.2",
+      "file": "12.2.mp3",
+      "url": "https://gitadeep.com/audio/recitation/12.2.mp3",
+      "bytes": 108908,
+      "sha256": "726e0563a4ca498faca7b35cd51170d0a633111cf7d9b3fea498fd92886c3641"
+    },
+    {
+      "reference": "12.3",
+      "file": "12.3.mp3",
+      "url": "https://gitadeep.com/audio/recitation/12.3.mp3",
+      "bytes": 84140,
+      "sha256": "36a38f5fd0a32186b9c711fe3a90a1a169a413c315eae42bff19945ba5dd025c"
+    },
+    {
+      "reference": "12.4",
+      "file": "12.4.mp3",
+      "url": "https://gitadeep.com/audio/recitation/12.4.mp3",
+      "bytes": 83372,
+      "sha256": "7af872bde1276ea9d902349a5ce3b28000f4548c5627b04ea18a5fe690839c43"
+    },
+    {
+      "reference": "12.5",
+      "file": "12.5.mp3",
+      "url": "https://gitadeep.com/audio/recitation/12.5.mp3",
+      "bytes": 87788,
+      "sha256": "9b8b0e3e87316150cb710ee7e60d8bced7f8328e46491196e43887963e39cf0b"
+    },
+    {
+      "reference": "12.6",
+      "file": "12.6.mp3",
+      "url": "https://gitadeep.com/audio/recitation/12.6.mp3",
+      "bytes": 80876,
+      "sha256": "8b49d25ac997bb33521c7bbc45796d055a0b1827140661154a254754d846ff95"
+    },
+    {
+      "reference": "12.7",
+      "file": "12.7.mp3",
+      "url": "https://gitadeep.com/audio/recitation/12.7.mp3",
+      "bytes": 85100,
+      "sha256": "af652b80bc01935c32e3e51c810b87d2b434bf8099557618330289e1e7cc37d9"
+    },
+    {
+      "reference": "12.8",
+      "file": "12.8.mp3",
+      "url": "https://gitadeep.com/audio/recitation/12.8.mp3",
+      "bytes": 77036,
+      "sha256": "0d06c3736d072d9de80fcc616210c1d0a206e53cc0bf311cb45e868cb99a404a"
+    },
+    {
+      "reference": "12.9",
+      "file": "12.9.mp3",
+      "url": "https://gitadeep.com/audio/recitation/12.9.mp3",
+      "bytes": 84716,
+      "sha256": "044ba44d6a3c4728bc79a066e5047b283cfa53a1952ebdd2ce34ba27114d7ec8"
+    },
+    {
+      "reference": "12.10",
+      "file": "12.10.mp3",
+      "url": "https://gitadeep.com/audio/recitation/12.10.mp3",
+      "bytes": 77996,
+      "sha256": "a05767e1ea1b2d8a2b0c03f77477486fef65bcdb9a2fc96dc16cedaba8a1cf46"
+    },
+    {
+      "reference": "12.11",
+      "file": "12.11.mp3",
+      "url": "https://gitadeep.com/audio/recitation/12.11.mp3",
+      "bytes": 83372,
+      "sha256": "2e992bb3ccd8a9c1344e60c886da5cefbb5727d34241fe3bcb8bb7a5f7293109"
+    },
+    {
+      "reference": "12.12",
+      "file": "12.12.mp3",
+      "url": "https://gitadeep.com/audio/recitation/12.12.mp3",
+      "bytes": 91628,
+      "sha256": "727702effc1fbbb9c1347945b1ca5f09d08603888e6277ddad0d3b5cb80273d0"
+    },
+    {
+      "reference": "12.13",
+      "file": "12.13.mp3",
+      "url": "https://gitadeep.com/audio/recitation/12.13.mp3",
+      "bytes": 83372,
+      "sha256": "763d1fb40a58b59968db4205e9b24a4ce75b237623b4de659b70a4de9b0d6b1f"
+    },
+    {
+      "reference": "12.14",
+      "file": "12.14.mp3",
+      "url": "https://gitadeep.com/audio/recitation/12.14.mp3",
+      "bytes": 87788,
+      "sha256": "bc7e6dd35ca51c01fb2881822215d0cb9908e5e8dcaf840cc4444bc195283206"
+    },
+    {
+      "reference": "12.15",
+      "file": "12.15.mp3",
+      "url": "https://gitadeep.com/audio/recitation/12.15.mp3",
+      "bytes": 88940,
+      "sha256": "9792916406f8c8eb7f73dec14b59bb10368af627a73faf4d300cbc8ddd5c8be5"
+    },
+    {
+      "reference": "12.16",
+      "file": "12.16.mp3",
+      "url": "https://gitadeep.com/audio/recitation/12.16.mp3",
+      "bytes": 87404,
+      "sha256": "27f92a97f702a27b9264f1df1c34f4e2089bc9abe62a074e9e8ee9b5a758cc1e"
+    },
+    {
+      "reference": "12.17",
+      "file": "12.17.mp3",
+      "url": "https://gitadeep.com/audio/recitation/12.17.mp3",
+      "bytes": 79340,
+      "sha256": "c06aa59c427a6b1fd21995f1580d47362ac3300d928971279dfd565822fd8e0d"
+    },
+    {
+      "reference": "12.18",
+      "file": "12.18.mp3",
+      "url": "https://gitadeep.com/audio/recitation/12.18.mp3",
+      "bytes": 83372,
+      "sha256": "fc24bb471fb2f0232faddbb145018d6fe3c45bb47b77076392dc8f3aa73860a9"
+    },
+    {
+      "reference": "12.19",
+      "file": "12.19.mp3",
+      "url": "https://gitadeep.com/audio/recitation/12.19.mp3",
+      "bytes": 82412,
+      "sha256": "8556a615a6d5b9d62035d136b6f6c9f273b1723ab4ff4aa8aa9adb19cfde3e30"
+    },
+    {
+      "reference": "12.20",
+      "file": "12.20.mp3",
+      "url": "https://gitadeep.com/audio/recitation/12.20.mp3",
+      "bytes": 86828,
+      "sha256": "2e551b57c4359738756c6e25740da0705b6dae433ec41357cc2c39aae39073ac"
+    },
+    {
+      "reference": "13.1",
+      "file": "13.1.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.1.mp3",
+      "bytes": 109676,
+      "sha256": "ab286bfa094e6b6fc715dbe52840d55f1411f7aad24f4adf31129e24718b1e85"
+    },
+    {
+      "reference": "13.2",
+      "file": "13.2.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.2.mp3",
+      "bytes": 89324,
+      "sha256": "e147c6f3e32a5bee24f521eb9877ff5eb9b9b85d878604177391ae7e12564390"
+    },
+    {
+      "reference": "13.3",
+      "file": "13.3.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.3.mp3",
+      "bytes": 79148,
+      "sha256": "21e61dbe27fbc5acd80fc7e3021ef6ea4e7cd8bbd6d2eca0f49ac53c2e38cbd1"
+    },
+    {
+      "reference": "13.4",
+      "file": "13.4.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.4.mp3",
+      "bytes": 80300,
+      "sha256": "7082ba5196ec211efb5ac4769d81bbcc2cae288853234cf79ce73486eee6d70f"
+    },
+    {
+      "reference": "13.5",
+      "file": "13.5.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.5.mp3",
+      "bytes": 83756,
+      "sha256": "2be744d626ae24b632cfd6b45653dad48af8bf95c4ea986ba1d1cbb440a1c804"
+    },
+    {
+      "reference": "13.6",
+      "file": "13.6.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.6.mp3",
+      "bytes": 83948,
+      "sha256": "600f71a3a0f356ea225ac2be35ebde8177d003c355facde1aa4772ee620b93bb"
+    },
+    {
+      "reference": "13.7",
+      "file": "13.7.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.7.mp3",
+      "bytes": 87212,
+      "sha256": "2e739c58b94f0c557a8556b9dee2b9a2138c67e0b72f5076ccecd9e73ffb6b79"
+    },
+    {
+      "reference": "13.8",
+      "file": "13.8.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.8.mp3",
+      "bytes": 82796,
+      "sha256": "e83140c9f0655dd10b35500f42f1e975ee22e2b388abfc66aa54edbcd6c078e4"
+    },
+    {
+      "reference": "13.9",
+      "file": "13.9.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.9.mp3",
+      "bytes": 77996,
+      "sha256": "9ebd6742bcf84b7b1da9ee3f19634cc750fb995fab2e6e7190a382aa0e321b52"
+    },
+    {
+      "reference": "13.10",
+      "file": "13.10.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.10.mp3",
+      "bytes": 75884,
+      "sha256": "9101499a1938bcd3fe1dc4efe2bea3eef2400ad783227629ad38b394320d5924"
+    },
+    {
+      "reference": "13.11",
+      "file": "13.11.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.11.mp3",
+      "bytes": 90668,
+      "sha256": "8765f5b0e5e58dae27825063997d4110e4be1849077e23adc31036acc3176543"
+    },
+    {
+      "reference": "13.12",
+      "file": "13.12.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.12.mp3",
+      "bytes": 84140,
+      "sha256": "6cc83fcea43c56023d1d4dd107e4dc82712a65c2db313cccfbae1e33653c9969"
+    },
+    {
+      "reference": "13.13",
+      "file": "13.13.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.13.mp3",
+      "bytes": 84716,
+      "sha256": "61b85add4b985cd4db484705109bebc4050760589b6026b5fbdb4fa3445aed3c"
+    },
+    {
+      "reference": "13.14",
+      "file": "13.14.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.14.mp3",
+      "bytes": 81452,
+      "sha256": "a65ed9945468eb963647ebf363a2cfc0288773a98ebb1656052de6d3c669f24d"
+    },
+    {
+      "reference": "13.15",
+      "file": "13.15.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.15.mp3",
+      "bytes": 80684,
+      "sha256": "37e3720b45c0b8a2b4f86b4c1fdae0a2de8df27190d9bb969720e911dce095be"
+    },
+    {
+      "reference": "13.16",
+      "file": "13.16.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.16.mp3",
+      "bytes": 81644,
+      "sha256": "2dcc00642f6f4ca0efff7f6361902ffeb51d15b44206b2445fed1d1ab4792b18"
+    },
+    {
+      "reference": "13.17",
+      "file": "13.17.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.17.mp3",
+      "bytes": 81260,
+      "sha256": "5102020603c3066e8f52035c3c4ec23c0f6117f3db58546bd030ba208e3748cf"
+    },
+    {
+      "reference": "13.18",
+      "file": "13.18.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.18.mp3",
+      "bytes": 92972,
+      "sha256": "531f993bfd37dfc194d59446e77b50dae10cabf3a1bee2277299ccab589748b6"
+    },
+    {
+      "reference": "13.19",
+      "file": "13.19.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.19.mp3",
+      "bytes": 82988,
+      "sha256": "88bbf6b061981d7821c358a53bc5f9b90ddcb26a45e6b22db9c223adca455dc3"
+    },
+    {
+      "reference": "13.20",
+      "file": "13.20.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.20.mp3",
+      "bytes": 79916,
+      "sha256": "8d3a1236783d361043d5a281f95eb758571a69407883bba654c9a2ac0d090855"
+    },
+    {
+      "reference": "13.21",
+      "file": "13.21.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.21.mp3",
+      "bytes": 80492,
+      "sha256": "d91a36f555c4228d9e09b44a4c0edfcd22ff3e92426b37f4a79be78b4f54aff8"
+    },
+    {
+      "reference": "13.22",
+      "file": "13.22.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.22.mp3",
+      "bytes": 88556,
+      "sha256": "54e14d5eaad35fb09cb25cb38e958628bac3ef8d5e914737f6ca7925f71fe707"
+    },
+    {
+      "reference": "13.23",
+      "file": "13.23.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.23.mp3",
+      "bytes": 78572,
+      "sha256": "093ccbf54f90c28b0ad8e152597b9b038e05376975d0f01aa2b78d6cf977f677"
+    },
+    {
+      "reference": "13.24",
+      "file": "13.24.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.24.mp3",
+      "bytes": 85868,
+      "sha256": "0eb599e2f7f7f9d745b73086615ca717a02f6084f6027cbf4a84b0411682d5ea"
+    },
+    {
+      "reference": "13.25",
+      "file": "13.25.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.25.mp3",
+      "bytes": 84332,
+      "sha256": "ba3587e42fdab05f1ab5e5af4ed211ff3fbc92a92b8dd37c803033a5ee940dd2"
+    },
+    {
+      "reference": "13.26",
+      "file": "13.26.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.26.mp3",
+      "bytes": 89324,
+      "sha256": "23214dda696186ce1023bcf4b2e8fe86c409ad236964891de6f47fab3e37c2d3"
+    },
+    {
+      "reference": "13.27",
+      "file": "13.27.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.27.mp3",
+      "bytes": 81836,
+      "sha256": "34d1f55abc74b929b50d438683f42ae8f76387707f72d6661011f525827059f8"
+    },
+    {
+      "reference": "13.28",
+      "file": "13.28.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.28.mp3",
+      "bytes": 82220,
+      "sha256": "bf71142b3eb0014251d49d082371574e7861d52eb0041c0e1fbb69bcf175a22a"
+    },
+    {
+      "reference": "13.29",
+      "file": "13.29.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.29.mp3",
+      "bytes": 80492,
+      "sha256": "ed062c897b505199606eaeb578468e8cb8a6143c5faf9a6e079e45f527854571"
+    },
+    {
+      "reference": "13.30",
+      "file": "13.30.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.30.mp3",
+      "bytes": 77996,
+      "sha256": "be839b78af7703300c3f287c4ef5e77c535c731819f4237c4346ae64260b5794"
+    },
+    {
+      "reference": "13.31",
+      "file": "13.31.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.31.mp3",
+      "bytes": 82796,
+      "sha256": "11e953573f2ac52d6d8fd8d040e541ca5a81b8f8be54a6f879a7ab537a1b39e1"
+    },
+    {
+      "reference": "13.32",
+      "file": "13.32.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.32.mp3",
+      "bytes": 89516,
+      "sha256": "58ee091c79362de38417341f49462ca574d4416370667b3db1dc3401ac5adb52"
+    },
+    {
+      "reference": "13.33",
+      "file": "13.33.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.33.mp3",
+      "bytes": 84716,
+      "sha256": "65aeab67aff763e5b9468d8a09f86c9ff5b025654c78260d655d8cbee3935a98"
+    },
+    {
+      "reference": "13.34",
+      "file": "13.34.mp3",
+      "url": "https://gitadeep.com/audio/recitation/13.34.mp3",
+      "bytes": 85292,
+      "sha256": "804eadfa3f572986b57529de2db07d90bb4e7faeca362f9a7ab257ede907eebd"
+    },
+    {
+      "reference": "14.1",
+      "file": "14.1.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.1.mp3",
+      "bytes": 111212,
+      "sha256": "4450d33e34b3fa3168237b1a19732e78ab9c8dc91cc2750008a632d1bf5be775"
+    },
+    {
+      "reference": "14.2",
+      "file": "14.2.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.2.mp3",
+      "bytes": 81836,
+      "sha256": "c0e51d3455837ca1a4e50f2d9bfef2efa4d7c8f8eca83bba96f01d64ea154537"
+    },
+    {
+      "reference": "14.3",
+      "file": "14.3.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.3.mp3",
+      "bytes": 84716,
+      "sha256": "b1eeddfad2ce98822003b384ed683e5b7ebeff2b5b14c0b2add0346a75e9e3a7"
+    },
+    {
+      "reference": "14.4",
+      "file": "14.4.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.4.mp3",
+      "bytes": 82796,
+      "sha256": "22aee00be88f9eaac97018b5a70c919a9890f9031d3a6d648a44fbf1518cadf7"
+    },
+    {
+      "reference": "14.5",
+      "file": "14.5.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.5.mp3",
+      "bytes": 78380,
+      "sha256": "88675e68dd69737bb4f7f02ee64eab1d4e0dfd2c92dcc778fd0b8f30f7845320"
+    },
+    {
+      "reference": "14.6",
+      "file": "14.6.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.6.mp3",
+      "bytes": 82796,
+      "sha256": "723779c41224ee759ca7dc4c91fca9e579677f7ace63d601839e49fbbefa2f8d"
+    },
+    {
+      "reference": "14.7",
+      "file": "14.7.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.7.mp3",
+      "bytes": 85100,
+      "sha256": "8fb8bc867104057318715b3ee090c44dfab4c7a46aaa6702d9b237260cb296ee"
+    },
+    {
+      "reference": "14.8",
+      "file": "14.8.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.8.mp3",
+      "bytes": 87020,
+      "sha256": "9b754ffe56072a089aac09e51e26e942e205b5c896e0f8889d8992cf6908e65c"
+    },
+    {
+      "reference": "14.9",
+      "file": "14.9.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.9.mp3",
+      "bytes": 80108,
+      "sha256": "a4e624352e320d7843aecaccb78dd516779a9878f0cf95d14c63c03545385acb"
+    },
+    {
+      "reference": "14.10",
+      "file": "14.10.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.10.mp3",
+      "bytes": 79916,
+      "sha256": "b85f9683414e3393f43b70f985162827414a93e6eb4086198b6fab37d07e0bf5"
+    },
+    {
+      "reference": "14.11",
+      "file": "14.11.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.11.mp3",
+      "bytes": 87212,
+      "sha256": "aa40f531388d62b7e72ebe9e964e56311c19cb16276a05baee4c141e2cc1d96d"
+    },
+    {
+      "reference": "14.12",
+      "file": "14.12.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.12.mp3",
+      "bytes": 82604,
+      "sha256": "c037e9c0b76d9db87f55d6f4b6cb3ffe0ad717639bbbb9ed7caa70a2041a96ab"
+    },
+    {
+      "reference": "14.13",
+      "file": "14.13.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.13.mp3",
+      "bytes": 83756,
+      "sha256": "f17ac04b8752e73134d78df2f3ca42e84b1c647204723a975722777236f5fb30"
+    },
+    {
+      "reference": "14.14",
+      "file": "14.14.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.14.mp3",
+      "bytes": 79340,
+      "sha256": "2f080a5626e45c5dadbb48698eff7f97bb0b01c178c80977d2ccf49c0dabbaae"
+    },
+    {
+      "reference": "14.15",
+      "file": "14.15.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.15.mp3",
+      "bytes": 74540,
+      "sha256": "8231409b60185d374ebee80669e4a74231fdfcc5a384352aa1dfa2b5d860e073"
+    },
+    {
+      "reference": "14.16",
+      "file": "14.16.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.16.mp3",
+      "bytes": 82220,
+      "sha256": "87bd2da6ebafa2f203873eb66c72ae8da215b425a85a05682507653dd817cc96"
+    },
+    {
+      "reference": "14.17",
+      "file": "14.17.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.17.mp3",
+      "bytes": 85484,
+      "sha256": "fbfba93205a19e5caa1614ea1012e425581bf640d75e07954d252861adb5dedd"
+    },
+    {
+      "reference": "14.18",
+      "file": "14.18.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.18.mp3",
+      "bytes": 86444,
+      "sha256": "5050bdbabd6b2ed671701075f4dbc12235147ce095751fad1a590c4c1053c23b"
+    },
+    {
+      "reference": "14.19",
+      "file": "14.19.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.19.mp3",
+      "bytes": 86252,
+      "sha256": "7568c7cb223907c96db95b9d34a53d6a5f7c92c2038292bb94fdfb57abb8c950"
+    },
+    {
+      "reference": "14.20",
+      "file": "14.20.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.20.mp3",
+      "bytes": 87212,
+      "sha256": "0de6960755927bbb30a4671fe4428bd8e13c5443577f3b6bc6d14c05e506f7e4"
+    },
+    {
+      "reference": "14.21",
+      "file": "14.21.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.21.mp3",
+      "bytes": 108524,
+      "sha256": "596df462bbcaa971f31baf8d3fa12db1b37a533436d78784c4123153b2d513e0"
+    },
+    {
+      "reference": "14.22",
+      "file": "14.22.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.22.mp3",
+      "bytes": 101996,
+      "sha256": "6775d0d678f26506a0a4a1da2885029e0970147b5b847c86a8822e0ea3d85cfa"
+    },
+    {
+      "reference": "14.23",
+      "file": "14.23.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.23.mp3",
+      "bytes": 80876,
+      "sha256": "d6b684fc7f26db21791994a4b4e098df4bc20aaa3c93192dad3327291f351780"
+    },
+    {
+      "reference": "14.24",
+      "file": "14.24.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.24.mp3",
+      "bytes": 85484,
+      "sha256": "53d6049110fe014ddf4e108111bec2f78706145154795443620517bee40573e3"
+    },
+    {
+      "reference": "14.25",
+      "file": "14.25.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.25.mp3",
+      "bytes": 85868,
+      "sha256": "60d445f2140bfda33ade9e07697b0af7b073ab4fd6f22598a417cc28a6ab765a"
+    },
+    {
+      "reference": "14.26",
+      "file": "14.26.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.26.mp3",
+      "bytes": 82412,
+      "sha256": "d3f97e6f6664559780e22adf000fb70c8b5a1448700e29d210f67a5a127e7c3e"
+    },
+    {
+      "reference": "14.27",
+      "file": "14.27.mp3",
+      "url": "https://gitadeep.com/audio/recitation/14.27.mp3",
+      "bytes": 82604,
+      "sha256": "fe7cd2ea07698d6c449e47a9a9361bc293e067db0458a2178e714cd0fbf3ed29"
+    },
+    {
+      "reference": "15.1",
+      "file": "15.1.mp3",
+      "url": "https://gitadeep.com/audio/recitation/15.1.mp3",
+      "bytes": 107180,
+      "sha256": "5030d10fe08b1b119ede63b3b4001958e7bc48aae558d74b1dce2493300eaf52"
+    },
+    {
+      "reference": "15.2",
+      "file": "15.2.mp3",
+      "url": "https://gitadeep.com/audio/recitation/15.2.mp3",
+      "bytes": 102572,
+      "sha256": "23a24f883270b77425bef48edbb499805919d00ba005a5d2d3f1b55d45bfe32c"
+    },
+    {
+      "reference": "15.3",
+      "file": "15.3.mp3",
+      "url": "https://gitadeep.com/audio/recitation/15.3.mp3",
+      "bytes": 106412,
+      "sha256": "24cea3c47f077335f1e5d6836b7236d563ac739687b85b0c2ec210f87f4c4d9f"
+    },
+    {
+      "reference": "15.4",
+      "file": "15.4.mp3",
+      "url": "https://gitadeep.com/audio/recitation/15.4.mp3",
+      "bytes": 105644,
+      "sha256": "1932443421e04e46df20f9f0ffb99c630751acabd0b3555b161f7236bcb0c370"
+    },
+    {
+      "reference": "15.5",
+      "file": "15.5.mp3",
+      "url": "https://gitadeep.com/audio/recitation/15.5.mp3",
+      "bytes": 96812,
+      "sha256": "641222d596917f9f6bc3fd1e7237846891712b28d761a2b7ca39a99b79d713a2"
+    },
+    {
+      "reference": "15.6",
+      "file": "15.6.mp3",
+      "url": "https://gitadeep.com/audio/recitation/15.6.mp3",
+      "bytes": 82988,
+      "sha256": "7c4591633a3822b37b2ac4f87f6742b3aadde6293bd4fb719d5b3613b19e29e8"
+    },
+    {
+      "reference": "15.7",
+      "file": "15.7.mp3",
+      "url": "https://gitadeep.com/audio/recitation/15.7.mp3",
+      "bytes": 83756,
+      "sha256": "f7da104832fbfed0ca4f7dfbe22ea6d9fece956eddccedcba6c0cdaeb55f447d"
+    },
+    {
+      "reference": "15.8",
+      "file": "15.8.mp3",
+      "url": "https://gitadeep.com/audio/recitation/15.8.mp3",
+      "bytes": 88748,
+      "sha256": "ecb6ae40440067fc072778c5d5b6ed2d646a09add3b95f75b118f6d2ec41f530"
+    },
+    {
+      "reference": "15.9",
+      "file": "15.9.mp3",
+      "url": "https://gitadeep.com/audio/recitation/15.9.mp3",
+      "bytes": 80492,
+      "sha256": "6bf7503317ae3373b715e2d2100a003b08893806733b100dfd725ef761ba3278"
+    },
+    {
+      "reference": "15.10",
+      "file": "15.10.mp3",
+      "url": "https://gitadeep.com/audio/recitation/15.10.mp3",
+      "bytes": 89516,
+      "sha256": "a32c0c5de80a91819e3e613ab99ce61159822eb0f99fc803450ead334025bec5"
+    },
+    {
+      "reference": "15.11",
+      "file": "15.11.mp3",
+      "url": "https://gitadeep.com/audio/recitation/15.11.mp3",
+      "bytes": 90476,
+      "sha256": "4e352e57c1f5c68c1bd9c46725f71343d0e1a5d92da681fe53f2ffe3429d6cf7"
+    },
+    {
+      "reference": "15.12",
+      "file": "15.12.mp3",
+      "url": "https://gitadeep.com/audio/recitation/15.12.mp3",
+      "bytes": 85868,
+      "sha256": "177bb68b08e3c762ee31fc260f8bca523068ad0ba58fde3b0930bc8d75ae82fb"
+    },
+    {
+      "reference": "15.13",
+      "file": "15.13.mp3",
+      "url": "https://gitadeep.com/audio/recitation/15.13.mp3",
+      "bytes": 90860,
+      "sha256": "275e6ac84c7bb546e44d802effb3f79d9b06225660ba4179e571476735285172"
+    },
+    {
+      "reference": "15.14",
+      "file": "15.14.mp3",
+      "url": "https://gitadeep.com/audio/recitation/15.14.mp3",
+      "bytes": 91628,
+      "sha256": "435ace9e786f7863dd8310e9c6cc42be9f8a6cb110d52dc5cfc4cd3a7514a8e5"
+    },
+    {
+      "reference": "15.15",
+      "file": "15.15.mp3",
+      "url": "https://gitadeep.com/audio/recitation/15.15.mp3",
+      "bytes": 99116,
+      "sha256": "624102a9bfd7482f15407f4531084ba947157c5f15a9ce0663a0bb9a3527bd82"
+    },
+    {
+      "reference": "15.16",
+      "file": "15.16.mp3",
+      "url": "https://gitadeep.com/audio/recitation/15.16.mp3",
+      "bytes": 80684,
+      "sha256": "054a83dbfdf83dd887295cff6b91e302702c34cd842217909f470e55def9764a"
+    },
+    {
+      "reference": "15.17",
+      "file": "15.17.mp3",
+      "url": "https://gitadeep.com/audio/recitation/15.17.mp3",
+      "bytes": 83564,
+      "sha256": "7efa3d10bc708d30e37a434341853f0c207ec6f915828ba0de1504d3358d3446"
+    },
+    {
+      "reference": "15.18",
+      "file": "15.18.mp3",
+      "url": "https://gitadeep.com/audio/recitation/15.18.mp3",
+      "bytes": 83564,
+      "sha256": "a8d653619c26d6b17d0704fb0decb4c8e4ac61acfed42b95857bdb91ac7d4a23"
+    },
+    {
+      "reference": "15.19",
+      "file": "15.19.mp3",
+      "url": "https://gitadeep.com/audio/recitation/15.19.mp3",
+      "bytes": 84140,
+      "sha256": "6f7cae55665e4d2c03481acf6e080c46265c4f92aad8153503360acbf1f4c024"
+    },
+    {
+      "reference": "15.20",
+      "file": "15.20.mp3",
+      "url": "https://gitadeep.com/audio/recitation/15.20.mp3",
+      "bytes": 81452,
+      "sha256": "42742c39cbdbb34164ec08bb0a1f25e62eb730b81f1a2eef9550d882511bf679"
+    },
+    {
+      "reference": "16.1",
+      "file": "16.1.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.1.mp3",
+      "bytes": 107372,
+      "sha256": "e9c23461c4830bbabc2ce49c599c5c9ff7fa41f55241b356663c84ccc9f5236a"
+    },
+    {
+      "reference": "16.2",
+      "file": "16.2.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.2.mp3",
+      "bytes": 89900,
+      "sha256": "0d56648d4e981c886fcdda804fe2c6361de9ad116668d4d1e3e86d1971ab967b"
+    },
+    {
+      "reference": "16.3",
+      "file": "16.3.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.3.mp3",
+      "bytes": 83948,
+      "sha256": "773451b0e491a1f8c02d0c002e75d494b3154afcfe3eb7a78cf820335841812e"
+    },
+    {
+      "reference": "16.4",
+      "file": "16.4.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.4.mp3",
+      "bytes": 88748,
+      "sha256": "f65f18f3111286a315d6e56b5d3bb29291a9971e539d7d018ed3c9c0416a7d03"
+    },
+    {
+      "reference": "16.5",
+      "file": "16.5.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.5.mp3",
+      "bytes": 87020,
+      "sha256": "260d85ed7e91e942b7c4e676f0463ad86a38a9aa4abf541f893e00e4c064d1cf"
+    },
+    {
+      "reference": "16.6",
+      "file": "16.6.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.6.mp3",
+      "bytes": 86636,
+      "sha256": "9e70ee0fb82b28b4be16b8706dc2e700e432b18e5cc056507817be4bf72a7562"
+    },
+    {
+      "reference": "16.7",
+      "file": "16.7.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.7.mp3",
+      "bytes": 80492,
+      "sha256": "956969d6ff88631c7248accd39fd4ac7046cf14c5867c561d0f53583db6d02c5"
+    },
+    {
+      "reference": "16.8",
+      "file": "16.8.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.8.mp3",
+      "bytes": 80492,
+      "sha256": "cbb218fa1272e8c1fa6aec824df7513ea147d807bf93446d6c966f1f4fb768bf"
+    },
+    {
+      "reference": "16.9",
+      "file": "16.9.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.9.mp3",
+      "bytes": 83180,
+      "sha256": "8efe77c4ec84849aacaf5478af4f57529d586c5ae3ceec6ca46bddfb64cc6890"
+    },
+    {
+      "reference": "16.10",
+      "file": "16.10.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.10.mp3",
+      "bytes": 89516,
+      "sha256": "c2055354662619ac9a40baad7f270469673156580c3af20ed43319161fe4bd3e"
+    },
+    {
+      "reference": "16.11",
+      "file": "16.11.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.11.mp3",
+      "bytes": 82028,
+      "sha256": "4fadc3570cdbca70c63ea2006590f3cbd999bb8e1bdd0e7f63c34fd3484d175b"
+    },
+    {
+      "reference": "16.12",
+      "file": "16.12.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.12.mp3",
+      "bytes": 91244,
+      "sha256": "36d8d4187cd96d00cf3a4b9cf99a3c98b3767c59bd9b8e36ef33a36b7be8be35"
+    },
+    {
+      "reference": "16.13",
+      "file": "16.13.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.13.mp3",
+      "bytes": 76268,
+      "sha256": "eccdb8424b7e55d61e6f5bd15e210af8d3548e18ba3b25081c6b478833b88944"
+    },
+    {
+      "reference": "16.14",
+      "file": "16.14.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.14.mp3",
+      "bytes": 81068,
+      "sha256": "b2e7136b13e89f28e0a72a45bad66eef2ac9b90f860cb19aa0756990d6e7380d"
+    },
+    {
+      "reference": "16.15",
+      "file": "16.15.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.15.mp3",
+      "bytes": 83564,
+      "sha256": "7ad0b32d16fd39664cddd5caacdbf60e415110ed164227621656ee3409edf862"
+    },
+    {
+      "reference": "16.16",
+      "file": "16.16.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.16.mp3",
+      "bytes": 81452,
+      "sha256": "cab9ebabb1ced813175714a1bb68de063f95a92ab908aac8131f234a640684b0"
+    },
+    {
+      "reference": "16.17",
+      "file": "16.17.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.17.mp3",
+      "bytes": 87404,
+      "sha256": "cee5c4926885fe681f47a0787d80ceb31246c084c76007d0f8271e9b09acc040"
+    },
+    {
+      "reference": "16.18",
+      "file": "16.18.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.18.mp3",
+      "bytes": 86828,
+      "sha256": "4b2e4a57af6a9838f2f7c31f78d37c6c10497f8398b29a747fad455e8bc6b3ed"
+    },
+    {
+      "reference": "16.19",
+      "file": "16.19.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.19.mp3",
+      "bytes": 87212,
+      "sha256": "ef2617445428936621c9b2e12c1d06aaf508e98ab09cc6db30d615a9c016de4b"
+    },
+    {
+      "reference": "16.20",
+      "file": "16.20.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.20.mp3",
+      "bytes": 85868,
+      "sha256": "e798e265ff9ea280bbf02d75b1a2a157cc868e8ab73b184c5fe85189d82f8337"
+    },
+    {
+      "reference": "16.21",
+      "file": "16.21.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.21.mp3",
+      "bytes": 86060,
+      "sha256": "abae9028081ffc37ec375bca6ec7f4c71874e0b8d43eaa4cec626ebc4bb2d7b9"
+    },
+    {
+      "reference": "16.22",
+      "file": "16.22.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.22.mp3",
+      "bytes": 87788,
+      "sha256": "9194b5e55b0b7581968a0bb3360761ed2af2c1b4c5e054e53fd99705e6a573b5"
+    },
+    {
+      "reference": "16.23",
+      "file": "16.23.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.23.mp3",
+      "bytes": 79532,
+      "sha256": "b43ef4fffaaf49ca6c94e5e37d32fbce6aa64613f33900cb819b1ce33e915392"
+    },
+    {
+      "reference": "16.24",
+      "file": "16.24.mp3",
+      "url": "https://gitadeep.com/audio/recitation/16.24.mp3",
+      "bytes": 90476,
+      "sha256": "203d229186c82d19b635bd7d03cce2c08a594fcd080fc748f0eafa317d3679cf"
+    },
+    {
+      "reference": "17.1",
+      "file": "17.1.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.1.mp3",
+      "bytes": 105836,
+      "sha256": "f49da03c4d2155c25b2fb95f1c3f821c659aa23d428cc6d161a5bd2648677eb8"
+    },
+    {
+      "reference": "17.2",
+      "file": "17.2.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.2.mp3",
+      "bytes": 107564,
+      "sha256": "6f442fe529c0a15cfc7f08a8a40f93d1602b01e3a827f06a806fabc4ba2163c4"
+    },
+    {
+      "reference": "17.3",
+      "file": "17.3.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.3.mp3",
+      "bytes": 86252,
+      "sha256": "d8ab9c81b9a2bc9c28d1154258e17ebad8d7bd4d98793328551f0f394737a025"
+    },
+    {
+      "reference": "17.4",
+      "file": "17.4.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.4.mp3",
+      "bytes": 89132,
+      "sha256": "4d9c15a833f9b328fcae28cdd306d3e78cf139e5cb232da4348236a760b29b79"
+    },
+    {
+      "reference": "17.5",
+      "file": "17.5.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.5.mp3",
+      "bytes": 87020,
+      "sha256": "0caea7a37dd898c0064de0958ad503cbc306de8d3998278e3aa75fed35724bad"
+    },
+    {
+      "reference": "17.6",
+      "file": "17.6.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.6.mp3",
+      "bytes": 88556,
+      "sha256": "0c4a78b106104bc0930078a072baa4605c9567eb818989e678e552cd9a5829f0"
+    },
+    {
+      "reference": "17.7",
+      "file": "17.7.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.7.mp3",
+      "bytes": 81452,
+      "sha256": "cdbe70ac608a6518610c385190268f32c2c498b2bff5ff09d0abf7653f445478"
+    },
+    {
+      "reference": "17.8",
+      "file": "17.8.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.8.mp3",
+      "bytes": 86252,
+      "sha256": "8fa03794466fe3547a136b71d828565bdd3bb832d944f633dcc0b3ec21495603"
+    },
+    {
+      "reference": "17.9",
+      "file": "17.9.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.9.mp3",
+      "bytes": 84332,
+      "sha256": "01b9696de4bc150bed607acb504291576d1ada5bc4f2f8ad5db0734784e583c3"
+    },
+    {
+      "reference": "17.10",
+      "file": "17.10.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.10.mp3",
+      "bytes": 78188,
+      "sha256": "da0664dc0d545bf9635836c04d75550d3c6e5180d2413e127bdda62aafe37a02"
+    },
+    {
+      "reference": "17.11",
+      "file": "17.11.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.11.mp3",
+      "bytes": 81644,
+      "sha256": "5b9d0a330d49f9afa2ff8cc415044722e602c98417071d2a7dab24d3b1391824"
+    },
+    {
+      "reference": "17.12",
+      "file": "17.12.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.12.mp3",
+      "bytes": 77996,
+      "sha256": "778622b2998e07b608f77b026b144de461211c17b7fc712c5dfee81f86339de9"
+    },
+    {
+      "reference": "17.13",
+      "file": "17.13.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.13.mp3",
+      "bytes": 81260,
+      "sha256": "3db687fbc86463997e9b0579eb46bd92dbf98df1107b2390bc6feb475e91ce75"
+    },
+    {
+      "reference": "17.14",
+      "file": "17.14.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.14.mp3",
+      "bytes": 82028,
+      "sha256": "603fab1dc30e793e603a7f23aec3700d03a3a5ee434b9bedb69bca5d0214eb71"
+    },
+    {
+      "reference": "17.15",
+      "file": "17.15.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.15.mp3",
+      "bytes": 77804,
+      "sha256": "16c805a3dba6092221834fa9bdbde6d21affdead7e9d67f0b57a28fefb4ac3a1"
+    },
+    {
+      "reference": "17.16",
+      "file": "17.16.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.16.mp3",
+      "bytes": 83756,
+      "sha256": "5ec6d544a4f26088da3933b76f98cbfe1b42a03bf029227fa2de525fd023be31"
+    },
+    {
+      "reference": "17.17",
+      "file": "17.17.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.17.mp3",
+      "bytes": 81452,
+      "sha256": "6d89dd13f6b09905fe4311f24ad6cd691319315591ca33bf4f15323638e1f717"
+    },
+    {
+      "reference": "17.18",
+      "file": "17.18.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.18.mp3",
+      "bytes": 80108,
+      "sha256": "59159f276e2f757f1ba1999fdc07741a92cf7059deb376be8aac7db3defc2990"
+    },
+    {
+      "reference": "17.19",
+      "file": "17.19.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.19.mp3",
+      "bytes": 87596,
+      "sha256": "959f511c92a7dac41738d9fcb35beaa5ecdd193325708cda1653c96e6ba17b40"
+    },
+    {
+      "reference": "17.20",
+      "file": "17.20.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.20.mp3",
+      "bytes": 85676,
+      "sha256": "7e976e9378feaefa69273be074d5d3b8a7b31280a6df0639857a15112177140e"
+    },
+    {
+      "reference": "17.21",
+      "file": "17.21.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.21.mp3",
+      "bytes": 84908,
+      "sha256": "b18a7f057e0c0273f2b04685c14ce954f900a438c291b06a1ac5a762381dce39"
+    },
+    {
+      "reference": "17.22",
+      "file": "17.22.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.22.mp3",
+      "bytes": 83564,
+      "sha256": "30adf394e4b5033dfb70d8e43baf58368101af36ffcb0df10d40ebd7a9e6ed19"
+    },
+    {
+      "reference": "17.23",
+      "file": "17.23.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.23.mp3",
+      "bytes": 85868,
+      "sha256": "7657abc697d1a4769194ae0c81a704fa7436a97f1368411dc8bab0e93df3e334"
+    },
+    {
+      "reference": "17.24",
+      "file": "17.24.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.24.mp3",
+      "bytes": 88556,
+      "sha256": "7091e9cb308b4504250b28a23aca527c150117180fc21814243649521912b481"
+    },
+    {
+      "reference": "17.25",
+      "file": "17.25.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.25.mp3",
+      "bytes": 81644,
+      "sha256": "e442eb063fbe21c02fdf825bc578e8b8401cc13b1862843025b9b113f63d6519"
+    },
+    {
+      "reference": "17.26",
+      "file": "17.26.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.26.mp3",
+      "bytes": 82988,
+      "sha256": "dbef08f07b4cec1f653f1f23e4b83e07b07d12242e626f25fb0ec29ca00ff3d8"
+    },
+    {
+      "reference": "17.27",
+      "file": "17.27.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.27.mp3",
+      "bytes": 80684,
+      "sha256": "5fe28aa8f2f9ab46b7cfeffe745722a280174961fd0496261960b79532e6b405"
+    },
+    {
+      "reference": "17.28",
+      "file": "17.28.mp3",
+      "url": "https://gitadeep.com/audio/recitation/17.28.mp3",
+      "bytes": 78380,
+      "sha256": "0923c1782b4246d3f1139d4aff28e68c0f75666d9fe4c42fd9bc240c239e5dfa"
+    },
+    {
+      "reference": "18.1",
+      "file": "18.1.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.1.mp3",
+      "bytes": 103148,
+      "sha256": "b9bb140eeba059f4c693e3f193f5c8d122a7205a0e2becb4888aa422b6abd3af"
+    },
+    {
+      "reference": "18.2",
+      "file": "18.2.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.2.mp3",
+      "bytes": 110060,
+      "sha256": "648ab96b3674065c8d4095914f1387d496f4dce2b85710a3ade3adef87f68f22"
+    },
+    {
+      "reference": "18.3",
+      "file": "18.3.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.3.mp3",
+      "bytes": 82988,
+      "sha256": "9ba220b8aa020083233f1b60f13d8a4ec62c00dbb15b89c43493663bf7bfea1d"
+    },
+    {
+      "reference": "18.4",
+      "file": "18.4.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.4.mp3",
+      "bytes": 82604,
+      "sha256": "c2a2c4a3b87ee4330287f3aa12aa5f80334662b16e43acb4fcaf2eb675221531"
+    },
+    {
+      "reference": "18.5",
+      "file": "18.5.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.5.mp3",
+      "bytes": 82988,
+      "sha256": "f8428f5db0c0160002dbe1fca262bd3d23f3a1aabe33443fe436f657531ed8c2"
+    },
+    {
+      "reference": "18.6",
+      "file": "18.6.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.6.mp3",
+      "bytes": 83372,
+      "sha256": "4f32ddd92df07b837f379fb160e32375f1076ac0bb098c47c5689f7b9edd3c6c"
+    },
+    {
+      "reference": "18.7",
+      "file": "18.7.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.7.mp3",
+      "bytes": 81452,
+      "sha256": "611ba844d7fd8f2ba3bd997ff22fc75ce907423080e16585b3fec737e7776391"
+    },
+    {
+      "reference": "18.8",
+      "file": "18.8.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.8.mp3",
+      "bytes": 86828,
+      "sha256": "755775458c4f69fdbf0a60bc5287912b7b21b760b069da42ec0d695c963d2ae2"
+    },
+    {
+      "reference": "18.9",
+      "file": "18.9.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.9.mp3",
+      "bytes": 83564,
+      "sha256": "73879b29ee61e939d6aa2d48b30a0bd8c4b4b7408bd6e7ef18c87e114017ff61"
+    },
+    {
+      "reference": "18.10",
+      "file": "18.10.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.10.mp3",
+      "bytes": 85868,
+      "sha256": "435d113b0e558c6fdbf5848906ea40618010b5080de1b65c0d2089c0c737196d"
+    },
+    {
+      "reference": "18.11",
+      "file": "18.11.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.11.mp3",
+      "bytes": 85292,
+      "sha256": "9ad4e5da6ff61c94c59cb5874ea29259d2f2ec9c65fe399089efea93957000ee"
+    },
+    {
+      "reference": "18.12",
+      "file": "18.12.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.12.mp3",
+      "bytes": 82796,
+      "sha256": "2842a0eca41b546e313f57af9895aede6ea80669fae3e307f90c2c65c17f95d6"
+    },
+    {
+      "reference": "18.13",
+      "file": "18.13.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.13.mp3",
+      "bytes": 87596,
+      "sha256": "2f2c04713d7e6c3d83a6dc644e247a0242d9b8502d6df57771227ca9a4a4c00e"
+    },
+    {
+      "reference": "18.14",
+      "file": "18.14.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.14.mp3",
+      "bytes": 85676,
+      "sha256": "7f34f4cd4a797a4b49df8e763a23b38d3b3234c7daca525278b700d880b14b2d"
+    },
+    {
+      "reference": "18.15",
+      "file": "18.15.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.15.mp3",
+      "bytes": 86636,
+      "sha256": "1e4d743809d6d15c743a5a96a352f89d07e9f6e2cb98394bb27abbce0daf528d"
+    },
+    {
+      "reference": "18.16",
+      "file": "18.16.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.16.mp3",
+      "bytes": 79724,
+      "sha256": "48b3830ef0566cbb3c3417cf9e52f59bbc7f8f282609ec9e4225b0a71f46b266"
+    },
+    {
+      "reference": "18.17",
+      "file": "18.17.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.17.mp3",
+      "bytes": 80300,
+      "sha256": "5c1fac3c87cb4a2455b0faee19d60da436d7c025aef725f9f56ec0bfd3fd570b"
+    },
+    {
+      "reference": "18.18",
+      "file": "18.18.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.18.mp3",
+      "bytes": 84332,
+      "sha256": "0b4748ea51128ebf6c94f6d917198bf9bb04fc009f73bae151db605caff476ea"
+    },
+    {
+      "reference": "18.19",
+      "file": "18.19.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.19.mp3",
+      "bytes": 83372,
+      "sha256": "26d18f7fd87ef699b319f2d3465314551d464a95312e48b1bc368bfb3ac4ca99"
+    },
+    {
+      "reference": "18.20",
+      "file": "18.20.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.20.mp3",
+      "bytes": 83948,
+      "sha256": "ea123f35178b9f2cf9bda95ce1333acdd340b528903cef0d29ea803ae70610ab"
+    },
+    {
+      "reference": "18.21",
+      "file": "18.21.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.21.mp3",
+      "bytes": 90092,
+      "sha256": "3f30257314c130ce581a6aa11d7c6eed7e8a2c3d102cdf61fc29dbd6659c7b9f"
+    },
+    {
+      "reference": "18.22",
+      "file": "18.22.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.22.mp3",
+      "bytes": 83180,
+      "sha256": "f4f35ece2887a68decdab4dda86ebe547162766fe38eab5e76a26f2cbab22640"
+    },
+    {
+      "reference": "18.23",
+      "file": "18.23.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.23.mp3",
+      "bytes": 76844,
+      "sha256": "79df03afda6cce7954e1c4d235342ff34901e652e396e3d41d34b31f6b635913"
+    },
+    {
+      "reference": "18.24",
+      "file": "18.24.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.24.mp3",
+      "bytes": 82220,
+      "sha256": "cbcd8b209924191f8d44b9ea3de3cf0f85eadc2ea0cbce5052b32140510556b5"
+    },
+    {
+      "reference": "18.25",
+      "file": "18.25.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.25.mp3",
+      "bytes": 81644,
+      "sha256": "cb6b9884cb8d813bd0d7cf2652354358c729a07d7086e932942bb9d67764dde3"
+    },
+    {
+      "reference": "18.26",
+      "file": "18.26.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.26.mp3",
+      "bytes": 85484,
+      "sha256": "31950d2f0a11f66714d68a248dac3ff51743e91859ea88847a6aff9d8eef8569"
+    },
+    {
+      "reference": "18.27",
+      "file": "18.27.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.27.mp3",
+      "bytes": 87212,
+      "sha256": "1cb2f8adcd759261356820284c7018b7934d3518bcdabb79dfce820eba00a533"
+    },
+    {
+      "reference": "18.28",
+      "file": "18.28.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.28.mp3",
+      "bytes": 84524,
+      "sha256": "fc3e63b1b0c5b08f6eb86dc0d25e5fd7406dd4214180149a7e38e3f482f34dd2"
+    },
+    {
+      "reference": "18.29",
+      "file": "18.29.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.29.mp3",
+      "bytes": 81068,
+      "sha256": "0ac0d358a292020564d17d0e908542011985c95e5a00ff276a238543a7e66d6b"
+    },
+    {
+      "reference": "18.30",
+      "file": "18.30.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.30.mp3",
+      "bytes": 88748,
+      "sha256": "69bbb9efcd59b52dfa13d6887b7debca73e982b61ab1907360ba35d92a6b5307"
+    },
+    {
+      "reference": "18.31",
+      "file": "18.31.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.31.mp3",
+      "bytes": 84332,
+      "sha256": "8dd9a670c336824a2edab979d9c3b28ebec1a92b99fdc97c9acf564d276e0513"
+    },
+    {
+      "reference": "18.32",
+      "file": "18.32.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.32.mp3",
+      "bytes": 82604,
+      "sha256": "3d7e5af24658e93a551a72f55b7def083bd06b026cf61130d0c7b744ce2e3d9a"
+    },
+    {
+      "reference": "18.33",
+      "file": "18.33.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.33.mp3",
+      "bytes": 87212,
+      "sha256": "e999738567037c1cdb9ce069aabdb1e0f2d94189b42be9995bcd6d7f646e9063"
+    },
+    {
+      "reference": "18.34",
+      "file": "18.34.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.34.mp3",
+      "bytes": 87788,
+      "sha256": "083a67c70da96a580c06ee7925c57761545077edf2c8f7569bb1869f1116e00b"
+    },
+    {
+      "reference": "18.35",
+      "file": "18.35.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.35.mp3",
+      "bytes": 83372,
+      "sha256": "1dd63431b6e07043303e91fefefd79ce490c3d3e42298e71b36f813fe749e51f"
+    },
+    {
+      "reference": "18.36",
+      "file": "18.36.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.36.mp3",
+      "bytes": 77804,
+      "sha256": "ec643533e0ef80c2754313dedd507d9fe4cb55165941d6701bb84302394dd6cc"
+    },
+    {
+      "reference": "18.37",
+      "file": "18.37.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.37.mp3",
+      "bytes": 84716,
+      "sha256": "a3d3bca6bfb7871488c78b92220f63075f9e4715b9cbad8cd8dc20342cd2682c"
+    },
+    {
+      "reference": "18.38",
+      "file": "18.38.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.38.mp3",
+      "bytes": 81644,
+      "sha256": "d11bceb5c190ed95738a44c511dc7501e814f9c6b9b98dd5de497f35a64aba05"
+    },
+    {
+      "reference": "18.39",
+      "file": "18.39.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.39.mp3",
+      "bytes": 85484,
+      "sha256": "6c7343d47f50a9b7b21fd6bd1d92eaf872475c6bc7c2789f8aaf377637c68c99"
+    },
+    {
+      "reference": "18.40",
+      "file": "18.40.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.40.mp3",
+      "bytes": 84332,
+      "sha256": "756dd76209854f33c9ee2e55ba2d8165fe5c34a9fc3ae673959f50c387f7a2b1"
+    },
+    {
+      "reference": "18.41",
+      "file": "18.41.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.41.mp3",
+      "bytes": 85868,
+      "sha256": "005215345924eb8bcf85a7d8f3aa3ced4fb9fe01cf2a8d4685ca8e58075a10b6"
+    },
+    {
+      "reference": "18.42",
+      "file": "18.42.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.42.mp3",
+      "bytes": 87212,
+      "sha256": "df6f0de114e75d1e038200addd80570df61ec04327e9ef4a501650ed657e5e45"
+    },
+    {
+      "reference": "18.43",
+      "file": "18.43.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.43.mp3",
+      "bytes": 92396,
+      "sha256": "73f905aced2e98a8bd5c5c27313da2d0db0b23449a7519c5dbda176029902740"
+    },
+    {
+      "reference": "18.44",
+      "file": "18.44.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.44.mp3",
+      "bytes": 86444,
+      "sha256": "e5fc051808a3347742339bbfe6406f34ab10d8956dc6d5b0023e994f76700790"
+    },
+    {
+      "reference": "18.45",
+      "file": "18.45.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.45.mp3",
+      "bytes": 82028,
+      "sha256": "eff675bd43738387b20553fe1736a3e8b7ba8c2874ad9153760ab2e9aac52b29"
+    },
+    {
+      "reference": "18.46",
+      "file": "18.46.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.46.mp3",
+      "bytes": 85292,
+      "sha256": "66c80109136983fa6af6eb308c426c0150ea9af62067105aa21fadb1a110dfc9"
+    },
+    {
+      "reference": "18.47",
+      "file": "18.47.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.47.mp3",
+      "bytes": 87020,
+      "sha256": "726c9888b499019520e88be630193a10c9716de1b963594e199051f3b7d714d4"
+    },
+    {
+      "reference": "18.48",
+      "file": "18.48.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.48.mp3",
+      "bytes": 84332,
+      "sha256": "ae8249e3fdffbf1f67c0dd75d3c98fb80e849eb3e902cda277af6364c153d384"
+    },
+    {
+      "reference": "18.49",
+      "file": "18.49.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.49.mp3",
+      "bytes": 87020,
+      "sha256": "27da9f03387b9f00215390d504a1c1774acd4c0130a95cb42280d18a9b2fef38"
+    },
+    {
+      "reference": "18.50",
+      "file": "18.50.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.50.mp3",
+      "bytes": 87596,
+      "sha256": "1b23ac90dc73d708984d9341c5c4e61976c7299c8ce37c3c8d64e31840f6817f"
+    },
+    {
+      "reference": "18.51",
+      "file": "18.51.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.51.mp3",
+      "bytes": 91628,
+      "sha256": "f3de5db1644207f253fa3b32f5e1e85cde126501ed593b3196cad77349dfd8a1"
+    },
+    {
+      "reference": "18.52",
+      "file": "18.52.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.52.mp3",
+      "bytes": 85484,
+      "sha256": "5953b481b3aa38bfdfe8a7e752a0c2ed2737c9ec8c5dc1cffb3dbed9c88a99c2"
+    },
+    {
+      "reference": "18.53",
+      "file": "18.53.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.53.mp3",
+      "bytes": 87212,
+      "sha256": "fb223570efbc26a314072e4de668e26a39d0bb107c91276c87a4d611a092bd94"
+    },
+    {
+      "reference": "18.54",
+      "file": "18.54.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.54.mp3",
+      "bytes": 84140,
+      "sha256": "3ef9402845a348788300d02acfef76b4ab45ae30356aba03647ee9d711220c19"
+    },
+    {
+      "reference": "18.55",
+      "file": "18.55.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.55.mp3",
+      "bytes": 89900,
+      "sha256": "4c5c1acd4c4eb91e0f52efa0fef58785fbcfad8f476189aa982935860cbd9dc8"
+    },
+    {
+      "reference": "18.56",
+      "file": "18.56.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.56.mp3",
+      "bytes": 86060,
+      "sha256": "10390d39c79d06402d057244c86840fea6708b5f5946b32cdee8877cd23a378f"
+    },
+    {
+      "reference": "18.57",
+      "file": "18.57.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.57.mp3",
+      "bytes": 79916,
+      "sha256": "00338ebabc0007f38f6549afd278375de592c786049ecf1268edc8dd9dab98f5"
+    },
+    {
+      "reference": "18.58",
+      "file": "18.58.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.58.mp3",
+      "bytes": 80492,
+      "sha256": "f7198aa7f4c2fe3b6298949953afe8a8723a20f1365810a6520af2f39ae4e29b"
+    },
+    {
+      "reference": "18.59",
+      "file": "18.59.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.59.mp3",
+      "bytes": 79340,
+      "sha256": "fb1b29b0d34faeacdfd13a170576e40dca9941f51531fd20558d7be3396eb67c"
+    },
+    {
+      "reference": "18.60",
+      "file": "18.60.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.60.mp3",
+      "bytes": 79148,
+      "sha256": "401fbc50fba4a7ed628b9e730bde77a56279d3e91e2cf7d3a03b432b7dfabe61"
+    },
+    {
+      "reference": "18.61",
+      "file": "18.61.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.61.mp3",
+      "bytes": 88556,
+      "sha256": "5ef5b6a1d7c2da299da8571822cda4efd34e146f20cc8bc27d3a2d3a5014edb6"
+    },
+    {
+      "reference": "18.62",
+      "file": "18.62.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.62.mp3",
+      "bytes": 83564,
+      "sha256": "77f97ebf88f0ea7609edee5d084a252fb4bd26eb969882963db03746072a54e3"
+    },
+    {
+      "reference": "18.63",
+      "file": "18.63.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.63.mp3",
+      "bytes": 79724,
+      "sha256": "f58098dd88f533f2e962f0fe89805070f0d484763f1165cd034168664eee607c"
+    },
+    {
+      "reference": "18.64",
+      "file": "18.64.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.64.mp3",
+      "bytes": 77996,
+      "sha256": "35c6e89a59de158fb220a5dc9d1d1aad83884605d191c459cfb6fb3cea4a0b68"
+    },
+    {
+      "reference": "18.65",
+      "file": "18.65.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.65.mp3",
+      "bytes": 85676,
+      "sha256": "0bf448f9bb2f7635545195cee425024a01a4fab529da93f38791bbac163ba5bb"
+    },
+    {
+      "reference": "18.66",
+      "file": "18.66.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.66.mp3",
+      "bytes": 86060,
+      "sha256": "6f2343bcaa3923caece536dad856360d840522ea67d499c722a8bcfd025642ac"
+    },
+    {
+      "reference": "18.67",
+      "file": "18.67.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.67.mp3",
+      "bytes": 83372,
+      "sha256": "2e51230068ec8628084ec049f9f76f41e949888320ae3395fd05cc2e2fba606a"
+    },
+    {
+      "reference": "18.68",
+      "file": "18.68.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.68.mp3",
+      "bytes": 87980,
+      "sha256": "0e7a2f64f3d473cc32cddb5972e7a0457e0642f6cca35a7ac46f117355b20871"
+    },
+    {
+      "reference": "18.69",
+      "file": "18.69.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.69.mp3",
+      "bytes": 78764,
+      "sha256": "838c18aa4b971dba9e3d78612b5c06a38f171a094b02f4889346c0f369563973"
+    },
+    {
+      "reference": "18.70",
+      "file": "18.70.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.70.mp3",
+      "bytes": 84908,
+      "sha256": "dbffb76ec711b5d2b1832e7a8de7ff846e76cf6fa497ec8eb887f6f994892c67"
+    },
+    {
+      "reference": "18.71",
+      "file": "18.71.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.71.mp3",
+      "bytes": 86444,
+      "sha256": "18954426f8d46e34443181835dcbbca50885c029e0a7b945bdbe4b0ea7065274"
+    },
+    {
+      "reference": "18.72",
+      "file": "18.72.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.72.mp3",
+      "bytes": 85868,
+      "sha256": "af391530d38cae023d1b3a086547dc2d8c7bda9571dbf2605fe3786f179a170d"
+    },
+    {
+      "reference": "18.73",
+      "file": "18.73.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.73.mp3",
+      "bytes": 104684,
+      "sha256": "98040983cf5286eac4bb741bd1385ce472812bb5b3178f39bbb916eb15f96b99"
+    },
+    {
+      "reference": "18.74",
+      "file": "18.74.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.74.mp3",
+      "bytes": 102380,
+      "sha256": "587d56f5173265de6ad09ca74da0ca187fe9b3a94d13232d9c5cd770a339af46"
+    },
+    {
+      "reference": "18.75",
+      "file": "18.75.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.75.mp3",
+      "bytes": 89900,
+      "sha256": "c2cd5e386717b2cc740476d9a35e53d5afdc6d27566a59cd77a204a0668c4201"
+    },
+    {
+      "reference": "18.76",
+      "file": "18.76.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.76.mp3",
+      "bytes": 84332,
+      "sha256": "6570ea1b94ad2f7c519a9d268c52420b1e28769483b53e77bc6981e593a0e022"
+    },
+    {
+      "reference": "18.77",
+      "file": "18.77.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.77.mp3",
+      "bytes": 84908,
+      "sha256": "427f732defcccd472ff1c705500f7cf50df3cb2fa29c7645b64b13a614d6e01d"
+    },
+    {
+      "reference": "18.78",
+      "file": "18.78.mp3",
+      "url": "https://gitadeep.com/audio/recitation/18.78.mp3",
+      "bytes": 86636,
+      "sha256": "7e5ebea9757bec1444d6e4e4c5fc928f09cdda0014f76f6342c353befc9e5f79"
+    }
+  ]
+}
