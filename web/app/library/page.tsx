@@ -63,7 +63,7 @@ export default function LibraryPage() {
                 {items.map((ch) => (
                   <Link
                     key={ch.n}
-                    href={`/en/verse/${ch.n}-1`}
+                    href={`/verse/${ch.n}-1`}
                     className="group flex flex-col justify-between rounded-[20px] border border-[#E8D7BE] bg-[#FFFBF4] p-5 shadow-xs transition-all hover:-translate-y-0.5 hover:bg-[#F5E6CC]/65"
                   >
                     <div>

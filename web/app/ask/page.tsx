@@ -82,7 +82,7 @@ export default async function AskPage({
                         {verse.hindi}
                       </span>
                       <Link
-                        href={`/en/verse/${verse.ref.replace(".", "-")}`}
+                        href={`/verse/${verse.ref.replace(".", "-")}`}
                         className="ml-3 inline-flex shrink-0 items-center gap-1 text-xs font-bold text-[#5A2A18] hover:text-[#3A1A0F]"
                       >
                         <span>Read full</span>

@@ -33,7 +33,6 @@ export default async function ConceptsPage({
           </p>
         </section>
 
-        {/* Active Term Spotlight */}
         <section className="rounded-[24px] border border-[#E8D7BE] bg-[#FFFBF4] p-6 sm:p-8 shadow-xs">
           <div className="flex flex-wrap items-baseline justify-between gap-4 border-b border-[#E8D7BE] pb-4">
             <div>
@@ -65,7 +64,7 @@ export default async function ConceptsPage({
                 {linkedVerses.map((v) => (
                   <Link
                     key={v.ref}
-                    href={`/en/verse/${v.ref.replace(".", "-")}`}
+                    href={`/verse/${v.ref.replace(".", "-")}`}
                     className="rounded-2xl border border-[#E8D7BE] bg-[#FBF3E6] p-4 transition-colors hover:bg-[#F5E6CC]"
                   >
                     <div className="flex items-center justify-between text-xs font-bold text-[#5A2A18]">
@@ -82,14 +81,13 @@ export default async function ConceptsPage({
           )}
         </section>
 
-        {/* All 40 Concepts Grid */}
         <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {TERMS.map((t) => {
             const selected = t.slug === activeTerm.slug;
             return (
               <Link
                 key={t.slug}
-                href={`/en/concepts?term=${t.slug}`}
+                href={`/concepts?term=${t.slug}`}
                 className={`rounded-2xl border p-4 transition-colors ${
                   selected
                     ? "border-[#3A1A0F] bg-[#F5E6CC]"

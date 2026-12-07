@@ -69,7 +69,7 @@ export default function SourcesPage() {
 
           <div className="pt-2">
             <Link
-              href="/en/today"
+              href="/today"
               className="inline-flex items-center gap-2 rounded-full bg-[#3A1A0F] px-5 py-2.5 text-xs font-semibold text-[#FDF6E8] hover:bg-[#5A2A18]"
             >
               <span>Return to Today’s practice</span>

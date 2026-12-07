@@ -33,7 +33,6 @@ export default function MePage() {
           </p>
         </section>
 
-        {/* Summary Stats */}
         <section className="grid gap-4 sm:grid-cols-3">
           <div className="rounded-[20px] border border-[#E8D7BE] bg-[#FFFBF4] p-5">
             <div className="text-[11px] font-bold uppercase tracking-wider text-[#8A7566]">
@@ -74,7 +73,6 @@ export default function MePage() {
           </div>
         </section>
 
-        {/* 700-Dot Illuminated Grid */}
         <section className="rounded-[24px] border border-[#E8D7BE] bg-[#FFFBF4] p-6 sm:p-8 shadow-xs">
           <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
             <h2 className="font-serif-editorial text-lg font-bold text-[#3A1A0F]">
@@ -98,7 +96,7 @@ export default function MePage() {
               return (
                 <Link
                   key={v.ref}
-                  href={`/en/verse/${v.ref.replace(".", "-")}`}
+                  href={`/verse/${v.ref.replace(".", "-")}`}
                   title={`Verse ${v.ref} — ${isLit ? "Illuminated" : "Read verse"}`}
                   className={`h-4 w-4 rounded-[4px] transition-transform hover:scale-125 ${
                     isLit
@@ -111,7 +109,6 @@ export default function MePage() {
           </div>
         </section>
 
-        {/* Saved Verses List */}
         {hydrated && saved.length > 0 && (
           <section className="space-y-4">
             <div className="flex items-center gap-2">
@@ -127,7 +124,7 @@ export default function MePage() {
                 return (
                   <Link
                     key={ref}
-                    href={`/en/verse/${ref.replace(".", "-")}`}
+                    href={`/verse/${ref.replace(".", "-")}`}
                     className="rounded-2xl border border-[#E8D7BE] bg-[#FFFBF4] p-4 hover:bg-[#F5E6CC]/60"
                   >
                     <div className="text-xs font-bold text-[#5A2A18]">

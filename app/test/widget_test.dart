@@ -3,6 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:hindu/main.dart';
 import 'package:hindu/verses.dart';
+import 'package:hindu/gita_audio_player.dart';
 
 void main() {
   setUp(() => SharedPreferences.setMockInitialValues({}));
@@ -13,6 +14,17 @@ void main() {
     expect(find.text('GitaLock'), findsOneWidget);
     expect(find.text('A moment of\nwisdom.'), findsOneWidget);
     expect(find.textContaining('गीता '), findsOneWidget);
+  });
+
+  test('audio URL is generated from the canonical verse reference', () {
+    expect(
+      GitaAudioPlayer.audioUrlForReference('गीता 2.47'),
+      'https://raw.githubusercontent.com/D2T-Creations/ls-bibal/main/audio/2.47.mp3',
+    );
+    expect(
+      GitaAudioPlayer.audioUrlForReference('गीता 18.78'),
+      'https://raw.githubusercontent.com/D2T-Creations/ls-bibal/main/audio/18.78.mp3',
+    );
   });
 
   testWidgets('Today screen opens Wallpaper Studio', (tester) async {

@@ -109,7 +109,7 @@ export default function PlansPage() {
 
                           {firstRef && (
                             <Link
-                              href={`/en/verse/${firstRef}`}
+                              href={`/verse/${firstRef}`}
                               className="shrink-0 font-semibold text-[#5A2A18] hover:text-[#3A1A0F]"
                             >
                               {step.refs[0]} →
@@ -132,7 +132,7 @@ export default function PlansPage() {
                   </button>
 
                   <Link
-                    href={`/en/verse/${plan.days[0]?.refs[0]?.replace(".", "-") ?? "1-1"}`}
+                    href={`/verse/${plan.days[0]?.refs[0]?.replace(".", "-") ?? "1-1"}`}
                     className="inline-flex items-center gap-1 text-xs font-bold text-[#5A2A18] hover:text-[#3A1A0F]"
                   >
                     <span>Open first verse</span>

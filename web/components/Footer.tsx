@@ -39,7 +39,7 @@ export function Footer() {
             <ul className="space-y-2 text-sm">
               <li>
                 <Link
-                  href="/en/today"
+                  href="/today"
                   className="text-[#5A2A18] hover:text-[#3A1A0F] hover:underline"
                 >
                   Today’s verse & daily inquiry
@@ -47,7 +47,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/en/plans"
+                  href="/plans"
                   className="text-[#5A2A18] hover:text-[#3A1A0F] hover:underline"
                 >
                   18-day challenge & reading plans
@@ -55,7 +55,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/en/library"
+                  href="/library"
                   className="text-[#5A2A18] hover:text-[#3A1A0F] hover:underline"
                 >
                   All 18 chapters (Karma, Bhakti, Jñāna)
@@ -63,7 +63,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/en/concepts"
+                  href="/concepts"
                   className="text-[#5A2A18] hover:text-[#3A1A0F] hover:underline"
                 >
                   40 Sanskrit concepts & verse doors
@@ -79,7 +79,7 @@ export function Footer() {
             <ul className="space-y-2 text-sm">
               <li>
                 <Link
-                  href="/en/sources"
+                  href="/sources"
                   className="inline-flex items-center gap-1.5 text-[#5A2A18] hover:text-[#3A1A0F] hover:underline"
                 >
                   <BookOpen className="h-3.5 w-3.5 text-[#D9822B]" />
@@ -88,7 +88,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/en/voices"
+                  href="/voices"
                   className="text-[#5A2A18] hover:text-[#3A1A0F] hover:underline"
                 >
                   Voices across twenty-five centuries
@@ -96,7 +96,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/en/me"
+                  href="/me"
                   className="text-[#5A2A18] hover:text-[#3A1A0F] hover:underline"
                 >
                   Your illuminated Gītā (700 diyas)
