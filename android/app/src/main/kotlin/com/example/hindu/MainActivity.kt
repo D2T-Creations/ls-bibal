@@ -35,6 +35,7 @@ class MainActivity : FlutterActivity() {
                             .putInt("background_end", call.argument<Int>("backgroundEnd") ?: android.graphics.Color.rgb(46, 20, 12))
                             .putFloat("font_scale", (call.argument<Double>("fontScale") ?: 1.0).toFloat())
                             .putBoolean("centered_text", call.argument<Boolean>("centered") ?: true)
+                            .putString("background_image_path", call.argument<String>("imagePath"))
                             .apply()
 
                         try {

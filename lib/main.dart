@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'verses.dart';
+import 'gita_reader.dart';
 import 'wallpaper_studio.dart';
 
 void main() {
@@ -329,67 +330,10 @@ class _HomeScreenState extends State<HomeScreen> {
     ],
   );
 
-  Widget _library() {
-    final filtered = gitaVerses
-        .where((v) => category == 'सभी' || v.theme == category)
-        .toList();
-    return ListView(
-      padding: const EdgeInsets.fromLTRB(24, 18, 24, 28),
-      children: [
-        const Text(
-          'गीता संग्रह',
-          style: TextStyle(
-            fontSize: 30,
-            fontWeight: FontWeight.bold,
-            letterSpacing: -.8,
-            color: _deepMaroon,
-          ),
-        ),
-        const SizedBox(height: 7),
-        const Text(
-          'भगवद्गीता के सभी 18 अध्याय और 700 श्लोक।',
-          style: TextStyle(fontSize: 13, color: _muted),
-        ),
-        const SizedBox(height: 18),
-        SingleChildScrollView(
-          scrollDirection: Axis.horizontal,
-          child: Row(
-            children: categories
-                .map(
-                  (c) => Padding(
-                    padding: const EdgeInsets.only(right: 7),
-                    child: ChoiceChip(
-                      label: Text(c),
-                      selected: category == c,
-                      onSelected: (_) => setState(() => category = c),
-                      selectedColor: _maroon,
-                      labelStyle: TextStyle(
-                        color: category == c ? Colors.white : _maroon,
-                      ),
-                      backgroundColor: Colors.white,
-                      side: BorderSide.none,
-                    ),
-                  ),
-                )
-                .toList(),
-          ),
-        ),
-        const SizedBox(height: 16),
-        ...filtered.map(
-          (v) => Padding(
-            padding: const EdgeInsets.only(bottom: 10),
-            child: _verseCard(v),
-          ),
-        ),
-        const SizedBox(height: 10),
-        const Text(
-          '700 श्लोक \u2022 संस्कृत मूल और हिंदी अनुवाद',
-          textAlign: TextAlign.center,
-          style: TextStyle(fontSize: 10, color: _muted),
-        ),
-      ],
-    );
-  }
+  Widget _library() => GitaReaderPage(
+    key: const ValueKey('gita-reader'),
+    initialTheme: category == 'सभी' ? null : category,
+  );
 
   Widget _saved() {
     final saved = gitaVerses

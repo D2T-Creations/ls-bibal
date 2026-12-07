@@ -1,7 +1,11 @@
+import 'dart:io';
+
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
+import 'package:path_provider/path_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'wallpaper_catalog.dart';
 import 'verses.dart';
 
 class WallpaperStudioPage extends StatefulWidget {
@@ -29,6 +33,9 @@ class _WallpaperStudioPageState extends State<WallpaperStudioPage> {
       _showReference = true,
       _centered = true,
       _applying = false;
+  final List<WallpaperImageData> _wallpapers = wallpaperCatalog;
+  WallpaperImageData? _selectedWallpaper;
+  String _selectedCollection = 'all';
 
   @override
   void initState() {
@@ -50,6 +57,13 @@ class _WallpaperStudioPageState extends State<WallpaperStudioPage> {
       _showSanskrit = p.getBool('studio_show_sanskrit') ?? false;
       _showReference = p.getBool('studio_show_reference') ?? true;
       _centered = p.getBool('studio_centered') ?? true;
+      final savedWallpaperId = p.getString('studio_wallpaper_id');
+      for (final item in _wallpapers) {
+        if (item.id == savedWallpaperId) {
+          _selectedWallpaper = item;
+          break;
+        }
+      }
       final savedRef = p.getString('studio_verse_reference');
       if (savedRef != null) {
         for (final v in gitaVerses) {
@@ -71,6 +85,11 @@ class _WallpaperStudioPageState extends State<WallpaperStudioPage> {
     await p.setBool('studio_show_reference', _showReference);
     await p.setBool('studio_centered', _centered);
     await p.setString('studio_verse_reference', _verse.reference);
+    if (_selectedWallpaper != null) {
+      await p.setString('studio_wallpaper_id', _selectedWallpaper!.id);
+    } else {
+      await p.remove('studio_wallpaper_id');
+    }
   }
 
   Future<void> _chooseVerse() async {
@@ -133,6 +152,19 @@ class _WallpaperStudioPageState extends State<WallpaperStudioPage> {
     await _saveDesign();
     final bg = _backgrounds[_backgroundIndex];
     try {
+      String? imagePath;
+      if (_selectedWallpaper != null) {
+        final data = await rootBundle.load(_selectedWallpaper!.asset);
+        final directory = await getApplicationSupportDirectory();
+        final imageFile = File(
+          '${directory.path}/gitalock_wallpaper_${_selectedWallpaper!.id}',
+        );
+        await imageFile.writeAsBytes(
+          data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes),
+          flush: true,
+        );
+        imagePath = imageFile.path;
+      }
       await _channel.invokeMethod<void>('setVerseAndOpenPicker', {
         'text': _showHindi ? _verse.text : '',
         'sanskrit': _showSanskrit ? _verse.sanskrit : '',
@@ -141,6 +173,7 @@ class _WallpaperStudioPageState extends State<WallpaperStudioPage> {
         'backgroundEnd': bg.end.toARGB32(),
         'fontScale': _fontScale,
         'centered': _centered,
+        'imagePath': imagePath,
       });
     } on PlatformException catch (e) {
       if (mounted) {
@@ -170,6 +203,15 @@ class _WallpaperStudioPageState extends State<WallpaperStudioPage> {
   @override
   Widget build(BuildContext context) {
     final bg = _backgrounds[_backgroundIndex];
+    final visibleWallpapers = _selectedCollection == 'all'
+        ? _wallpapers
+        : _wallpapers
+              .where((item) => item.collection == _selectedCollection)
+              .toList();
+    final collections = _wallpapers
+        .map((item) => item.collection)
+        .toSet()
+        .toList();
     return Scaffold(
       appBar: AppBar(title: const Text('Wallpaper Studio')),
       body: ListView(
@@ -194,11 +236,23 @@ class _WallpaperStudioPageState extends State<WallpaperStudioPage> {
             child: Container(
               padding: const EdgeInsets.symmetric(horizontal: 25, vertical: 35),
               decoration: BoxDecoration(
-                gradient: LinearGradient(
-                  begin: Alignment.topLeft,
-                  end: Alignment.bottomRight,
-                  colors: [bg.start, bg.end],
-                ),
+                image: _selectedWallpaper == null
+                    ? null
+                    : DecorationImage(
+                        image: AssetImage(_selectedWallpaper!.asset),
+                        fit: BoxFit.cover,
+                        colorFilter: ColorFilter.mode(
+                          Colors.black.withValues(alpha: .28),
+                          BlendMode.darken,
+                        ),
+                      ),
+                gradient: _selectedWallpaper == null
+                    ? LinearGradient(
+                        begin: Alignment.topLeft,
+                        end: Alignment.bottomRight,
+                        colors: [bg.start, bg.end],
+                      )
+                    : null,
                 borderRadius: BorderRadius.circular(28),
               ),
               child: Column(
@@ -260,13 +314,124 @@ class _WallpaperStudioPageState extends State<WallpaperStudioPage> {
             ),
           ),
           const SizedBox(height: 10),
+          if (_wallpapers.isNotEmpty) ...[
+            Text(
+              '${_wallpapers.length} curated photographs',
+              style: const TextStyle(fontSize: 12, color: Color(0xFF8A7566)),
+            ),
+            const SizedBox(height: 8),
+            Wrap(
+              spacing: 6,
+              runSpacing: 6,
+              children: [
+                ChoiceChip(
+                  label: const Text('All'),
+                  selected: _selectedCollection == 'all',
+                  onSelected: (_) =>
+                      setState(() => _selectedCollection = 'all'),
+                ),
+                ...collections.map(
+                  (collection) => ChoiceChip(
+                    label: Text(_collectionLabel(collection)),
+                    selected: _selectedCollection == collection,
+                    onSelected: (_) =>
+                        setState(() => _selectedCollection = collection),
+                  ),
+                ),
+              ],
+            ),
+            const SizedBox(height: 8),
+            SizedBox(
+              height: 122,
+              child: ListView.separated(
+                scrollDirection: Axis.horizontal,
+                itemCount: visibleWallpapers.length,
+                separatorBuilder: (context, index) => const SizedBox(width: 10),
+                itemBuilder: (context, i) {
+                  final item = visibleWallpapers[i];
+                  final selected = _selectedWallpaper?.id == item.id;
+                  return InkWell(
+                    onTap: () => setState(() => _selectedWallpaper = item),
+                    borderRadius: BorderRadius.circular(14),
+                    child: SizedBox(
+                      width: 86,
+                      child: Column(
+                        children: [
+                          Expanded(
+                            child: Container(
+                              decoration: BoxDecoration(
+                                borderRadius: BorderRadius.circular(14),
+                                border: selected
+                                    ? Border.all(
+                                        color: const Color(0xFF3A1A0F),
+                                        width: 3,
+                                      )
+                                    : null,
+                                image: DecorationImage(
+                                  image: AssetImage(item.asset),
+                                  fit: BoxFit.cover,
+                                ),
+                              ),
+                              child: selected
+                                  ? const Align(
+                                      alignment: Alignment.topRight,
+                                      child: Padding(
+                                        padding: EdgeInsets.all(5),
+                                        child: Icon(
+                                          Icons.check_circle,
+                                          color: Colors.white,
+                                        ),
+                                      ),
+                                    )
+                                  : null,
+                            ),
+                          ),
+                          const SizedBox(height: 5),
+                          Text(
+                            item.title,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: const TextStyle(fontSize: 10),
+                          ),
+                        ],
+                      ),
+                    ),
+                  );
+                },
+              ),
+            ),
+            TextButton(
+              onPressed: () => setState(() => _selectedWallpaper = null),
+              child: const Text('Use gradient backgrounds instead'),
+            ),
+            ExpansionTile(
+              tilePadding: EdgeInsets.zero,
+              title: const Text('Image credits & licences'),
+              subtitle: const Text('Creators, original pages and reuse terms'),
+              children: _wallpapers
+                  .map(
+                    (item) => ListTile(
+                      dense: true,
+                      title: Text(item.title),
+                      subtitle: SelectableText(
+                        '${item.attribution.isEmpty ? item.author : item.attribution}\nChanges: cropped to fit the phone screen and combined with verse text.\n${item.license}\n${item.licenseUrl}\n${item.sourcePage}',
+                        style: const TextStyle(fontSize: 11),
+                      ),
+                    ),
+                  )
+                  .toList(),
+            ),
+          ],
           Wrap(
             spacing: 10,
             runSpacing: 10,
             children: List.generate(_backgrounds.length, (i) {
               final item = _backgrounds[i];
               return InkWell(
-                onTap: () => setState(() => _backgroundIndex = i),
+                onTap: () => setState(() {
+                  _selectedWallpaper = null;
+                  _backgroundIndex = i;
+                }),
                 borderRadius: BorderRadius.circular(14),
                 child: Container(
                   width: 94,
@@ -370,3 +535,15 @@ class _WallpaperBackground {
   final Color start;
   final Color end;
 }
+
+String _collectionLabel(String key) => switch (key) {
+  'himalayan_serenity' => 'Himalayas',
+  'indian_landscapes' => 'India',
+  'sunrise_skies' => 'Sunrise',
+  'rivers_waterfalls' => 'Rivers',
+  'forest_nature' => 'Forest',
+  'lotus_flowers' => 'Flowers',
+  'minimal_abstract' => 'Textures',
+  'heritage_architecture' => 'Heritage',
+  _ => key,
+};

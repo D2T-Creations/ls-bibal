@@ -1,11 +1,15 @@
 package com.example.hindu
 
 import android.graphics.Canvas
+import android.graphics.Bitmap
+import android.graphics.BitmapFactory
 import android.graphics.Color
 import android.graphics.LinearGradient
 import android.graphics.Paint
 import android.graphics.Shader
 import android.graphics.Typeface
+import android.graphics.Rect
+import android.graphics.RectF
 import android.service.wallpaper.WallpaperService
 import android.view.SurfaceHolder
 import kotlin.math.max
@@ -18,10 +22,26 @@ class GitaWallpaperService : WallpaperService() {
         private var visible = false
         private var surfaceWidth = 0
         private var surfaceHeight = 0
+        private var backgroundBitmap: Bitmap? = null
+        private var loadedImagePath: String? = null
 
         override fun onVisibilityChanged(isVisible: Boolean) {
             visible = isVisible
             if (isVisible) drawVerse()
+        }
+
+        private fun centerCropSource(bitmapWidth: Int, bitmapHeight: Int, viewWidth: Float, viewHeight: Float): Rect {
+            val bitmapRatio = bitmapWidth.toFloat() / bitmapHeight
+            val viewRatio = viewWidth / viewHeight
+            return if (bitmapRatio > viewRatio) {
+                val cropWidth = (bitmapHeight * viewRatio).toInt()
+                val left = (bitmapWidth - cropWidth) / 2
+                Rect(left, 0, left + cropWidth, bitmapHeight)
+            } else {
+                val cropHeight = (bitmapWidth / viewRatio).toInt()
+                val top = (bitmapHeight - cropHeight) / 2
+                Rect(0, top, bitmapWidth, top + cropHeight)
+            }
         }
 
         override fun onSurfaceChanged(holder: SurfaceHolder, format: Int, width: Int, height: Int) {
@@ -54,14 +74,29 @@ class GitaWallpaperService : WallpaperService() {
             val width = canvas.width.toFloat()
             val height = canvas.height.toFloat()
             val prefs = getSharedPreferences("GitaLockWallpaper", MODE_PRIVATE)
-            paint.shader = LinearGradient(
-                0f, 0f, width, height,
-                intArrayOf(prefs.getInt("background_start", Color.rgb(122, 52, 24)), prefs.getInt("background_end", Color.rgb(46, 20, 12))),
-                null,
-                Shader.TileMode.CLAMP
-            )
-            canvas.drawRect(0f, 0f, width, height, paint)
-            paint.shader = null
+            val imagePath = prefs.getString("background_image_path", null)
+            if (imagePath != loadedImagePath) {
+                backgroundBitmap?.recycle()
+                backgroundBitmap = imagePath?.let { BitmapFactory.decodeFile(it) }
+                loadedImagePath = imagePath
+            }
+            val bitmap = backgroundBitmap
+            if (bitmap != null && !bitmap.isRecycled) {
+                val source = centerCropSource(bitmap.width, bitmap.height, width, height)
+                canvas.drawBitmap(bitmap, source, RectF(0f, 0f, width, height), paint)
+                paint.color = Color.argb(82, 0, 0, 0)
+                canvas.drawRect(0f, 0f, width, height, paint)
+                paint.color = Color.WHITE
+            } else {
+                paint.shader = LinearGradient(
+                    0f, 0f, width, height,
+                    intArrayOf(prefs.getInt("background_start", Color.rgb(122, 52, 24)), prefs.getInt("background_end", Color.rgb(46, 20, 12))),
+                    null,
+                    Shader.TileMode.CLAMP
+                )
+                canvas.drawRect(0f, 0f, width, height, paint)
+                paint.shader = null
+            }
 
             val verse = prefs.getString("verse_text", "You have a right to action alone, never to its fruits.") ?: ""
             val sanskrit = prefs.getString("verse_sanskrit", "") ?: ""

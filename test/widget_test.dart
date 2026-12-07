@@ -26,6 +26,7 @@ void main() {
     await tester.tap(find.text('Open Wallpaper Studio'));
     await tester.pumpAndSettle();
     expect(find.text('Wallpaper Studio'), findsOneWidget);
+    await tester.pumpAndSettle();
     await tester.scrollUntilVisible(
       find.text('BACKGROUND'),
       200,
@@ -40,17 +41,22 @@ void main() {
     expect(find.text('Apply live wallpaper'), findsOneWidget);
   });
 
-  testWidgets('Gita tab shows the offline verse library', (tester) async {
+  testWidgets('Gita tab lists all 18 chapters and chapter verses', (
+    tester,
+  ) async {
     await tester.pumpWidget(const GitaLockApp());
     await tester.pumpAndSettle();
     await tester.tap(find.text('Gita').last);
     await tester.pumpAndSettle();
-    expect(find.text('गीता संग्रह'), findsOneWidget);
     expect(gitaVerses.length, 700);
+    expect(find.text('सभी 18 अध्याय'), findsOneWidget);
+    expect(find.text('अर्जुनविषादयोग'), findsOneWidget);
+    await tester.tap(find.text('अर्जुनविषादयोग'));
+    await tester.pumpAndSettle();
     expect(find.text('गीता 1.1'), findsOneWidget);
   });
 
-  testWidgets('Gita theme filters show verses for the selected theme', (
+  testWidgets('Gita search finds a verse by number and Sanskrit text', (
     tester,
   ) async {
     await tester.pumpWidget(const GitaLockApp());
@@ -58,26 +64,28 @@ void main() {
     await tester.tap(find.text('Gita').last);
     await tester.pumpAndSettle();
 
-    final firstBhaktiVerse = gitaVerses.firstWhere(
-      (verse) => verse.theme == 'भक्ति',
-    );
-    await tester.tap(find.widgetWithText(ChoiceChip, 'भक्ति'));
+    await tester.enterText(find.byType(TextField), '1.1');
     await tester.pumpAndSettle();
-
-    expect(find.text(firstBhaktiVerse.reference), findsOneWidget);
-    expect(find.text('गीता 1.1'), findsNothing);
+    expect(find.text('गीता 1.1'), findsOneWidget);
+    await tester.enterText(find.byType(TextField), 'धर्मक्षेत्रे');
+    await tester.pumpAndSettle();
+    expect(find.text('गीता 1.1'), findsOneWidget);
   });
 
-  testWidgets('A verse can be saved locally', (tester) async {
+  testWidgets('Reader can continue from the last saved position', (
+    tester,
+  ) async {
+    SharedPreferences.setMockInitialValues({
+      'gita_last_read_reference': 'गीता 2.47',
+    });
     await tester.pumpWidget(const GitaLockApp());
     await tester.pumpAndSettle();
     await tester.tap(find.text('Gita').last);
     await tester.pumpAndSettle();
-    await tester.tap(find.byIcon(Icons.bookmark_border_rounded).first);
+    expect(find.text('पढ़ना जारी रखें'), findsOneWidget);
+    await tester.tap(find.text('पढ़ना जारी रखें'));
     await tester.pumpAndSettle();
-    await tester.tap(find.text('Saved').last);
-    await tester.pumpAndSettle();
-    expect(find.text('Kept close.'), findsOneWidget);
-    expect(find.text('गीता 1.1'), findsOneWidget);
+    expect(find.text('गीता 2.47'), findsOneWidget);
+    expect(find.text('शब्द-दर-शब्द अर्थ'), findsOneWidget);
   });
 }

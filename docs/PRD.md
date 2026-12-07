@@ -662,6 +662,54 @@ Current limitations and next implementation steps:
 - Test the apply flow on multiple Android/OEM versions; do not promise per-unlock refresh.
 - Add widget tests for Studio controls and selection persistence, plus a native integration/device test before release.
 
+### Wallpaper image library implementation
+
+The Studio now has an image-library integration in addition to its six gradient presets:
+- A resumable Wikimedia Commons downloader (`scripts/download_wallpapers.py`) searches eight visual collections and accepts only CC0/public-domain or attribution licences that permit commercial reuse and derivatives (CC BY / CC BY-SA versions 2.0–4.0). NonCommercial and NoDerivatives files are excluded.
+- Each image is stored locally under `assets/wallpapers/`; `manifest.json` records the source file page, creator, licence name/URL, dimensions, retrieval date, and attribution text.
+- The Flutter Studio reads the manifest, filters thumbnails by collection, previews the selected photograph, persists the selected image, and exposes image credits/licences in an expandable section.
+- `scripts/generate_wallpaper_catalog.py` generates a Dart const catalogue from the manifest so the gallery metadata is available synchronously and remains easy to test; image bytes remain bundled assets.
+- Applying a photo copies the bundled asset to app-private support storage and passes its path to the Android wallpaper service. The native renderer center-crops the image to the device surface and adds a dark overlay for verse legibility; gradients remain available as a fallback.
+- The initial catalogue of 145 images across eight collections has been downloaded. `scripts/validate_wallpapers.py` passes: all expected files exist, IDs/paths are unique, dimensions meet the 900px short-edge threshold, file sizes are within intake bounds, and required licence/source metadata is present.
+- All 145 images are bundled as high-quality WebP derivatives for offline use. The optimiser uses quality 78 to balance detail and app size; rerun `scripts/validate_wallpapers.py` after optimisation. `scripts/requirements-wallpapers.txt` lists its Pillow requirement.
+- Before release, manually review visual quality/content and audit each asset's licence/attribution and any separate privacy, publicity, trademark, or cultural-rights issues. Commons metadata is community supplied and is not a substitute for human rights review.
+- Measure final APK/AAB size and consider on-device storage/download packs if the bundled catalogue becomes too large. The static PNG/JPEG wallpaper export/apply fallback remains a separate P0 task.
+
+### Wallpaper image sourcing and licence policy
+
+The Studio image library uses curated, high-quality photographs alongside gradient presets. Do not treat a site's general "free for commercial use" statement as automatic permission to redistribute its files as standalone wallpapers inside GitaLock. Review the actual asset licence and the site's platform/API terms for this distribution model before downloading or bundling anything.
+
+Preferred discovery and sourcing candidates (checked 2026-12-07):
+- Smithsonian Open Access: use only assets explicitly marked CC0. Its FAQ permits commercial reuse of CC0 assets, subject to third-party rights.
+- The Metropolitan Museum of Art Open Access: use only collection items marked Open Access/CC0; the museum makes those public-domain images available for unrestricted commercial and non-commercial reuse.
+- Wikimedia Commons: useful for Indian landscapes, temples, architecture, and cultural heritage; every file has its own licence and attribution requirements, which must be recorded.
+- Openverse: discovery/search index for openly licensed media; verify the original source page and exact licence for each selected file. Prefer CC0 or licences compatible with commercial app distribution and derivative wallpaper designs.
+- Library of Congress Free to Use and Reuse: useful rights-cleared historical collections; verify item-level rights and any stated restrictions.
+- Rawpixel: use only assets explicitly marked Public Domain/CC0, not editorial-only or other restricted categories.
+- Burst by Shopify: potential stock-photo source, but confirm that its current terms cover bundling and distributing images as wallpaper assets before use.
+
+Do not use Unsplash, Pexels, or Pixabay as the default bundled wallpaper library without explicit written permission for this use. Their current terms include restrictions relevant to competing image services or standalone wallpaper distribution. Their general commercial-use permission is not sufficient for this app's wallpaper catalogue model.
+
+Asset intake requirements:
+- Keep a local asset manifest with filename, original asset page URL, creator, source, exact licence/version, retrieval date, required attribution, and any model/property/trademark caveats.
+- Download only individually verified assets; do not scrape or bulk-copy image libraries.
+- Prefer CC0/public-domain assets or obtain a direct written licence that expressly covers commercial mobile-app bundling, offline storage, user selection, cropping, text overlay, and wallpaper application.
+- Exclude NonCommercial (NC), NoDerivatives (ND), editorial-only, unclear, or incompatible share-alike assets unless the legal/licensing implications have been specifically reviewed.
+- Check third-party rights separately: CC0/copyright permission does not automatically clear privacy, publicity, trademark, cultural heritage, or depicted-artwork rights.
+- Keep required attribution in the app's image credits/licences screen even when not mandatory, where practical.
+- Optimise image dimensions and file sizes for device storage while retaining a high-resolution master; preserve the source file and licence evidence outside the generated derivatives.
+
+Initial visual collection themes: Indian mountains and valleys, rivers and waterfalls, sunrise/sunset skies, forests, lotus and other nature macro photography, stone/earth textures, abstract gradients, and rights-cleared heritage architecture. Keep clear text-safe zones and avoid decorative use of sacred symbols or deity imagery without a separate respectful-use review.
+
+### Gita reader navigation implementation
+
+- Replaced the flat 700-verse feed with an 18-chapter index and chapter-wise verse lists, using the chapter number encoded in each canonical `गीता chapter.verse` reference.
+- Added offline full-text search across Hindi meaning and Sanskrit verse text, plus chapter/verse reference lookup (for example `2.47`).
+- Opening a verse stores its reference in local preferences; the reader offers a `पढ़ना जारी रखें` action to resume that last-opened verse.
+- Added a verse detail view with the Sanskrit text and Hindi meaning.
+- Word-by-word Sanskrit glosses are deliberately not fabricated. The current corpus contains no sourced lexical/gloss data, so the detail view explains that a verified source is not yet available. Add this only after selecting a reliable lexicon/commentary source, recording edition/licence/attribution, and reviewing sandhi splits and contextual meanings with a Sanskrit-qualified editor.
+- Automated tests cover chapter browsing, number/Sanskrit search, and reading-position restoration. Hindi full-text search uses the same local search path.
+
 ### Mood discovery and journeys: editorial safeguards
 
 - Mood-to-verse associations are editorial suggestions, not diagnosis, therapy, or authoritative religious rulings.
