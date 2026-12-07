@@ -17,26 +17,6 @@
   --border-warm: #E8D7BE;
 }
 
-@theme inline {
-  --color-cream: var(--cream);
-  --color-cream-soft: var(--cream-soft);
-  --color-cream-pill: var(--cream-pill);
-  --color-cream-indicator: var(--cream-indicator);
-  --color-card: var(--card);
-  --color-maroon: var(--maroon);
-  --color-maroon-mid: var(--maroon-mid);
-  --color-deep-maroon: var(--deep-maroon);
-  --color-saffron: var(--saffron);
-  --color-gold: var(--gold);
-  --color-gold-soft: var(--gold-soft);
-  --color-parchment: var(--parchment);
-  --color-muted: var(--muted);
-  --color-border-warm: var(--border-warm);
-  --font-sans: var(--font-sans);
-  --font-serif: var(--font-serif);
-  --font-devanagari: var(--font-devanagari);
-}
-
 html,
 body {
   background-color: var(--cream);
