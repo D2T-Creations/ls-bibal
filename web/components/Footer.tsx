@@ -1,117 +1,72 @@
 import Link from "next/link";
-import { BookOpen, ShieldCheck, Smartphone } from "lucide-react";
+import { Flame } from "lucide-react";
 
 export function Footer() {
   return (
-    <footer className="mt-20 border-t border-[#E8D7BE] bg-[#F5E6CC]/55 text-[#5A2A18]">
-      <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6">
-        <div className="grid gap-8 md:grid-cols-3">
-          <div className="space-y-3">
-            <div className="flex items-center gap-2">
-              <span className="font-serif-editorial text-lg font-bold text-[#3A1A0F]">
-                GitaDeep
+    <footer className="mt-20 border-t border-[#E2CEB0] bg-[#F5E6CC]/55 text-[#5A2A18]">
+      <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
+        <div className="flex flex-col gap-8 sm:flex-row sm:items-start sm:justify-between">
+          <div className="space-y-2.5 max-w-sm">
+            <Link href="/" className="inline-flex items-center gap-2.5">
+              <div className="flex h-8 w-8 items-center justify-center rounded-[10px] bg-[#3A1A0F] text-[#F0C878]">
+                <Flame className="h-4 w-4 fill-[#F0C878]/25 stroke-[#F0C878]" />
+              </div>
+              <span className="font-devanagari text-lg font-bold text-[#3A1A0F]">
+                गीतालॉक
               </span>
-              <span className="rounded-full bg-[#F1E3CC] px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#5A2A18]">
-                GitaLock Edition
-              </span>
-            </div>
-            <p className="text-sm leading-relaxed text-[#8A7566]">
+            </Link>
+            <p className="text-sm leading-relaxed text-[#6F5B4E]">
               Seven hundred verses, one at a time. A quiet daily practice with
-              the Bhagavad Gītā — read, listen, and understand, in your own
-              rhythm. Free, ad-free, and private by design.
+              the Bhagavad Gītā.
             </p>
-            <div className="flex flex-wrap items-center gap-3 pt-1 text-xs text-[#8A7566]">
-              <span className="inline-flex items-center gap-1">
-                <ShieldCheck className="h-3.5 w-3.5 text-[#D9822B]" />
-                No account or tracking
-              </span>
-              <span className="inline-flex items-center gap-1">
-                <Smartphone className="h-3.5 w-3.5 text-[#D9822B]" />
-                Companion to GitaLock Android
-              </span>
-            </div>
           </div>
 
-          <div className="space-y-2.5">
-            <h3 className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#8A7566]">
-              Practice & Study
-            </h3>
-            <ul className="space-y-2 text-sm">
+          <div className="flex flex-wrap gap-x-10 gap-y-4 text-sm">
+            <ul className="space-y-2">
               <li>
-                <Link
-                  href="/today"
-                  className="text-[#5A2A18] hover:text-[#3A1A0F] hover:underline"
-                >
-                  Today’s verse & daily inquiry
+                <Link href="/today" className="hover:text-[#3A1A0F] hover:underline">
+                  Today
                 </Link>
               </li>
               <li>
-                <Link
-                  href="/plans"
-                  className="text-[#5A2A18] hover:text-[#3A1A0F] hover:underline"
-                >
-                  18-day challenge & reading plans
+                <Link href="/plans" className="hover:text-[#3A1A0F] hover:underline">
+                  Plans
                 </Link>
               </li>
               <li>
-                <Link
-                  href="/library"
-                  className="text-[#5A2A18] hover:text-[#3A1A0F] hover:underline"
-                >
-                  All 18 chapters (Karma, Bhakti, Jñāna)
+                <Link href="/ask" className="hover:text-[#3A1A0F] hover:underline">
+                  Ask
                 </Link>
               </li>
               <li>
-                <Link
-                  href="/concepts"
-                  className="text-[#5A2A18] hover:text-[#3A1A0F] hover:underline"
-                >
-                  40 Sanskrit concepts & verse doors
+                <Link href="/library" className="hover:text-[#3A1A0F] hover:underline">
+                  Library
                 </Link>
               </li>
             </ul>
-          </div>
 
-          <div className="space-y-2.5">
-            <h3 className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#8A7566]">
-              Trust & Provenance
-            </h3>
-            <ul className="space-y-2 text-sm">
+            <ul className="space-y-2">
               <li>
-                <Link
-                  href="/sources"
-                  className="inline-flex items-center gap-1.5 text-[#5A2A18] hover:text-[#3A1A0F] hover:underline"
-                >
-                  <BookOpen className="h-3.5 w-3.5 text-[#D9822B]" />
-                  Sources & licensing
+                <Link href="/concepts" className="hover:text-[#3A1A0F] hover:underline">
+                  Concepts
                 </Link>
               </li>
               <li>
-                <Link
-                  href="/voices"
-                  className="text-[#5A2A18] hover:text-[#3A1A0F] hover:underline"
-                >
-                  Voices across twenty-five centuries
+                <Link href="/sources" className="hover:text-[#3A1A0F] hover:underline">
+                  Sources
                 </Link>
               </li>
               <li>
-                <Link
-                  href="/me"
-                  className="text-[#5A2A18] hover:text-[#3A1A0F] hover:underline"
-                >
-                  Your illuminated Gītā (700 diyas)
+                <Link href="/me" className="hover:text-[#3A1A0F] hover:underline">
+                  Me
                 </Link>
               </li>
             </ul>
-            <p className="pt-2 text-xs leading-relaxed text-[#8A7566]">
-              Text corpus: Hansi Gita Bhawan Trust (CC / open attribution) ·
-              Public-domain Devanagari & deterministic IAST.
-            </p>
           </div>
         </div>
 
-        <div className="mt-10 flex flex-col items-center justify-between gap-2 border-t border-[#E8D7BE] pt-6 text-xs text-[#8A7566] sm:flex-row">
-          <span>GitaDeep · Styled with the GitaLock warm parchment palette</span>
+        <div className="mt-8 flex flex-col items-center justify-between gap-2 border-t border-[#E2CEB0] pt-5 text-xs text-[#6F5B4E] sm:flex-row">
+          <span className="font-devanagari">गीतालॉक · भगवद्गीता अध्ययन</span>
           <span>A study companion — never a guru.</span>
         </div>
       </div>

@@ -13,7 +13,7 @@ import {
   TERMS,
 } from "@/lib/gita";
 
-export default function GitaDeepHomePage() {
+export default function HomePage() {
   const dailyVerse = getDailyVerse();
   const featuredVerse = getVerseByRef("2.47") ?? dailyVerse;
   const challengePlan = PRACTICE_PLANS[0];
@@ -23,7 +23,6 @@ export default function GitaDeepHomePage() {
       <Navbar />
 
       <main className="mx-auto w-full max-w-5xl flex-1 space-y-12 px-4 pt-8 sm:px-6 sm:pt-12">
-        {/* Editorial Hero */}
         <section className="space-y-4">
           <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#6F5B4E]">
             Seven hundred verses, one at a time
@@ -35,7 +34,7 @@ export default function GitaDeepHomePage() {
 
           <p className="max-w-2xl text-base leading-relaxed text-[#5A2A18] sm:text-[17px]">
             A quiet daily practice with the Bhagavad Gītā — read, listen, and
-            understand, in your own rhythm. Free, ad-free, and local-first.
+            understand, in your own rhythm.
           </p>
 
           <div className="flex flex-wrap items-center gap-3 pt-1">
@@ -56,7 +55,6 @@ export default function GitaDeepHomePage() {
           </div>
         </section>
 
-        {/* Primary Verse Card + Daily & 18-Day Challenge */}
         <section className="grid gap-6 lg:grid-cols-12 items-start">
           <div className="lg:col-span-7">
             <VerseHeroCard
@@ -124,13 +122,10 @@ export default function GitaDeepHomePage() {
           </div>
         </section>
 
-        {/* The name, in 84 seconds */}
         <NameExplainerCard />
 
-        {/* Ask the Gītā */}
         <AskGitaSection />
 
-        {/* Three Traditional Ṣaṭkas */}
         <section className="space-y-4">
           <div className="flex flex-wrap items-end justify-between gap-3">
             <div>
@@ -208,7 +203,6 @@ export default function GitaDeepHomePage() {
           </div>
         </section>
 
-        {/* Core Sanskrit Concepts */}
         <section className="rounded-[24px] border border-[#E2CEB0] bg-[#FFFBF4] p-6 sm:p-8">
           <div className="flex flex-wrap items-end justify-between gap-3">
             <div>

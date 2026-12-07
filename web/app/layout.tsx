@@ -20,9 +20,9 @@ const notoDevanagari = Noto_Sans_Devanagari({
 });
 
 export const metadata: Metadata = {
-  title: "GitaDeep — The Bhagavad Gītā, read, listened to, practiced",
+  title: "गीतालॉक — The Bhagavad Gītā, read, listened to, practiced",
   description:
-    "Seven hundred verses, one at a time. A quiet daily practice with the Bhagavad Gītā — read, listen, and understand, in your own rhythm. Free, ad-free, and local-first.",
+    "Seven hundred verses, one at a time. A quiet daily practice with the Bhagavad Gītā — read, listen, and understand, in your own rhythm.",
 };
 
 export default function RootLayout({
