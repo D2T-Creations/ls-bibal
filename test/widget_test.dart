@@ -36,6 +36,24 @@ void main() {
     expect(find.text('गीता 1.1'), findsOneWidget);
   });
 
+  testWidgets('Gita theme filters show verses for the selected theme', (
+    tester,
+  ) async {
+    await tester.pumpWidget(const GitaLockApp());
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Gita').last);
+    await tester.pumpAndSettle();
+
+    final firstBhaktiVerse = gitaVerses.firstWhere(
+      (verse) => verse.theme == 'भक्ति',
+    );
+    await tester.tap(find.widgetWithText(ChoiceChip, 'भक्ति'));
+    await tester.pumpAndSettle();
+
+    expect(find.text(firstBhaktiVerse.reference), findsOneWidget);
+    expect(find.text('गीता 1.1'), findsNothing);
+  });
+
   testWidgets('A verse can be saved locally', (tester) async {
     await tester.pumpWidget(const GitaLockApp());
     await tester.pumpAndSettle();
