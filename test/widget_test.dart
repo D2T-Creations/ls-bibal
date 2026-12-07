@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:hindu/main.dart';
+import 'package:hindu/verses.dart';
 
 void main() {
   setUp(() => SharedPreferences.setMockInitialValues({}));
@@ -11,7 +12,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('GitaLock'), findsOneWidget);
     expect(find.text('A moment of\nwisdom.'), findsOneWidget);
-    expect(find.text('YOUR DAILY RHYTHM'), findsOneWidget);
+    expect(find.textContaining('गीता '), findsOneWidget);
   });
 
   testWidgets('Today screen offers Android wallpaper setup', (tester) async {
@@ -30,8 +31,9 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.text('Gita').last);
     await tester.pumpAndSettle();
-    expect(find.text('Gita library'), findsOneWidget);
-    expect(find.text('Gita 2.47'), findsOneWidget);
+    expect(find.text('गीता संग्रह'), findsOneWidget);
+    expect(gitaVerses.length, 700);
+    expect(find.text('गीता 1.1'), findsOneWidget);
   });
 
   testWidgets('A verse can be saved locally', (tester) async {
@@ -44,6 +46,6 @@ void main() {
     await tester.tap(find.text('Saved').last);
     await tester.pumpAndSettle();
     expect(find.text('Kept close.'), findsOneWidget);
-    expect(find.text('Gita 2.47'), findsOneWidget);
+    expect(find.text('गीता 1.1'), findsOneWidget);
   });
 }

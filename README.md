@@ -1,52 +1,37 @@
 # GitaLock
 
-An offline-first Bhagavad Gita verse companion built with Flutter.
+An offline-first Bhagavad Gita companion built with Flutter.
 
-## Current MVP
+## Current content
 
-The first app slice is implemented:
+- Complete Bhagavad Gita: **18 chapters and 700 verses**.
+- Hindi translation and original Sanskrit (Devanagari) bundled in `lib/verses.dart`.
+- Daily verse, theme-filtered library and locally saved favourites.
+- No verse API call is needed at runtime; the app works offline.
+- Hindi translation source: Hansi Gita Bhawan Trust. See [content/GITA_SOURCE_AND_LICENSE.md](content/GITA_SOURCE_AND_LICENSE.md) for attribution and reuse terms.
+- The source JSON snapshot is preserved at `assets/data/gita_corpus.json`.
 
-- Daily verse home screen with a warm saffron and maroon theme.
-- Starter Gita library with theme filters.
-- Saved verses stored locally on the device using SharedPreferences.
-- Settings screen describing offline and privacy behaviour.
-- Native Android live wallpaper service (`GitaWallpaperService`) and a `gitalock/wallpaper` method channel.
-- Android app display name set to **GitaLock**.
+The Sanskrit text is stated by the source as public domain. The Hindi translation is copyrighted by Hansi Gita Bhawan Trust, which explicitly permits it to be quoted, taught from and built on with attribution and a link to its research page. Do not remove that attribution.
 
-**Content note:** The starter verses are short, plain-English renderings written for this app. They are *not* a verbatim translation of any published edition, and they have not yet been reviewed by a qualified reader. They are placeholders until a verified, properly licensed or public-domain text is bundled. See [docs/PRD.md](docs/PRD.md) section 6.
-
-## Run locally
+## Run and validate
 
 ```bash
 flutter pub get
+flutter analyze
+flutter test
 flutter run
 ```
 
-Run checks:
-
-```bash
-flutter analyze
-flutter test
-```
-
-Build an Android debug APK:
+Build Android debug APK:
 
 ```bash
 flutter build apk --debug
 ```
 
-Output: `build/app/outputs/flutter-apk/app-debug.apk`
+## Content updates
 
-## Product direction
+The checked-in corpus is a snapshot, not a runtime API dependency. Review source corrections and licence terms before updating it. Verify that all 18 chapters and 700 unique references remain present after any update.
 
-See [docs/PRD.md](docs/PRD.md) for the product requirements, offline data architecture, text licensing notes, Devanagari rendering considerations, Android lock-screen feasibility constraints, and roadmap.
+## Android wallpaper
 
-## Next engineering milestones
-
-1. Choose and verify the Sanskrit and English text sources and their licences.
-2. Prove the Android lock-screen wallpaper integration on a real device.
-3. Validate Devanagari rendering in Flutter and the native wallpaper renderer.
-4. Replace the starter in-code verse list with a bundled local SQLite database.
-5. Add wallpaper composition, preview, and device-specific setup guidance.
-
-**Important:** The current app does not yet change the Android system lock screen. Android restricts third-party lock-screen replacement; the integration needs a device-tested approach and a clear fallback.
+The Android live wallpaper integration is a best-effort native wallpaper surface. Android/OEM behaviour determines whether it can be selected for the lock screen and when it refreshes; it is not a guaranteed per-unlock callback.
