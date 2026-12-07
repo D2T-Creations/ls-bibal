@@ -21,14 +21,20 @@ class MainActivity : FlutterActivity() {
                     "setVerseAndOpenPicker" -> {
                         val text = call.argument<String>("text")
                         val reference = call.argument<String>("reference")
-                        if (text.isNullOrBlank() || reference.isNullOrBlank()) {
-                            result.error("INVALID_VERSE", "Verse text and reference are required.", null)
+                        val sanskrit = call.argument<String>("sanskrit") ?: ""
+                        if (text.isNullOrBlank() && sanskrit.isBlank()) {
+                            result.error("INVALID_VERSE", "Hindi or Sanskrit verse text is required.", null)
                             return@setMethodCallHandler
                         }
 
                         preferences.edit()
                             .putString("verse_text", text)
-                            .putString("verse_reference", reference)
+                            .putString("verse_sanskrit", sanskrit)
+                            .putString("verse_reference", reference ?: "")
+                            .putInt("background_start", call.argument<Int>("backgroundStart") ?: android.graphics.Color.rgb(122, 52, 24))
+                            .putInt("background_end", call.argument<Int>("backgroundEnd") ?: android.graphics.Color.rgb(46, 20, 12))
+                            .putFloat("font_scale", (call.argument<Double>("fontScale") ?: 1.0).toFloat())
+                            .putBoolean("centered_text", call.argument<Boolean>("centered") ?: true)
                             .apply()
 
                         try {

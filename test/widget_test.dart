@@ -15,15 +15,29 @@ void main() {
     expect(find.textContaining('गीता '), findsOneWidget);
   });
 
-  testWidgets('Today screen offers Android wallpaper setup', (tester) async {
+  testWidgets('Today screen opens Wallpaper Studio', (tester) async {
     await tester.pumpWidget(const GitaLockApp());
     await tester.pumpAndSettle();
     await tester.scrollUntilVisible(
-      find.text('Set up live wallpaper'),
+      find.text('Open Wallpaper Studio'),
       200,
       scrollable: find.byType(Scrollable).first,
     );
-    expect(find.text('Set up live wallpaper'), findsOneWidget);
+    await tester.tap(find.text('Open Wallpaper Studio'));
+    await tester.pumpAndSettle();
+    expect(find.text('Wallpaper Studio'), findsOneWidget);
+    await tester.scrollUntilVisible(
+      find.text('BACKGROUND'),
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
+    expect(find.text('BACKGROUND'), findsOneWidget);
+    await tester.scrollUntilVisible(
+      find.text('Apply live wallpaper'),
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
+    expect(find.text('Apply live wallpaper'), findsOneWidget);
   });
 
   testWidgets('Gita tab shows the offline verse library', (tester) async {

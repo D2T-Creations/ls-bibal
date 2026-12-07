@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'verses.dart';
+import 'wallpaper_studio.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
@@ -277,10 +278,25 @@ class _HomeScreenState extends State<HomeScreen> {
                   const SizedBox(height: 10),
                   Align(
                     alignment: Alignment.centerLeft,
-                    child: FilledButton.tonalIcon(
-                      onPressed: _applyLiveWallpaper,
-                      icon: const Icon(Icons.wallpaper_rounded, size: 17),
-                      label: const Text('Set up live wallpaper'),
+                    child: Wrap(
+                      spacing: 8,
+                      children: [
+                        FilledButton.tonalIcon(
+                          onPressed: () => Navigator.of(context).push(
+                            MaterialPageRoute<void>(
+                              builder: (_) =>
+                                  WallpaperStudioPage(initialVerse: dailyVerse),
+                            ),
+                          ),
+                          icon: const Icon(Icons.palette_outlined, size: 17),
+                          label: const Text('Open Wallpaper Studio'),
+                        ),
+                        TextButton.icon(
+                          onPressed: _applyLiveWallpaper,
+                          icon: const Icon(Icons.wallpaper_rounded, size: 17),
+                          label: const Text('Quick apply'),
+                        ),
+                      ],
                     ),
                   ),
                 ],

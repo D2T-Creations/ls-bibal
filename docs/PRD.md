@@ -361,16 +361,72 @@ These are targets to validate, not claims of measured performance.
 - Compatibility: define a minimum Android SDK after the native spike and Flutter dependency review.
 - Privacy: no unnecessary permissions or remote data transfer.
 
-## 12. Monetization principles
+## 12. Monetization strategy
 
-Do not include ads in the MVP. The reading experience should not be interrupted.
+### Positioning
 
-Possible future optional monetization:
-- Paid theme packs
-- Additional typography/background collections
-- Voluntary donations
+Position GitaLock as **a personal Bhagavad Gita lock-screen and daily-wisdom companion**, not simply another Gita reader.
 
-Do not paywall the core verse text or basic verse display. Any paid content must have clear value and must not imply that the scripture itself is being sold.
+**Core promise:** Carry Krishna's wisdom wherever you go. Help users encounter a thoughtful verse in their everyday phone routine, with a beautiful and respectful lock-screen experience.
+
+The signature differentiator should be a polished Wallpaper Studio. The app must remain useful and respectful without a purchase; users are paying for enhanced presentation, learning tools, and personalisation, not for access to scripture itself.
+
+### Business model: freemium + optional purchases
+
+Use a generous free tier with optional Premium subscription and one-time purchases. Treat the following India prices as hypotheses for user testing, not final commitments:
+
+| Offer | Initial price hypothesis | Entitlement |
+|---|---:|---|
+| Free | ₹0 | Complete 700-verse library, Sanskrit and Hindi text, basic chapter browsing, favourites, daily verse, a small set of wallpapers, basic sharing, optional daily reminder |
+| Premium monthly | ₹49/month | Premium wallpaper studio and collections, advanced customisation, audio where licensed, guided journeys, mood discovery, reflection tools |
+| Premium yearly | ₹399/year | Same Premium benefits; communicate the annual saving clearly |
+| Lifetime | ₹999 one-time | One-time unlock of the defined lifetime feature set; clearly exclude future services or content that cannot be promised indefinitely |
+| Individual wallpaper packs | ₹49–₹99 per pack | One-time unlock of a clearly described collection, if the billing and entitlement design supports consumables/non-consumables appropriately |
+| Voluntary support | Optional | Donation/support purchase that does not unlock essential scripture content |
+
+Validate willingness to pay, conversion, refunds, and retention before settling prices. Do not launch every offer at once; start with one subscription and, only if useful, one-time wallpaper packs.
+
+### Free/Premium boundaries
+
+Keep these free:
+- The complete Bhagavad Gita text bundle included in the app, subject to the applicable translation licence.
+- Basic Sanskrit and Hindi reading, chapter navigation, and search of bundled content.
+- Daily verse, basic favourites, and basic wallpaper functionality.
+- Basic accessibility and privacy controls.
+
+Potential Premium benefits:
+- Exclusive, carefully reviewed wallpaper backgrounds and curated design packs.
+- Advanced wallpaper typography, layout, colours, image selection, and saved design presets.
+- Audio recitation/pronunciation and spoken explanations, only where audio and script rights are cleared.
+- Mood-based verse discovery with editorially reviewed mappings and short, clearly labelled reflections.
+- Guided 7-day and 18-day reading journeys, progress history, and private reflection journal.
+- Additional language packs only after translation rights and quality review are complete.
+
+A subscription must provide ongoing value. Do not describe a static bundle of wallpapers or text as a recurring service unless new or continuing benefits are actually delivered. Do not imply that a paid feature provides spiritual merit, religious status, or privileged access to scripture.
+
+### Ads and privacy
+
+Do not include ads in the initial release. Avoid interstitials, ads between verses, or ads on the lock-screen/wallpaper surface. If ads are ever tested in a later free tier, keep them outside reading and reflection flows, disclose relevant data practices, and provide an ad-free Premium entitlement. Do not add advertising or analytics SDKs without a separate privacy, permissions, and data-safety review. The local-only privacy promise must be updated before introducing any third-party network service.
+
+### Payments and store compliance
+
+For a Google Play distributed Android app, use Google Play Billing for digital subscriptions and digital content unless a documented policy exception applies. Verify current Play billing, subscriptions, tax, refund, account deletion, and Data safety requirements before release. Build entitlement restoration and purchase-state handling; do not rely only on a local boolean to grant Premium. Clearly disclose price, billing period, renewal, cancellation, trial terms (if any), and what remains available after cancellation. Review the applicable store rules again before adding external payment links or alternative billing.
+
+### Commercial content rights
+
+Before monetising, obtain and archive written confirmation that the Hindi translation licence/permission permits commercial app distribution, offline bundling, display, and the planned paid/free use. Keep required Hansi Gita Bhawan Trust attribution. The public-domain status of the Sanskrit original does not automatically grant rights to a particular digital edition, translation, recording, font, photograph, illustration, or wallpaper artwork. Track rights and attribution for each asset separately. Do not charge for access to scripture text as such.
+
+### Revenue and product metrics
+
+Track only metrics that are necessary and transparently disclosed. Initial product metrics to evaluate:
+- Activation: users who complete first wallpaper setup or read/save their first verse.
+- Retention: day-1, day-7, and day-30 return rates.
+- Habit: daily verse views, completed reading days, and voluntary reminder engagement.
+- Wallpaper value: preview-to-apply conversion and repeat wallpaper customisation.
+- Monetisation: Premium trial/start rate, paid conversion, renewal, cancellation, refund, and purchase restoration success.
+- Quality: crash-free sessions, wallpaper setup success by device family, and support issues.
+
+Do not collect mood entries, journal text, or reading history for advertising. Prefer on-device storage and aggregate, privacy-preserving measurement if analytics is introduced after explicit product/privacy review.
 
 ## 13. Risks and mitigations
 
@@ -554,6 +610,95 @@ Resolve these before finalizing product scope:
 - Android notifications: https://developer.android.com/develop/ui/compose/notifications
 - Apple WidgetKit: https://developer.apple.com/documentation/widgetkit/
 - Apple widget refresh: https://developer.apple.com/documentation/widgetkit/keeping-a-widget-up-to-date
+
+
+## 19. Growth, differentiation, and post-MVP roadmap
+
+### Product differentiation
+
+Own the category of a beautiful, reliable Bhagavad Gita lock-screen experience. The wallpaper should be the first-use "wow" moment and the primary reason to recommend the app. Keep the reading experience calm, fast, accessible, and free of interruptions.
+
+### Feature roadmap
+
+| Priority | Feature | User value | Monetization role |
+|---|---|---|---|
+| P0 next | Wallpaper Studio | Preview a verse on a selection of respectful backgrounds; choose Sanskrit/Hindi layers, font size, alignment, colour, and reference visibility; save presets | Core free studio with premium designs/customisation |
+| P0 next | Reliable static wallpaper fallback | Generate and preview a correctly sized image and apply it through Android's supported wallpaper flow | Free core utility; supports trust and activation |
+| P1 | Chapter navigation and search | Browse all 18 chapters, jump to chapter/verse, search Sanskrit/Hindi text, resume reading | Free engagement foundation |
+| P1 | Shareable verse cards | Export polished image cards with reference and required attribution | Free organic discovery; optional premium templates |
+| P1 | Daily reminders | User-controlled reminder time and frequency; clear permission explanation | Free retention feature |
+| P1 | Mood-based discovery | Choose a feeling or situation and explore editor-reviewed related verses | Premium discovery/curation may be tested; basic access should remain useful free |
+| P1 | Guided reading journeys | 7-day introduction and 18-day chapter journey with progress and reflection prompts | Premium ongoing value, with a free introductory journey |
+| P2 | Audio shlokas | Sanskrit recitation, pronunciation support, and Hindi explanation audio | Premium, subject to recording and distribution rights |
+| P2 | Private reflection journal | Optional notes linked to a verse, stored locally, with export/delete controls | Premium convenience only; never use journal content for ads |
+| P2 | Additional language packs | Reviewed translations and interface localisation | Premium add-on only if rights and user research support it |
+
+### Wallpaper Studio requirements
+
+- Provide a starter set of free backgrounds and clearly labelled premium collections.
+- Let users select Sanskrit only, Hindi meaning only, or both, where text length permits.
+- Support readable Devanagari typography, font sizing, alignment, text/background contrast, and reference visibility.
+- Preview the result at the user's screen aspect ratio, including clock, camera cut-outs, and system UI safe areas where feasible.
+- Allow users to select a verse, pin a favourite, or use the daily verse.
+- Offer a static image fallback even if live wallpaper is unavailable or unsupported on a device.
+- Clearly label dynamic wallpaper refresh as best effort where Android/OEM lifecycle behaviour is not guaranteed.
+- Do not use deity imagery, sacred symbols, or religious art without suitable rights and a respectful design review.
+
+### Wallpaper Studio implementation log (current build)
+
+The first Android implementation is now in progress in the app. The current Studio MVP includes:
+- Six bundled gradient background presets (no third-party image assets or network access).
+- A verse picker backed by the bundled 700-verse corpus, plus the daily verse as the initial selection.
+- Independent Hindi meaning, Sanskrit shloka, and verse-reference visibility controls.
+- Text size adjustment and centered/left-aligned layout selection.
+- A live preview in a portrait phone aspect ratio and local persistence of the last design choices.
+- Android Live Wallpaper hand-off through the system wallpaper preview; the native renderer receives the selected verse and design settings.
+
+Current limitations and next implementation steps:
+- The preview is an approximation; device clock, camera cut-outs, status/navigation bars, and OEM lock-screen overlays are not yet simulated.
+- The first release applies through Android Live Wallpaper only. A generated static PNG/JPEG wallpaper fallback is still required and remains a P0 task.
+- Backgrounds are currently gradients, not user photos or licensed artwork packs. Image cropping, text-safe zones, and premium collections are future work.
+- Validate the native renderer's Devanagari shaping, wrapping, and long-verse layout on physical devices. The existing Android canvas renderer needs explicit typography/device QA.
+- Test the apply flow on multiple Android/OEM versions; do not promise per-unlock refresh.
+- Add widget tests for Studio controls and selection persistence, plus a native integration/device test before release.
+
+### Mood discovery and journeys: editorial safeguards
+
+- Mood-to-verse associations are editorial suggestions, not diagnosis, therapy, or authoritative religious rulings.
+- Show the chapter/verse reference and preserve the source wording.
+- Keep commentary/reflection distinct from scripture and label its author/source.
+- Have mappings and explanations reviewed by a knowledgeable human reviewer; do not present automated classifications as official Gita categories.
+- Do not infer a user's emotional state from device data or sell/share mood selections.
+
+### Launch and distribution plan
+
+1. Validate the wallpaper setup and static fallback on real Android devices from multiple manufacturers.
+2. Prepare a store listing with a clear promise, accurate screenshots, a short demo video, privacy policy, content attribution, and support contact.
+3. Create short-form demonstrations showing the wallpaper preview, verse, and meaning; use shareable verse cards as an organic referral loop.
+4. Invite a small beta group, measure setup completion and repeat use, and fix reliability/usability issues before paid acquisition.
+5. Test Premium pricing and packaging with real users; do not assume downloads alone indicate product-market fit.
+6. Expand language and platform support only after content rights, quality review, and device/platform feasibility are established.
+
+### Commercial release gates
+
+- [ ] Written confirmation covers commercial use and offline redistribution of every bundled translation.
+- [ ] All fonts, backgrounds, illustrations, recordings, and other media have documented commercial rights and attribution.
+- [ ] Google Play billing products, purchase verification, restore purchases, cancellations, refunds, and entitlement expiry are tested.
+- [ ] Store listing, privacy policy, Data safety form, and subscription disclosures match actual app behaviour.
+- [ ] Premium features are clearly differentiated without paywalling the core scripture reading experience.
+- [ ] Wallpaper behaviour and limitations are accurately described for tested devices.
+- [ ] Pricing has been tested with target users and reviewed for applicable taxes/platform fees.
+- [ ] Customer support and refund/cancellation guidance are available.
+
+## 20. Product and audience decision
+
+Before finalising launch positioning, choose the initial audience:
+
+- **Hindi-first India:** Hindi interface and meaning by default, Sanskrit alongside it, India-focused store listing and pricing, and initial distribution through Hindi-speaking communities.
+- **International multilingual:** English-first onboarding with Hindi and Sanskrit options, broader localisation and translation-rights work, and country-specific pricing.
+
+Do not attempt to serve every language and region in the first commercial release. Validate one primary audience first, while keeping the content model capable of adding licensed translations later.
+
 
 ---
 
