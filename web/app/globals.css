@@ -1,47 +1,62 @@
 @import "tailwindcss";
 
-:root {
-  --cream: #FBF3E6;
-  --cream-soft: #F5E6CC;
-  --cream-pill: #F1E3CC;
-  --cream-indicator: #F3DDBA;
-  --card: #FFFBF4;
-  --maroon: #5A2A18;
-  --maroon-mid: #7A3418;
-  --deep-maroon: #3A1A0F;
-  --saffron: #D9822B;
-  --gold: #F0C878;
-  --gold-soft: #F6E3C0;
-  --parchment: #FDF6E8;
-  --muted: #8A7566;
-  --border-warm: #E8D7BE;
+@theme {
+  --color-cream: #FBF3E6;
+  --color-cream-soft: #F5E6CC;
+  --color-cream-pill: #F1E3CC;
+  --color-cream-indicator: #F3DDBA;
+  --color-card: #FFFBF4;
+  --color-maroon: #5A2A18;
+  --color-maroon-mid: #7A3418;
+  --color-deep-maroon: #3A1A0F;
+  --color-saffron: #D9822B;
+  --color-gold: #F0C878;
+  --color-gold-soft: #F6E3C0;
+  --color-parchment: #FDF6E8;
+  --color-muted: #6F5B4E;
+  --color-border-warm: #E2CEB0;
+  --font-sans: var(--font-sans), system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-serif), Georgia, serif;
+  --font-devanagari: var(--font-devanagari), "Noto Sans Devanagari", sans-serif;
 }
 
-html,
-body {
-  background-color: var(--cream);
-  color: var(--deep-maroon);
-  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
-  -webkit-font-smoothing: antialiased;
+@layer base {
+  html,
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-deep-maroon);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: var(--color-cream-indicator);
+    color: var(--color-deep-maroon);
+  }
 }
 
 .font-serif-editorial {
-  font-family: var(--font-serif), Georgia, serif;
+  font-family: var(--font-serif);
 }
 
 .font-devanagari {
-  font-family: var(--font-devanagari), "Noto Sans Devanagari", sans-serif;
+  font-family: var(--font-devanagari);
 }
 
 .verse-gradient-card {
-  background: linear-gradient(135deg, #7A3418 0%, #3A1A0F 100%);
+  background: linear-gradient(140deg, #743117 0%, #4A2011 52%, #33160C 100%);
 }
 
-.verse-gradient-subtle {
-  background: linear-gradient(145deg, #692C14 0%, #3A1A0F 100%);
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
 
-/* Custom subtle warm scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;

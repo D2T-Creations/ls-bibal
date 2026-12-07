@@ -1,13 +1,5 @@
 import Link from "next/link";
-import {
-  ArrowRight,
-  BookOpen,
-  Compass,
-  Flame,
-  Layers,
-  MessageSquareQuote,
-  Sparkles,
-} from "lucide-react";
+import { ArrowRight, BookOpen, Sparkles } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { VerseHeroCard } from "@/components/VerseHeroCard";
@@ -30,39 +22,33 @@ export default function GitaDeepHomePage() {
     <div className="flex min-h-screen flex-col bg-[#FBF3E6] text-[#3A1A0F]">
       <Navbar />
 
-      <main className="mx-auto w-full max-w-5xl flex-1 space-y-14 px-4 pt-8 sm:px-6 sm:pt-12">
-        {/* Hero Header Block matching gitadeep.com */}
-        <section className="space-y-5">
-          <div className="flex flex-wrap items-center gap-2.5">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#F5E6CC] px-3.5 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-[#5A2A18] border border-[#E8D7BE]">
-              <Flame className="h-3.5 w-3.5 text-[#D9822B]" />
-              <span>Seven hundred verses, one at a time</span>
-            </span>
-            <span className="rounded-full bg-[#FFFBF4] px-3 py-1 text-[11px] font-semibold text-[#8A7566] border border-[#E8D7BE]">
-              18 chapters · 40 concepts · Free & local-first
-            </span>
-          </div>
+      <main className="mx-auto w-full max-w-5xl flex-1 space-y-12 px-4 pt-8 sm:px-6 sm:pt-12">
+        {/* Editorial Hero */}
+        <section className="space-y-4">
+          <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#6F5B4E]">
+            Seven hundred verses, one at a time
+          </p>
 
-          <h1 className="font-serif-editorial text-4xl font-bold leading-[1.12] tracking-tight text-[#3A1A0F] sm:text-5xl md:text-[54px] max-w-3xl">
+          <h1 className="font-serif-editorial max-w-3xl text-4xl font-bold leading-[1.12] tracking-tight text-[#3A1A0F] sm:text-5xl md:text-[52px]">
             The Bhagavad Gītā, read, listened to, practiced.
           </h1>
 
-          <p className="max-w-2xl text-base leading-relaxed text-[#5A2A18] sm:text-lg">
+          <p className="max-w-2xl text-base leading-relaxed text-[#5A2A18] sm:text-[17px]">
             A quiet daily practice with the Bhagavad Gītā — read, listen, and
-            understand, in your own rhythm. No sign-ups, no feeds, no noise.
+            understand, in your own rhythm. Free, ad-free, and local-first.
           </p>
 
           <div className="flex flex-wrap items-center gap-3 pt-1">
             <Link
               href="/today"
-              className="inline-flex items-center gap-2 rounded-full bg-[#3A1A0F] px-6 py-3 text-sm font-semibold text-[#FDF6E8] shadow-sm transition-colors hover:bg-[#5A2A18]"
+              className="inline-flex items-center gap-2 rounded-full bg-[#3A1A0F] px-6 py-3 text-sm font-semibold text-[#FDF6E8] transition-colors hover:bg-[#5A2A18]"
             >
               <span>Begin today’s verse</span>
               <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
               href="/library"
-              className="inline-flex items-center gap-2 rounded-full border border-[#E8D7BE] bg-[#FFFBF4] px-5 py-3 text-sm font-semibold text-[#5A2A18] transition-colors hover:bg-[#F5E6CC]"
+              className="inline-flex items-center gap-2 rounded-full border border-[#E2CEB0] bg-[#FFFBF4] px-5 py-3 text-sm font-semibold text-[#5A2A18] transition-colors hover:bg-[#F5E6CC]"
             >
               <BookOpen className="h-4 w-4 text-[#D9822B]" />
               <span>Browse 18 chapters</span>
@@ -70,7 +56,7 @@ export default function GitaDeepHomePage() {
           </div>
         </section>
 
-        {/* Primary Verse Showcase + Today's Practice Callout */}
+        {/* Primary Verse Card + Daily & 18-Day Challenge */}
         <section className="grid gap-6 lg:grid-cols-12 items-start">
           <div className="lg:col-span-7">
             <VerseHeroCard
@@ -83,41 +69,39 @@ export default function GitaDeepHomePage() {
           </div>
 
           <div className="lg:col-span-5 space-y-4">
-            <div className="rounded-[22px] border border-[#E8D7BE] bg-[#FFFBF4] p-5 sm:p-6 shadow-xs">
-              <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#8A7566]">
-                TODAY’S DAILY PRACTICE
+            <div className="rounded-[22px] border border-[#E2CEB0] bg-[#FFFBF4] p-5 sm:p-6">
+              <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#6F5B4E]">
+                TODAY’S DAILY VERSE · {dailyVerse.ref}
               </span>
               <h2 className="mt-1.5 font-serif-editorial text-xl font-bold text-[#3A1A0F]">
-                Verse {dailyVerse.ref} · {dailyVerse.english.slice(0, 62)}
-                {dailyVerse.english.length > 62 ? "…" : ""}
+                “{dailyVerse.english}”
               </h2>
-              <p className="mt-2 font-devanagari text-sm leading-relaxed text-[#5A2A18]">
+              <p className="mt-2.5 font-devanagari whitespace-pre-line text-sm leading-relaxed text-[#5A2A18]">
                 {dailyVerse.sanskrit}
               </p>
-              <div className="mt-4 flex items-center justify-between border-t border-[#E8D7BE] pt-4">
+              <div className="mt-4 flex items-center justify-between border-t border-[#E2CEB0] pt-3.5 text-xs font-bold">
                 <Link
                   href="/today"
-                  className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#5A2A18] hover:text-[#3A1A0F]"
+                  className="inline-flex items-center gap-1.5 uppercase tracking-wider text-[#5A2A18] hover:text-[#3A1A0F]"
                 >
                   <Sparkles className="h-3.5 w-3.5 text-[#D9822B]" />
                   <span>Open Today’s practice</span>
                 </Link>
                 <Link
                   href={`/verse/${dailyVerse.ref.replace(".", "-")}`}
-                  className="text-xs font-semibold text-[#8A7566] hover:text-[#3A1A0F]"
+                  className="text-[#6F5B4E] hover:text-[#3A1A0F]"
                 >
-                  Study verse →
+                  Study {dailyVerse.ref} →
                 </Link>
               </div>
             </div>
 
-            {/* 18-Day Challenge Card */}
-            <div className="rounded-[22px] border border-[#E8D7BE] bg-[#F5E6CC] p-5 sm:p-6">
+            <div className="rounded-[22px] border border-[#E2CEB0] bg-[#F5E6CC] p-5 sm:p-6">
               <div className="flex items-center justify-between gap-2">
                 <span className="rounded-full bg-[#FFFBF4] px-3 py-1 text-[10px] font-bold uppercase tracking-[0.14em] text-[#5A2A18]">
                   {challengePlan.badge}
                 </span>
-                <span className="text-xs font-semibold text-[#8A7566]">
+                <span className="text-xs font-semibold text-[#6F5B4E]">
                   {challengePlan.paceLabel}
                 </span>
               </div>
@@ -132,7 +116,7 @@ export default function GitaDeepHomePage() {
                   href="/plans"
                   className="inline-flex items-center gap-2 rounded-full bg-[#3A1A0F] px-4 py-2 text-xs font-semibold text-[#FDF6E8] transition-colors hover:bg-[#5A2A18]"
                 >
-                  <span>Explore reading plans</span>
+                  <span>Start reading plan</span>
                   <ArrowRight className="h-3.5 w-3.5" />
                 </Link>
               </div>
@@ -140,17 +124,17 @@ export default function GitaDeepHomePage() {
           </div>
         </section>
 
-        {/* "The name, in 84 seconds." */}
+        {/* The name, in 84 seconds */}
         <NameExplainerCard />
 
-        {/* Ask the Gītā Section */}
+        {/* Ask the Gītā */}
         <AskGitaSection />
 
-        {/* Three Traditional Ṣaṭkas Preview */}
-        <section className="space-y-5">
+        {/* Three Traditional Ṣaṭkas */}
+        <section className="space-y-4">
           <div className="flex flex-wrap items-end justify-between gap-3">
             <div>
-              <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#8A7566]">
+              <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#6F5B4E]">
                 THE ARCHITECTURE OF EIGHTEEN CHAPTERS
               </span>
               <h2 className="mt-1 font-serif-editorial text-2xl font-bold text-[#3A1A0F] sm:text-3xl">
@@ -189,10 +173,10 @@ export default function GitaDeepHomePage() {
             ].map((group) => (
               <div
                 key={group.title}
-                className="flex flex-col justify-between rounded-[20px] border border-[#E8D7BE] bg-[#FFFBF4] p-5 shadow-xs"
+                className="flex flex-col justify-between rounded-[20px] border border-[#E2CEB0] bg-[#FFFBF4] p-5"
               >
                 <div>
-                  <span className="text-[11px] font-bold uppercase tracking-[0.12em] text-[#D9822B]">
+                  <span className="text-[11px] font-bold uppercase tracking-[0.12em] text-[#B86819]">
                     {group.subtitle}
                   </span>
                   <h3 className="mt-1 font-serif-editorial text-lg font-bold text-[#3A1A0F]">
@@ -203,7 +187,7 @@ export default function GitaDeepHomePage() {
                   </p>
                 </div>
 
-                <div className="mt-4 space-y-1.5 border-t border-[#E8D7BE] pt-3">
+                <div className="mt-4 space-y-1.5 border-t border-[#E2CEB0] pt-3">
                   {group.sampleChapters.map((ch) => (
                     <Link
                       key={ch.n}
@@ -213,7 +197,7 @@ export default function GitaDeepHomePage() {
                       <span>
                         Ch. {ch.n} · {ch.english}
                       </span>
-                      <span className="font-devanagari text-[#8A7566]">
+                      <span className="font-devanagari text-[#6F5B4E]">
                         {ch.verses} श्लोक
                       </span>
                     </Link>
@@ -224,12 +208,12 @@ export default function GitaDeepHomePage() {
           </div>
         </section>
 
-        {/* Key Sanskrit Concepts Strip */}
-        <section className="rounded-[24px] border border-[#E8D7BE] bg-[#FFFBF4] p-6 sm:p-8 shadow-xs">
+        {/* Core Sanskrit Concepts */}
+        <section className="rounded-[24px] border border-[#E2CEB0] bg-[#FFFBF4] p-6 sm:p-8">
           <div className="flex flex-wrap items-end justify-between gap-3">
             <div>
-              <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#8A7566]">
-                SANSKRIT CONCEPTS ({TERMS.length} TERMS)
+              <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#6F5B4E]">
+                SANSKRIT CONCEPTS · {TERMS.length} CORE TERMS
               </span>
               <h2 className="mt-1 font-serif-editorial text-2xl font-bold text-[#3A1A0F]">
                 Doors into the vocabulary of the Gītā
@@ -237,10 +221,9 @@ export default function GitaDeepHomePage() {
             </div>
             <Link
               href="/concepts"
-              className="inline-flex items-center gap-1 text-sm font-semibold text-[#5A2A18] hover:text-[#3A1A0F]"
+              className="text-sm font-semibold text-[#5A2A18] hover:text-[#3A1A0F]"
             >
-              <Layers className="h-4 w-4 text-[#D9822B]" />
-              <span>View all {TERMS.length} concepts</span>
+              View all {TERMS.length} concepts →
             </Link>
           </div>
 
@@ -249,7 +232,7 @@ export default function GitaDeepHomePage() {
               <Link
                 key={term.slug}
                 href={`/concepts?term=${term.slug}`}
-                className="group rounded-2xl border border-[#E8D7BE] bg-[#FBF3E6] p-4 transition-colors hover:bg-[#F5E6CC]"
+                className="group rounded-2xl border border-[#E2CEB0] bg-[#FBF3E6] p-4 transition-colors hover:bg-[#F5E6CC]"
               >
                 <div className="flex items-baseline justify-between gap-2">
                   <span className="font-serif-editorial text-base font-bold text-[#3A1A0F] group-hover:text-[#7A3418]">
@@ -259,7 +242,7 @@ export default function GitaDeepHomePage() {
                     {term.sanskrit}
                   </span>
                 </div>
-                <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-[#8A7566]">
+                <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-[#6F5B4E]">
                   {term.gloss}
                 </p>
                 <span className="mt-2.5 inline-block text-[11px] font-semibold text-[#5A2A18]">
@@ -268,44 +251,6 @@ export default function GitaDeepHomePage() {
               </Link>
             ))}
           </div>
-        </section>
-
-        {/* Voices & Provenance Strip */}
-        <section className="grid gap-4 md:grid-cols-2">
-          <Link
-            href="/voices"
-            className="rounded-[20px] border border-[#E8D7BE] bg-[#F5E6CC] p-6 transition-colors hover:bg-[#F3DDBA]"
-          >
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.14em] text-[#5A2A18]">
-              <MessageSquareQuote className="h-4 w-4 text-[#D9822B]" />
-              <span>Commentary Traditions</span>
-            </div>
-            <h3 className="mt-2 font-serif-editorial text-xl font-bold text-[#3A1A0F]">
-              Voices across twenty-five centuries
-            </h3>
-            <p className="mt-1.5 text-sm leading-relaxed text-[#5A2A18]">
-              Read perspectives from Advaita, Viśiṣṭādvaita, Dvaita, and modern
-              readers side by side without a single doctrinal lens.
-            </p>
-          </Link>
-
-          <Link
-            href="/sources"
-            className="rounded-[20px] border border-[#E8D7BE] bg-[#FFFBF4] p-6 transition-colors hover:bg-[#F5E6CC]/60"
-          >
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.14em] text-[#8A7566]">
-              <Compass className="h-4 w-4 text-[#D9822B]" />
-              <span>Corpus & Provenance</span>
-            </div>
-            <h3 className="mt-2 font-serif-editorial text-xl font-bold text-[#3A1A0F]">
-              Sources, licensing & faithful attribution
-            </h3>
-            <p className="mt-1.5 text-sm leading-relaxed text-[#5A2A18]">
-              Public-domain Sanskrit Devanagari, deterministic IAST
-              transliteration, and Hansi Gita Bhawan Trust translations with
-              full attribution.
-            </p>
-          </Link>
         </section>
       </main>
 
