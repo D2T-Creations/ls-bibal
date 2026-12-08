@@ -49,6 +49,46 @@
   background: linear-gradient(140deg, #743117 0%, #4A2011 52%, #33160C 100%);
 }
 
+@keyframes gita-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.shimmer-block {
+  background: linear-gradient(
+    90deg,
+    #F5E6CC 0%,
+    #FFFBF4 45%,
+    #F3DDBA 55%,
+    #F5E6CC 100%
+  );
+  background-size: 200% 100%;
+  animation: gita-shimmer 1.6s ease-in-out infinite;
+}
+
+.shimmer-dark {
+  background: linear-gradient(
+    90deg,
+    #4A2011 0%,
+    #6D3018 45%,
+    #542312 55%,
+    #4A2011 100%
+  );
+  background-size: 200% 100%;
+  animation: gita-shimmer 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shimmer-block,
+  .shimmer-dark {
+    animation: none;
+  }
+}
+
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }

@@ -124,25 +124,26 @@ export function Navbar() {
                 ? { backgroundColor: "#3A1A0F", color: "#FDF6E8" }
                 : undefined
             }
-            className={`inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors border ${
+            className={`inline-flex h-8 min-w-[74px] items-center justify-center gap-1.5 whitespace-nowrap rounded-full px-3.5 text-xs font-semibold transition-colors border ${
               isMeActive
                 ? activeClasses
                 : "border-[#E2CEB0] bg-[#F1E3CC] text-[#5A2A18] hover:bg-[#F3DDBA] hover:text-[#3A1A0F]"
             }`}
           >
-            <User className="h-3.5 w-3.5 text-[#D9822B]" />
+            <User className="h-3.5 w-3.5 shrink-0 text-[#D9822B]" />
             <span>Me</span>
-            {hydrated && illuminated.length > 0 && (
-              <span
-                className={`inline-flex items-center rounded-full px-1.5 py-0.2 text-[10px] font-bold ${
-                  isMeActive
-                    ? "bg-[#F0C878] text-[#3A1A0F]"
-                    : "bg-[#D9822B] text-[#FFFBF4]"
-                }`}
-              >
-                {illuminated.length}
-              </span>
-            )}
+            <span
+              aria-hidden={!hydrated || illuminated.length === 0}
+              className={`inline-flex h-4 min-w-[16px] items-center justify-center rounded-full px-1 text-[10px] font-bold tabular-nums transition-opacity ${
+                hydrated && illuminated.length > 0
+                  ? isMeActive
+                    ? "bg-[#F0C878] text-[#3A1A0F] opacity-100"
+                    : "bg-[#D9822B] text-[#FFFBF4] opacity-100"
+                  : "opacity-0 pointer-events-none"
+              }`}
+            >
+              {hydrated && illuminated.length > 0 ? illuminated.length : "0"}
+            </span>
           </Link>
         </div>
       </div>
